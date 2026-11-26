@@ -1,0 +1,13 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/design.sv" into library work
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-311] analyzing module spi_master
+INFO: [VRFC 10-311] analyzing module spi_slave
+INFO: [VRFC 10-311] analyzing module i2c_master
+INFO: [VRFC 10-311] analyzing module i2c_slave
+INFO: [VRFC 10-311] analyzing module fifo
+INFO: [VRFC 10-311] analyzing module config_register
+INFO: [VRFC 10-311] analyzing module protocol_router
+INFO: [VRFC 10-311] analyzing module bridge_controller
+INFO: [VRFC 10-311] analyzing module bridge_top
+EXIT_CODE=0

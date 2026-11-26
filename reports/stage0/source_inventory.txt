@@ -1,0 +1,157 @@
+Tracked:
+assertions.sv
+design.sv
+directed.sv
+driver.sv
+environment.sv
+generator.sv
+interface.sv
+monitor.sv
+scoreboard.sv
+test.sv
+testbench.sv
+transaction.sv
+Untracked before Stage 0 (excluding reports created by this command):
+
+Final SHA-256 comparison:
+PASS - all twelve original source hashes match
+C216819CEE3F67C3FDC8DABAE324254559F1E80F314871FEB18A708F31D814B3  assertions.sv
+EDB7998A3E4E0448069DA7D83CB95B54A9A0E73E22ACE3A79BA3FD44311ED30A  design.sv
+CEA328AE0C4B0EA697BC784EAF7D947945FE2B191E18973FC907F10B2EAD6C3A  directed.sv
+3528BAAACC422B9512FA5BC8EEE8994A99FE358B074E01F89F499D068F2EA04D  driver.sv
+A54DA4D15DB3D9AA660312D178D7367EA3302B86166B7263F9DD07F8D7A1351B  environment.sv
+50080DA6EA85C738351038A585E32EBD13B2BB7F45028E4B72DEEB997BB412D8  generator.sv
+148AF3FDF127811BBF36BAD81FCE7C28BF1B745CDA4201DB267966D9321A107F  interface.sv
+348A5210284571A2C89FC36B99832E7AB00B61083A450F3428F832AD46CF0460  monitor.sv
+605F6DA048871A2886E2F9586364A8F32E8EE0794EDBA0F4FF3F6C27162658D2  scoreboard.sv
+2AD0D65DB3D200DD2B865D96C3251DB44CB54F296EF1861A4C5C20832EBBC876  test.sv
+262AC6500BD5FA644177F559DBD9D5C6AC0AA1A8E8D61052B5790C5F6F29E77F  testbench.sv
+CC037B341512895FA1675735A78CE9A5BB0274E54850B9F22D30C87732C182EB  transaction.sv
+
+Final git status:
+## vivado-migration...origin/vivado-migration
+?? .gitignore
+?? docs/migration_roadmap.md
+?? docs/stage0_audit.md
+?? docs/vivado_compatibility.md
+?? reports/stage0/baseline_sha256.txt
+?? reports/stage0/environment_report.txt
+?? reports/stage0/rtl-compile.log
+?? reports/stage0/rtl-elaborate.log
+?? reports/stage0/simulation-negative-control.log
+?? reports/stage0/simulation-seed1.log
+?? reports/stage0/simulation-seed7.log
+?? reports/stage0/source_inventory.txt
+?? reports/stage0/tb-compile.log
+?? reports/stage0/tb-elaborate.log
+?? reports/stage0/vivado-device-probe.log
+?? reports/stage0/vivado-version.log
+?? reports/stage0/xelab-version.log
+?? reports/stage0/xsim-feature-probe.log
+?? reports/stage0/xsim-plusarg-unquoted.log
+?? reports/stage0/xsim-version.log
+?? reports/stage0/xvlog-version.log
+
+Final git diff (tracked changes):
+Final git diff --cached:
+
+Generated local files under ignored build/stage0:
+build\stage0\bridge_tb.wdb
+build\stage0\dump.vcd
+build\stage0\features\feature_probe.sv
+build\stage0\features\probe.cmd
+build\stage0\features\xelab.log
+build\stage0\features\xelab.pb
+build\stage0\features\xsim.dir\feature_probe\Compile_Options.txt
+build\stage0\features\xsim.dir\feature_probe\xsim.dbg
+build\stage0\features\xsim.dir\feature_probe\xsim.mem
+build\stage0\features\xsim.dir\feature_probe\xsim.reloc
+build\stage0\features\xsim.dir\feature_probe\xsim.rtti
+build\stage0\features\xsim.dir\feature_probe\xsim.svtype
+build\stage0\features\xsim.dir\feature_probe\xsim.type
+build\stage0\features\xsim.dir\feature_probe\xsim.version
+build\stage0\features\xsim.dir\feature_probe\xsim.xdbg
+build\stage0\features\xsim.dir\feature_probe\xsim_script.tcl
+build\stage0\features\xsim.dir\feature_probe\xsimcrash.log
+build\stage0\features\xsim.dir\feature_probe\xsimk.exe
+build\stage0\features\xsim.dir\feature_probe\xsimkernel.log
+build\stage0\features\xsim.dir\feature_probe\xsimSettings.ini
+build\stage0\features\xsim.dir\work\$unit_feature_probe_sv.psdb
+build\stage0\features\xsim.dir\work\feature_probe.sdb
+build\stage0\features\xsim.dir\work\work.rlx
+build\stage0\features\xsim.dir\xsim.version
+build\stage0\features\xsim.jou
+build\stage0\features\xsim.log
+build\stage0\features\xvlog.log
+build\stage0\features\xvlog.pb
+build\stage0\parts.tcl
+build\stage0\rtl-compile.cmd
+build\stage0\rtl-elaborate.cmd
+build\stage0\sim.tcl
+build\stage0\simulation-negative-control.cmd
+build\stage0\simulation-seed1.cmd
+build\stage0\simulation-seed7.cmd
+build\stage0\tb-compile.cmd
+build\stage0\tb-elaborate.cmd
+build\stage0\vivado.jou
+build\stage0\vivado.log
+build\stage0\vivado-device-probe.cmd
+build\stage0\vivado-version.cmd
+build\stage0\xelab.log
+build\stage0\xelab.pb
+build\stage0\xelab-version.cmd
+build\stage0\xsim.covdb\bridge_tb\xsim.covinfo
+build\stage0\xsim.dir\bridge_rtl\Compile_Options.txt
+build\stage0\xsim.dir\bridge_rtl\xsim.dbg
+build\stage0\xsim.dir\bridge_rtl\xsim.mem
+build\stage0\xsim.dir\bridge_rtl\xsim.reloc
+build\stage0\xsim.dir\bridge_rtl\xsim.rtti
+build\stage0\xsim.dir\bridge_rtl\xsim.svtype
+build\stage0\xsim.dir\bridge_rtl\xsim.type
+build\stage0\xsim.dir\bridge_rtl\xsim.version
+build\stage0\xsim.dir\bridge_rtl\xsim.xdbg
+build\stage0\xsim.dir\bridge_rtl\xsimk.exe
+build\stage0\xsim.dir\bridge_tb\Compile_Options.txt
+build\stage0\xsim.dir\bridge_tb\TempBreakPointFile.txt
+build\stage0\xsim.dir\bridge_tb\xsim.covinfo
+build\stage0\xsim.dir\bridge_tb\xsim.crvsdump
+build\stage0\xsim.dir\bridge_tb\xsim.dbg
+build\stage0\xsim.dir\bridge_tb\xsim.mem
+build\stage0\xsim.dir\bridge_tb\xsim.reloc
+build\stage0\xsim.dir\bridge_tb\xsim.rtti
+build\stage0\xsim.dir\bridge_tb\xsim.svtype
+build\stage0\xsim.dir\bridge_tb\xsim.type
+build\stage0\xsim.dir\bridge_tb\xsim.version
+build\stage0\xsim.dir\bridge_tb\xsim.xdbg
+build\stage0\xsim.dir\bridge_tb\xsim_script.tcl
+build\stage0\xsim.dir\bridge_tb\xsimcrash.log
+build\stage0\xsim.dir\bridge_tb\xsimk.exe
+build\stage0\xsim.dir\bridge_tb\xsimkernel.log
+build\stage0\xsim.dir\bridge_tb\xsimSettings.ini
+build\stage0\xsim.dir\work\$unit_testbench_sv.psdb
+build\stage0\xsim.dir\work\bridge_controller.sdb
+build\stage0\xsim.dir\work\bridge_if.sdb
+build\stage0\xsim.dir\work\bridge_sva.sdb
+build\stage0\xsim.dir\work\bridge_top.sdb
+build\stage0\xsim.dir\work\config_register.sdb
+build\stage0\xsim.dir\work\fifo.sdb
+build\stage0\xsim.dir\work\i2c_master.sdb
+build\stage0\xsim.dir\work\i2c_slave.sdb
+build\stage0\xsim.dir\work\protocol_router.sdb
+build\stage0\xsim.dir\work\spi_master.sdb
+build\stage0\xsim.dir\work\spi_slave.sdb
+build\stage0\xsim.dir\work\tb_top.sdb
+build\stage0\xsim.dir\work\uart_rx.sdb
+build\stage0\xsim.dir\work\uart_tx.sdb
+build\stage0\xsim.dir\work\work.rlx
+build\stage0\xsim.dir\xsim.version
+build\stage0\xsim.jou
+build\stage0\xsim.log
+build\stage0\xsim_24608.backup.jou
+build\stage0\xsim_24608.backup.log
+build\stage0\xsim_24772.backup.jou
+build\stage0\xsim_24772.backup.log
+build\stage0\xsim-version.cmd
+build\stage0\xvlog.log
+build\stage0\xvlog.pb
+build\stage0\xvlog-version.cmd

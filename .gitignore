@@ -1,0 +1,8 @@
+# Generated local builds and simulator data
+/build/
+/.Xil/
+/xsim.dir/
+/xsim.covdb/
+*.wdb
+*.jou
+*.tmp

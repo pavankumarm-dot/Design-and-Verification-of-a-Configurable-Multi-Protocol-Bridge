@@ -1,0 +1,41 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/build/stage0/features/feature_probe.sv" into library work
+INFO: [VRFC 10-311] analyzing module feature_probe
+XVLOG_EXIT=0 
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: P:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe work.feature_probe -s feature_probe 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+WARNING: [XSIM 43-4127] File "P:/INTERNSHIP_PROJECT/build/stage0/features/feature_probe.sv" Line 15 : The "System Verilog Cover" is not supported yet for simulation. The statement will be ignored.
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.$unit_feature_probe_sv
+Compiling module work.feature_probe
+Built simulation snapshot feature_probe
+XELAB_EXIT=0 
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 01:14:40 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/feature_probe/xsim_script.tcl
+# xsim {feature_probe} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+
+Time: 5 ns Started: 5 ns Scope: /feature_probe File: P:/INTERNSHIP_PROJECT/build/stage0/features/feature_probe.sv Line:14
+
+Time: 15 ns Started: 15 ns Scope: /feature_probe File: P:/INTERNSHIP_PROJECT/build/stage0/features/feature_probe.sv Line:14
+FEATURE_PROBE inheritance=2 assertion_fail=2 cover_hit=0
+$finish called at time : 16 ns : File "P:/INTERNSHIP_PROJECT/build/stage0/features/feature_probe.sv" Line 21
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 01:14:42 2026...
+XSIM_EXIT=0 

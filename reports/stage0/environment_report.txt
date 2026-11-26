@@ -1,0 +1,19 @@
+cwd=P:\INTERNSHIP_PROJECT
+## vivado-migration...origin/vivado-migration
+?? reports/
+vivado-migration
+origin	https://github.com/pavankumarm-dot/Design-and-Verification-of-a-Configurable-Multi-Protocol-Bridge.git (fetch)
+origin	https://github.com/pavankumarm-dot/Design-and-Verification-of-a-Configurable-Multi-Protocol-Bridge.git (push)
+commit 00fda40e2ed46513d2e6a24807742ac4578cd5f4
+Author: pavankumarm-dot <pavankumarm1632@gmail.com>
+Date:   Fri Nov 27 00:46:56 2026 +0530
+
+    Initial commit: Design and Verification of a Configurable Multi-Protocol Bridge
+
+Baseline Git status was sampled immediately after creating the report directory and hash file, hence the displayed untracked reports/. The initial inventory found no other untracked paths.
+Git resolved by absolute path C:\Program Files\Git\cmd\git.exe.
+Get-Command returned no entries for vivado, xvlog, xelab or xsim in the Codex shell. All executed via absolute .bat paths under P:\AMDDesignTools\2026.1\Vivado\bin in child CMD sessions. Vivado 2018.1 untouched.
+vivado -version exit 1 with expected banner; batch Tcl exit 0. xvlog/xelab/xsim version exit 0.
+RTL and TB compilation/elaboration exit 0. Seeded and negative-control simulations exit 0 and printed TEST PASSED. Unquoted plusarg invocation printed usage and also exited 0.
+No licensing, execution-permission or sandbox error observed in the successful batch and simulation flows. Implementation licensing remains untested.
+Initial SHA-256 inventory is in baseline_sha256.txt. Version, part, compile, elaborate, simulation and feature diagnostics are recorded in adjacent logs.
