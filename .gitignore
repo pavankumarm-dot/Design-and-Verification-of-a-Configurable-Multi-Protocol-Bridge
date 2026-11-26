@@ -6,3 +6,9 @@
 *.wdb
 *.jou
 *.tmp
+
+/dump.vcd
+/vivado*.backup.log
+/xsim*.backup.log
+/xvlog.pb
+/xelab.pb

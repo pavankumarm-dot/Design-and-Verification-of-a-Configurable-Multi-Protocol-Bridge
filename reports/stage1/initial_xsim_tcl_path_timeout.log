@@ -1,0 +1,15 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 01:32:03 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/bridge_tb/xsim_script.tcl
+# xsim {bridge_tb} -testplusarg SEED=1 -autoloadwcfg -tclbatch {P:\INTERNSHIP_PROJECT\scripts\run_simulation.tcl}
+Time resolution is 1 ps
+source {P:INTERNSHIP_PROJECTscriptsun_simulation.tcl}
+couldn't read file "P:INTERNSHIP_PROJECTscriptsun_simulation.tcl": no such file or directory
+xsim% EXIT_CODE=TIMEOUT

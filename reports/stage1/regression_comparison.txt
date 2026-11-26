@@ -1,0 +1,5 @@
+Baseline versus modular XSim behavior
+Compared using the final log checker on the six retained raw logs.
+PASS seed-1 - normalized scoreboard records, transaction and directed counters, coverage bins, assertion pass/hit/fail counts and negative-control results agree.
+PASS seed-7 - normalized scoreboard records, transaction and directed counters, coverage bins, assertion pass/hit/fail counts and negative-control results agree.
+PASS negative-control - normalized scoreboard records, transaction and directed counters, coverage bins, assertion pass/hit/fail counts and negative-control results agree.

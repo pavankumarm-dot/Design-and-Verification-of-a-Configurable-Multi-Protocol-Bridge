@@ -1,0 +1,25 @@
+PASS uart_tx (module and preceding comments)
+PASS uart_rx (module and preceding comments)
+PASS spi_master (module and preceding comments)
+PASS spi_slave (module and preceding comments)
+PASS i2c_master (module and preceding comments)
+PASS i2c_slave (module and preceding comments)
+PASS fifo (module and preceding comments)
+PASS config_register (module and preceding comments)
+PASS protocol_router (module and preceding comments)
+PASS bridge_controller (module and preceding comments)
+PASS bridge_top (module and preceding comments)
+PASS full design reconstruction, with only CRLF/LF normalized
+PASS original assertions.sv C216819CEE3F67C3FDC8DABAE324254559F1E80F314871FEB18A708F31D814B3
+PASS original design.sv EDB7998A3E4E0448069DA7D83CB95B54A9A0E73E22ACE3A79BA3FD44311ED30A
+PASS original directed.sv CEA328AE0C4B0EA697BC784EAF7D947945FE2B191E18973FC907F10B2EAD6C3A
+PASS original driver.sv 3528BAAACC422B9512FA5BC8EEE8994A99FE358B074E01F89F499D068F2EA04D
+PASS original environment.sv A54DA4D15DB3D9AA660312D178D7367EA3302B86166B7263F9DD07F8D7A1351B
+PASS original generator.sv 50080DA6EA85C738351038A585E32EBD13B2BB7F45028E4B72DEEB997BB412D8
+PASS original interface.sv 148AF3FDF127811BBF36BAD81FCE7C28BF1B745CDA4201DB267966D9321A107F
+PASS original monitor.sv 348A5210284571A2C89FC36B99832E7AB00B61083A450F3428F832AD46CF0460
+PASS original scoreboard.sv 605F6DA048871A2886E2F9586364A8F32E8EE0794EDBA0F4FF3F6C27162658D2
+PASS original test.sv 2AD0D65DB3D200DD2B865D96C3251DB44CB54F296EF1861A4C5C20832EBBC876
+PASS original testbench.sv 262AC6500BD5FA644177F559DBD9D5C6AC0AA1A8E8D61052B5790C5F6F29E77F
+PASS original transaction.sv CC037B341512895FA1675735A78CE9A5BB0274E54850B9F22D30C87732C182EB
+PASS current workspace raw-byte concatenation has the same SHA-256 as design.sv.

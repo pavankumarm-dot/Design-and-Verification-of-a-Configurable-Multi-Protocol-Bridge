@@ -1,0 +1,69 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 26-nov-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 01:36:25 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source {P:\INTERNSHIP_PROJECT\scripts\create_project.tcl}
+# source [file join [file dirname [info script]] rtl_sources.tcl]
+## set repo_root [file dirname [file dirname [file normalize [info script]]]]
+## set rtl_sources {}
+## foreach name {
+##     uart_tx uart_rx spi_master spi_slave i2c_master i2c_slave
+##     fifo config_register protocol_router bridge_controller bridge_top
+## } {
+##     set path [file join $repo_root rtl ${name}.sv]
+##     if {![file isfile $path] || [file tail $path] eq "design.sv" ||
+##         [file dirname [file normalize $path]] ne [file join $repo_root rtl]} {
+##         error "Invalid modular RTL source: $path"
+##     }
+##     lappend rtl_sources $path
+## }
+## if {[llength [lsort -unique $rtl_sources]] != 11} {error "Expected eleven unique RTL files"}
+# if {[llength $argv] != 1} {
+#     puts stderr "ERROR: Usage: create_project.tcl <installed-part>"
+#     exit 2
+# }
+# set part [lindex $argv 0]
+# if {![regexp {^[a-z0-9-]+$} $part] || [llength [get_parts -quiet $part]] != 1} {
+#     puts stderr "ERROR: No unique installed part matches $part"
+#     exit 2
+# }
+# set output [file join $repo_root build stage1 projects "$part-[clock microseconds]-[pid]"]
+# create_project bridge $output -part $part
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'P:/INTERNSHIP_PROJECT/build/stage1/projects/xc7a35tcpg236-1-1795723588163998-27568'
+create_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 584.770 ; gain = 269.867
+# add_files -fileset sources_1 $rtl_sources
+# set_property file_type SystemVerilog [get_files -of_objects [get_filesets sources_1]]
+# set_property top bridge_top [get_filesets sources_1]
+# set tb [file join $repo_root testbench.sv]
+# add_files -fileset sim_1 $tb
+# set_property file_type SystemVerilog [get_files $tb]
+# set_property used_in_synthesis false [get_files $tb]
+# set_property include_dirs [list $repo_root] [get_filesets sim_1]
+# set_property top tb_top [get_filesets sim_1]
+# set_property target_simulator XSim [current_project]
+# update_compile_order -fileset sources_1
+# update_compile_order -fileset sim_1
+# puts "PROJECT_PATH=$output"
+PROJECT_PATH=P:/INTERNSHIP_PROJECT/build/stage1/projects/xc7a35tcpg236-1-1795723588163998-27568
+# puts "RTL_TOP=[get_property top [get_filesets sources_1]]"
+RTL_TOP=bridge_top
+# puts "SIM_TOP=[get_property top [get_filesets sim_1]]"
+SIM_TOP=tb_top
+# puts "SIM_INCLUDE_DIRS=[get_property include_dirs [get_filesets sim_1]]"
+SIM_INCLUDE_DIRS=P:/INTERNSHIP_PROJECT
+# puts "PROJECT_PART=[get_property part [current_project]]"
+PROJECT_PART=xc7a35tcpg236-1
+# puts "SYNTHESIS_ORDER=[get_files -compile_order sources -used_in synthesis]"
+SYNTHESIS_ORDER=P:/INTERNSHIP_PROJECT/rtl/bridge_controller.sv P:/INTERNSHIP_PROJECT/rtl/config_register.sv P:/INTERNSHIP_PROJECT/rtl/fifo.sv P:/INTERNSHIP_PROJECT/rtl/i2c_master.sv P:/INTERNSHIP_PROJECT/rtl/i2c_slave.sv P:/INTERNSHIP_PROJECT/rtl/protocol_router.sv P:/INTERNSHIP_PROJECT/rtl/spi_master.sv P:/INTERNSHIP_PROJECT/rtl/spi_slave.sv P:/INTERNSHIP_PROJECT/rtl/uart_rx.sv P:/INTERNSHIP_PROJECT/rtl/uart_tx.sv P:/INTERNSHIP_PROJECT/rtl/bridge_top.sv
+# puts "SIMULATION_ORDER=[get_files -compile_order sources -used_in simulation -of_objects [get_filesets sim_1]]"
+SIMULATION_ORDER=P:/INTERNSHIP_PROJECT/rtl/bridge_controller.sv P:/INTERNSHIP_PROJECT/rtl/bridge_top.sv P:/INTERNSHIP_PROJECT/rtl/config_register.sv P:/INTERNSHIP_PROJECT/rtl/fifo.sv P:/INTERNSHIP_PROJECT/rtl/i2c_master.sv P:/INTERNSHIP_PROJECT/rtl/i2c_slave.sv P:/INTERNSHIP_PROJECT/rtl/protocol_router.sv P:/INTERNSHIP_PROJECT/rtl/spi_master.sv P:/INTERNSHIP_PROJECT/rtl/spi_slave.sv P:/INTERNSHIP_PROJECT/rtl/uart_rx.sv P:/INTERNSHIP_PROJECT/rtl/uart_tx.sv P:/INTERNSHIP_PROJECT/testbench.sv
+# close_project
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 01:36:41 2026...
+EXIT_CODE=0

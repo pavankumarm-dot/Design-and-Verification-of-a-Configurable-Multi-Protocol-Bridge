@@ -1,0 +1,95 @@
+Stage 1 status: PASS
+Starting branch: vivado-migration
+Starting HEAD: 7e5b10ed093133dbe94b2e8fd836106324d406bb
+Original main and origin/main: 00fda40e2ed46513d2e6a24807742ac4578cd5f4
+Original sources: 12/12 raw SHA-256 hashes match Stage 0
+Extracted source: 11/11 matches, reconstructed design also matches raw SHA-256
+Toolchain: Vivado XSim 2026.1, 64-bit, SW Build 6511674
+Both configurations: RTL and original testbench compile and elaborate with exit 0
+Both seeds in each configuration: 133/133 comparisons, zero missing/duplicate/scoreboard/driver errors
+Each scenario: 58 directed checks, 108/108 functional bins covered, 12/12 production properties exercised, zero production failures
+Negative control: 134 deliberate failures on 134 sink starts in each configuration
+Parser tests: 17/17 passed
+Reference versus modular: identical checked functional records, assertion counts and directed totals for all three scenarios
+Temporary project creation: xc7a35tcpg236-1 accepted, bridge_top / tb_top, modular filesets confirmed
+Invalid part: rejected before project creation. Vivado launcher reported exit 0 even after the Tcl exit 2.
+Isolated SPI synthesis: exit 0 with Vivado_Synthesis license, Synth 8-7137 and FDCE/FDPE/LDCE SCLK mapping
+XSim retains XSIM 43-4127 cover-property warning and XSIM 43-3373 plusarg warning
+Initial automation attempt timed out on an absolute Tcl path. Fixed by staging Tcl in the run directory.
+No functional RTL remedies applied. Full bridge synthesis, timing, implementation and hardware validation pending.
+No commit, push or Stage 2 work performed.
+
+Git-visible file inventory:
+## vivado-migration...origin/vivado-migration
+ M .gitignore
+?? README.md
+?? docs/design_issue_register.md
+?? docs/regression_workflow.md
+?? docs/rtl_architecture.md
+?? docs/rtl_source_manifest.md
+?? docs/stage1_rtl_migration.md
+?? reports/stage1/baseline/negative-control.log
+?? reports/stage1/baseline/rtl-compile.log
+?? reports/stage1/baseline/rtl-elaborate.log
+?? reports/stage1/baseline/seed-1.log
+?? reports/stage1/baseline/seed-7.log
+?? reports/stage1/baseline/tb-compile.log
+?? reports/stage1/baseline/tb-elaborate.log
+?? reports/stage1/baseline_regression_summary.txt
+?? reports/stage1/create_project.log
+?? reports/stage1/initial_xsim_tcl_path_timeout.log
+?? reports/stage1/modular/negative-control.log
+?? reports/stage1/modular/rtl-compile.log
+?? reports/stage1/modular/rtl-elaborate.log
+?? reports/stage1/modular/rtl-manifest.log
+?? reports/stage1/modular/seed-1.log
+?? reports/stage1/modular/seed-7.log
+?? reports/stage1/modular/tb-compile.log
+?? reports/stage1/modular/tb-elaborate.log
+?? reports/stage1/modular_regression_summary.txt
+?? reports/stage1/parser_test_results.txt
+?? reports/stage1/probe_spi_reset.log
+?? reports/stage1/regression_comparison.txt
+?? reports/stage1/regression_verdict.json
+?? reports/stage1/reject_invalid_project_part.log
+?? reports/stage1/source_equivalence.txt
+?? reports/stage1/stage1_summary.txt
+?? reports/stage1/starting_state.txt
+?? rtl/bridge_controller.sv
+?? rtl/bridge_top.sv
+?? rtl/config_register.sv
+?? rtl/fifo.sv
+?? rtl/i2c_master.sv
+?? rtl/i2c_slave.sv
+?? rtl/protocol_router.sv
+?? rtl/spi_master.sv
+?? rtl/spi_slave.sv
+?? rtl/uart_rx.sv
+?? rtl/uart_tx.sv
+?? scripts/check_source_equivalence.ps1
+?? scripts/check_xsim_log.ps1
+?? scripts/create_project.tcl
+?? scripts/export_rtl_sources.tcl
+?? scripts/probe_spi_reset.tcl
+?? scripts/rtl_sources.tcl
+?? scripts/run_regression.ps1
+?? scripts/run_simulation.tcl
+?? scripts/run_xsim.cmd
+?? scripts/test_xsim_log_checker.ps1
+?? verification/vivado/README.md
+
+Tracked diff:
+diff --git a/.gitignore b/.gitignore
+index 554fd8c..b054c5a 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -6,3 +6,9 @@
+ *.wdb
+ *.jou
+ *.tmp
++
++/dump.vcd
++/vivado*.backup.log
++/xsim*.backup.log
++/xvlog.pb
++/xelab.pb

@@ -1,0 +1,38 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 26-nov-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 01:36:43 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source {P:\INTERNSHIP_PROJECT\scripts\create_project.tcl}
+# source [file join [file dirname [info script]] rtl_sources.tcl]
+## set repo_root [file dirname [file dirname [file normalize [info script]]]]
+## set rtl_sources {}
+## foreach name {
+##     uart_tx uart_rx spi_master spi_slave i2c_master i2c_slave
+##     fifo config_register protocol_router bridge_controller bridge_top
+## } {
+##     set path [file join $repo_root rtl ${name}.sv]
+##     if {![file isfile $path] || [file tail $path] eq "design.sv" ||
+##         [file dirname [file normalize $path]] ne [file join $repo_root rtl]} {
+##         error "Invalid modular RTL source: $path"
+##     }
+##     lappend rtl_sources $path
+## }
+## if {[llength [lsort -unique $rtl_sources]] != 11} {error "Expected eleven unique RTL files"}
+# if {[llength $argv] != 1} {
+#     puts stderr "ERROR: Usage: create_project.tcl <installed-part>"
+#     exit 2
+# }
+# set part [lindex $argv 0]
+# if {![regexp {^[a-z0-9-]+$} $part] || [llength [get_parts -quiet $part]] != 1} {
+#     puts stderr "ERROR: No unique installed part matches $part"
+#     exit 2
+# }
+ERROR: No unique installed part matches not-an-installed-part
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 01:36:45 2026...
+EXIT_CODE=0

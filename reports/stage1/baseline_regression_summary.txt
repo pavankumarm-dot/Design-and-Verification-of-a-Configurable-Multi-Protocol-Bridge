@@ -1,0 +1,65 @@
+Configuration: baseline
+Run directory: build/stage1/run-68b973af1e744cddb9475462c31577d0/baseline
+Vivado XSim 2026.1, SW Build 6511674
+rtl-compile exit=0
+rtl-elaborate exit=0
+tb-compile exit=0
+tb-elaborate exit=0
+seed-1 exit=0
+seed-7 exit=0
+negative-control exit=0
+RTL modules: uart_tx, uart_rx, spi_master, spi_slave, i2c_master, i2c_slave, fifo, config_register, protocol_router, bridge_controller, bridge_top
+
+seed-1 PASS, seed=1
+Generated=108 driven=108 additional=25 expected=133 observed=133 successful=133
+Missing=0 duplicates=0 scoreboard_errors=0 driver_errors=0
+Directed checks=58 functional bins=108/108
+Assertion canary=0 deliberate failures=0 sink starts=134
+A1 passes=7 hits=7 failures=0
+A2 passes=2700 hits=2700 failures=0
+A3 passes=228727 hits=7208 failures=0
+A4 passes=228727 hits=134 failures=0
+A5 passes=3 hits=3 failures=0
+A6 passes=133 hits=134 failures=0
+A7 passes=134 hits=134 failures=0
+A8 passes=84 hits=84 failures=0
+A9 passes=81 hits=81 failures=0
+A10 passes=51 hits=51 failures=0
+A11 passes=98732 hits=98733 failures=0
+A12 passes=4 hits=4 failures=0
+
+seed-7 PASS, seed=7
+Generated=108 driven=108 additional=25 expected=133 observed=133 successful=133
+Missing=0 duplicates=0 scoreboard_errors=0 driver_errors=0
+Directed checks=58 functional bins=108/108
+Assertion canary=0 deliberate failures=0 sink starts=134
+A1 passes=7 hits=7 failures=0
+A2 passes=2700 hits=2700 failures=0
+A3 passes=224197 hits=7208 failures=0
+A4 passes=224197 hits=134 failures=0
+A5 passes=3 hits=3 failures=0
+A6 passes=133 hits=134 failures=0
+A7 passes=134 hits=134 failures=0
+A8 passes=76 hits=76 failures=0
+A9 passes=95 hits=95 failures=0
+A10 passes=48 hits=48 failures=0
+A11 passes=96751 hits=96752 failures=0
+A12 passes=4 hits=4 failures=0
+
+negative-control PASS, seed=1
+Generated=108 driven=108 additional=25 expected=133 observed=133 successful=133
+Missing=0 duplicates=0 scoreboard_errors=0 driver_errors=0
+Directed checks=58 functional bins=108/108
+Assertion canary=0 deliberate failures=134 sink starts=134
+A1 passes=7 hits=7 failures=0
+A2 passes=2700 hits=2700 failures=0
+A3 passes=228727 hits=7208 failures=0
+A4 passes=228727 hits=134 failures=0
+A5 passes=3 hits=3 failures=0
+A6 passes=133 hits=134 failures=0
+A7 passes=134 hits=134 failures=0
+A8 passes=84 hits=84 failures=0
+A9 passes=81 hits=81 failures=0
+A10 passes=51 hits=51 failures=0
+A11 passes=98732 hits=98733 failures=0
+A12 passes=4 hits=4 failures=0
