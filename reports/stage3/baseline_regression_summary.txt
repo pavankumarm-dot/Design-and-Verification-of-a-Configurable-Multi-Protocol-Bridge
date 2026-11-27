@@ -1,0 +1,4 @@
+Original Stage 2 suites reran before and after adding the Stage 3 suite.
+Both runs: nine benches, 3537/3537 checks. Legacy seeds 1 and 7: 133/133 each with all twelve properties exercised and the original 108 bins covered.
+Negative control: 134 deliberate failures on 134 starts and zero production failures in both runs.
+Legacy parser: 17/17 cases passed. Raw logs are in baseline/starting and baseline/final.

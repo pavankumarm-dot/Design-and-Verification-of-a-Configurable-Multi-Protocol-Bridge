@@ -39,3 +39,5 @@ Writing 6 or 7 while unlocked stores the reserved value, flushes pending data, r
 The master emits single-byte writes. The target returns to S_DATA after a data ACK and can receive additional bytes before STOP. That receive path exists in the implementation, while the regressions exercise single-byte transactions. Multi-byte support has no Stage 1 verification claim.
 
 Stage 2 implemented the selected-ingress and queued-data lock, corrected SPI master SCLK reset, and annotated the existing synchronizers. See the [Stage 2 design improvements](stage2_design_improvements.md) and [configuration lock contract](configuration_lock_contract.md) for the current implementation. The descriptions above record the Stage 1 findings. The Stage 4 assertion-deadline update remains pending.
+
+Stage 3 keeps all Stage 2 corrections in place and adds an independent integration regression. The production assertion deadline remains open for Stage 4. The [performance report](bridge_performance_analysis.md) records observed request, pin and completion timing, and the [coverage report](../reports/stage3/integrated_coverage_summary.txt) records the tested protocol envelope.

@@ -1,0 +1,10 @@
+exhaustive-1 PASS (checks=12891, valid delivered=1536)
+{"attempted":1536,"validIngress":1536,"accepted":1536,"dropped":0,"rejected":0,"egress":1536,"delivered":1536,"nacked":0,"flushed":0,"aborted":0,"unexpected":0,"missing":0,"capacityNack":0,"ingressAborted":0,"handoffAborted":0}
+MODE_RESULT,0,256,256,3011,3019,771838,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,1,256,256,2671,2679,684798,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,2,256,256,7891,7899,2021118,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,3,256,256,5791,5799,1483518,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,4,256,256,7391,7399,1893118,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,5,256,256,5631,5639,1442558,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+OCCUPANCY,003,1
+EXIT_CODE=0

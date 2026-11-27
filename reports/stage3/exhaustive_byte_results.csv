@@ -1,0 +1,7 @@
+"Mode","Route","Delivered","Distinct","Bitmap"
+"0","UART to SPI","256","256","ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+"1","SPI to UART","256","256","ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+"2","UART to I2C","256","256","ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+"3","I2C to UART","256","256","ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+"4","SPI to I2C","256","256","ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+"5","I2C to SPI","256","256","ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"

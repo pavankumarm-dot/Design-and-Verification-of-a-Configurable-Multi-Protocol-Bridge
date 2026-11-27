@@ -1,0 +1,191 @@
+Stage 3 status: PASS
+Starting branch: vivado-migration at f2f3fb0b8a5c3b371f207d7c8b8dd9a19f9822a1. origin matched; main remains 00fda40e2ed46513d2e6a24807742ac4578cd5f4.
+Toolchain: Vivado XSim 2026.1 (64-bit), SW Build 6511674.
+Integrity: 12/12 original source hashes and 11/11 Stage 2 modular RTL hashes match. Stage 0-2 evidence preserved.
+Complete integrated execution: 16 PASS scenarios, 36518 checks, 3472 legitimate deliveries.
+Exhaustive: 256/256 distinct delivered bytes on each of six routes, 1536 overall.
+Matrix: 48 conversions; all four SPI settings per applicable route, five I2C addresses per applicable route, min/default/intermediate dividers.
+Bursts: 42 route/length rows, 432 ordered deliveries.
+FIFO: 175 attempts, 138 accepted, 134 delivered, 25 UART/SPI drops, 12 I2C capacity NACKs, 4 flushes. Peak count 8; controller byte separate. One simultaneous full and one simultaneous partial boundary verified.
+Modes: 30 distinct ordered valid transitions and 26 ordered transitions involving invalid modes. Arbitration: 165 checks incl. first safe cycle and pin start 3 ns before sampled write.
+Errors: false start, invalid stop, I2C address/data NACK, malformed/inapplicable ingress, 1-7-bit SPI partial, divider and write errors, sticky persistence and clear priority. Two NACKed egress attempts tracked separately.
+Reset: 18 accepted bytes aborted by reset, 3 unfinished ingress attempts, 1 cancelled handoff and 11 valid recovery deliveries.
+Maximum divider: all six routes passed independent timeout and analytical timing checks.
+Random: five deterministic seeds, 200 deliveries each. Stimulus and egress outcomes are retained per transaction.
+Coverage: 1731/1731 defined mandatory integrated bins. Distinct ordered transitions exclude self-transitions; characterization bin treated separately.
+Performance: 216 pin/controller timing records; lossless and overloaded rates for all six routes. Assumed 10 ns clock only.
+Waveforms: five representative VCD files cover eleven examples; waveform_manifest.txt records paths and intervals.
+Automation: 10/10 parser tests passed, injected mismatch rejected with runner exit 1 despite XSim exit 0.
+Stage 2 reruns before/after: nine benches, 3537/3537. Legacy seeds 1/7: 133/133, 12 properties exercised, 108/108 bins, negative-control 134/134. Legacy parser 17/17.
+No new RTL defect reproduced; development checker defects and a transient Vivado manifest file-open failure are retained in development-diagnostics.
+No FPGA target selected; no synthesis, implementation, timing closure or hardware validation attempted.
+Stage 4 pending: configuration-aware production assertion deadline, reset cancellation assertions and RTL code coverage.
+No commit, push or Stage 4 work performed.
+
+Final Git-visible files:
+## vivado-migration...origin/vivado-migration
+ M README.md
+ M docs/design_issue_register.md
+ M docs/regression_workflow.md
+?? docs/bridge_performance_analysis.md
+?? docs/integrated_coverage_model.md
+?? docs/integrated_test_plan.md
+?? docs/integrated_verification_architecture.md
+?? docs/stage3_integrated_verification.md
+?? docs/waveform_viewing_guide.md
+?? reports/stage3/baseline/final/legacy/negative-control.log
+?? reports/stage3/baseline/final/legacy/rtl-compile.log
+?? reports/stage3/baseline/final/legacy/rtl-elaborate.log
+?? reports/stage3/baseline/final/legacy/rtl-manifest.log
+?? reports/stage3/baseline/final/legacy/seed-1.log
+?? reports/stage3/baseline/final/legacy/seed-7.log
+?? reports/stage3/baseline/final/legacy/tb-compile.log
+?? reports/stage3/baseline/final/legacy/tb-elaborate.log
+?? reports/stage3/baseline/final/legacy/verdict.json
+?? reports/stage3/baseline/final/unit/config_lock/compile.log
+?? reports/stage3/baseline/final/unit/config_lock/elaborate.log
+?? reports/stage3/baseline/final/unit/config_lock/simulate.log
+?? reports/stage3/baseline/final/unit/config_register/compile.log
+?? reports/stage3/baseline/final/unit/config_register/elaborate.log
+?? reports/stage3/baseline/final/unit/config_register/simulate.log
+?? reports/stage3/baseline/final/unit/fifo/compile.log
+?? reports/stage3/baseline/final/unit/fifo/elaborate.log
+?? reports/stage3/baseline/final/unit/fifo/simulate.log
+?? reports/stage3/baseline/final/unit/i2c_master/compile.log
+?? reports/stage3/baseline/final/unit/i2c_master/elaborate.log
+?? reports/stage3/baseline/final/unit/i2c_master/simulate.log
+?? reports/stage3/baseline/final/unit/i2c_slave/compile.log
+?? reports/stage3/baseline/final/unit/i2c_slave/elaborate.log
+?? reports/stage3/baseline/final/unit/i2c_slave/simulate.log
+?? reports/stage3/baseline/final/unit/rtl-manifest.log
+?? reports/stage3/baseline/final/unit/spi_master/compile.log
+?? reports/stage3/baseline/final/unit/spi_master/elaborate.log
+?? reports/stage3/baseline/final/unit/spi_master/simulate.log
+?? reports/stage3/baseline/final/unit/spi_slave/compile.log
+?? reports/stage3/baseline/final/unit/spi_slave/elaborate.log
+?? reports/stage3/baseline/final/unit/spi_slave/simulate.log
+?? reports/stage3/baseline/final/unit/uart_rx/compile.log
+?? reports/stage3/baseline/final/unit/uart_rx/elaborate.log
+?? reports/stage3/baseline/final/unit/uart_rx/simulate.log
+?? reports/stage3/baseline/final/unit/uart_tx/compile.log
+?? reports/stage3/baseline/final/unit/uart_tx/elaborate.log
+?? reports/stage3/baseline/final/unit/uart_tx/simulate.log
+?? reports/stage3/baseline/final/unit/verdict.json
+?? reports/stage3/baseline/starting/legacy/negative-control.log
+?? reports/stage3/baseline/starting/legacy/rtl-compile.log
+?? reports/stage3/baseline/starting/legacy/rtl-elaborate.log
+?? reports/stage3/baseline/starting/legacy/rtl-manifest.log
+?? reports/stage3/baseline/starting/legacy/seed-1.log
+?? reports/stage3/baseline/starting/legacy/seed-7.log
+?? reports/stage3/baseline/starting/legacy/tb-compile.log
+?? reports/stage3/baseline/starting/legacy/tb-elaborate.log
+?? reports/stage3/baseline/starting/legacy/verdict.json
+?? reports/stage3/baseline/starting/unit/config_lock/compile.log
+?? reports/stage3/baseline/starting/unit/config_lock/elaborate.log
+?? reports/stage3/baseline/starting/unit/config_lock/simulate.log
+?? reports/stage3/baseline/starting/unit/config_register/compile.log
+?? reports/stage3/baseline/starting/unit/config_register/elaborate.log
+?? reports/stage3/baseline/starting/unit/config_register/simulate.log
+?? reports/stage3/baseline/starting/unit/fifo/compile.log
+?? reports/stage3/baseline/starting/unit/fifo/elaborate.log
+?? reports/stage3/baseline/starting/unit/fifo/simulate.log
+?? reports/stage3/baseline/starting/unit/i2c_master/compile.log
+?? reports/stage3/baseline/starting/unit/i2c_master/elaborate.log
+?? reports/stage3/baseline/starting/unit/i2c_master/simulate.log
+?? reports/stage3/baseline/starting/unit/i2c_slave/compile.log
+?? reports/stage3/baseline/starting/unit/i2c_slave/elaborate.log
+?? reports/stage3/baseline/starting/unit/i2c_slave/simulate.log
+?? reports/stage3/baseline/starting/unit/rtl-manifest.log
+?? reports/stage3/baseline/starting/unit/spi_master/compile.log
+?? reports/stage3/baseline/starting/unit/spi_master/elaborate.log
+?? reports/stage3/baseline/starting/unit/spi_master/simulate.log
+?? reports/stage3/baseline/starting/unit/spi_slave/compile.log
+?? reports/stage3/baseline/starting/unit/spi_slave/elaborate.log
+?? reports/stage3/baseline/starting/unit/spi_slave/simulate.log
+?? reports/stage3/baseline/starting/unit/uart_rx/compile.log
+?? reports/stage3/baseline/starting/unit/uart_rx/elaborate.log
+?? reports/stage3/baseline/starting/unit/uart_rx/simulate.log
+?? reports/stage3/baseline/starting/unit/uart_tx/compile.log
+?? reports/stage3/baseline/starting/unit/uart_tx/elaborate.log
+?? reports/stage3/baseline/starting/unit/uart_tx/simulate.log
+?? reports/stage3/baseline/starting/unit/verdict.json
+?? reports/stage3/baseline_regression_summary.txt
+?? reports/stage3/burst_test_summary.txt
+?? reports/stage3/configuration_arbitration_summary.txt
+?? reports/stage3/configuration_matrix_summary.txt
+?? reports/stage3/development-diagnostics/README.txt
+?? reports/stage3/development-diagnostics/early-arbitration-baud.log
+?? reports/stage3/development-diagnostics/early-fifo-checker.log
+?? reports/stage3/development-diagnostics/early-maximum-checker.log
+?? reports/stage3/development-diagnostics/early-random-pacing.log
+?? reports/stage3/development-diagnostics/manifest-io-retry.log
+?? reports/stage3/error_injection_summary.txt
+?? reports/stage3/exhaustive_byte_results.csv
+?? reports/stage3/exhaustive_byte_summary.txt
+?? reports/stage3/fifo_stress_summary.txt
+?? reports/stage3/integrated/arbitration-1.log
+?? reports/stage3/integrated/burst-1.log
+?? reports/stage3/integrated/compile.log
+?? reports/stage3/integrated/elaborate.log
+?? reports/stage3/integrated/errors-1.log
+?? reports/stage3/integrated/exhaustive-1.log
+?? reports/stage3/integrated/fifo-1.log
+?? reports/stage3/integrated/manifest.log
+?? reports/stage3/integrated/matrix-1.log
+?? reports/stage3/integrated/maximum-1.log
+?? reports/stage3/integrated/modes-1.log
+?? reports/stage3/integrated/performance-1.log
+?? reports/stage3/integrated/random-1.log
+?? reports/stage3/integrated/random-123.log
+?? reports/stage3/integrated/random-2026.log
+?? reports/stage3/integrated/random-42.log
+?? reports/stage3/integrated/random-7.log
+?? reports/stage3/integrated/reset-1.log
+?? reports/stage3/integrated/smoke-1.log
+?? reports/stage3/integrated_coverage_results.csv
+?? reports/stage3/integrated_coverage_summary.txt
+?? reports/stage3/integration_parser_tests.txt
+?? reports/stage3/legacy_parser_tests.txt
+?? reports/stage3/legacy_regression_summary.txt
+?? reports/stage3/maximum_divider_summary.txt
+?? reports/stage3/mode_switching_summary.txt
+?? reports/stage3/negative-control/smoke-1.log
+?? reports/stage3/negative-control/verdict.json
+?? reports/stage3/performance_analytical_rates.csv
+?? reports/stage3/performance_results.csv
+?? reports/stage3/performance_summary.txt
+?? reports/stage3/performance_transactions.csv
+?? reports/stage3/random_regression_summary.txt
+?? reports/stage3/regression_verdict.json
+?? reports/stage3/reset_recovery_summary.txt
+?? reports/stage3/runner_negative_control_summary.txt
+?? reports/stage3/source_integrity.txt
+?? reports/stage3/stage3_summary.txt
+?? reports/stage3/starting_state.txt
+?? reports/stage3/unit_regression_summary.txt
+?? reports/stage3/waveform_manifest.txt
+?? reports/stage3/waveforms/arbitration-1.log
+?? reports/stage3/waveforms/arbitration-verdict.json
+?? reports/stage3/waveforms/compile.log
+?? reports/stage3/waveforms/elaborate.log
+?? reports/stage3/waveforms/errors-1.log
+?? reports/stage3/waveforms/fifo-1.log
+?? reports/stage3/waveforms/fifo-verdict.json
+?? reports/stage3/waveforms/manifest.log
+?? reports/stage3/waveforms/reset-1.log
+?? reports/stage3/waveforms/smoke-1.log
+?? reports/stage3/waveforms/verdict.json
+?? scripts/check_integration_log.ps1
+?? scripts/read_integration_performance.ps1
+?? scripts/run_integration_tests.cmd
+?? scripts/run_integration_tests.ps1
+?? scripts/test_integration_log_checker.ps1
+?? verification/vivado/integration/common/bridge_models.svh
+?? verification/vivado/integration/common/bridge_monitors.svh
+?? verification/vivado/integration/common/bridge_scenarios.svh
+?? verification/vivado/integration/tb_bridge_integrated.sv
+ README.md                     | 2 ++
+ docs/design_issue_register.md | 2 ++
+ docs/regression_workflow.md   | 2 ++
+ 3 files changed, 6 insertions(+)
+

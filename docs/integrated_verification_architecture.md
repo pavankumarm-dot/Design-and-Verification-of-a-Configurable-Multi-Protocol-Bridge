@@ -1,0 +1,13 @@
+# Integrated verification architecture
+
+tb_bridge_integrated is the DUT harness. bridge_models.svh owns configuration, protocol stimulus and expected-data FIFO. bridge_monitors.svh owns the always-listening destination monitors. bridge_scenarios.svh applies the scenario driver. No reference model instantiates the DUT's UART, SPI, I2C or FIFO modules.
+
+UART drive uses the test divider and complete 8N1 symbols. UART monitor detects pin falling start, samples bit centers and checks the stop level and transition grid. SPI source controls CS, clock and MOSI with independently selected half periods; it samples the fixed reply. SPI monitor checks idle polarity, both edge intervals and count, chooses its sample edge by CPHA and reconstructs the payload. I2C source and target apply low or high impedance to resolved pull-up networks. The target checks address, write direction, byte timing, ACK release and STOP, including suppression of the data phase after address NACK.
+
+Configuration stimulus is driven away from rising clk and checked around the commit edge. Serial input timing includes deliberate phase offsets. Outbound SPI sampling uses the stable sampling-edge data. The I2C monitor samples after a one-nanosecond deterministic delta separation. Reset cancels active monitor work and clears source bus drivers.
+
+The scoreboard predicts acceptance before pin injection. An ordered queue stores unique attempt IDs, route, config, byte, expected outcome and stimulus time. Identical bytes remain separate queue records. Each observed outbound frame consumes one expectation and checks route, framing, payload, ACK outcome and I2C address. Unexpected output, mismatched order or data, unresolved obligations, and malformed accounting fail the run. STATUS confirms completion and drain after the last observed frame.
+
+Under overload the known slow destination dispatches one byte before the second can arrive. Eight additional bytes fit; positional predictions distinguish UART/SPI overflow drops and I2C data NACK. Coincidence tests replay a UART source phase after an independently scheduled interval and separately check the physical FIFO boundary occurred. The white-box signals do not select the expected outputs. Reset distinguishes unfinished ingress, RX-valid cancelled before acceptance, and accepted work aborted by reset. Flush cancels the known queued tail while retaining the in-flight expectation. NACKed egress counts as an attempt, never a successful delivery.
+
+Internal valid, pop, start, done and occupancy signals are used only for timing, diagnostic boundary observations and positioning directed tests. The reference payload and outcome come from stimulus and independent pin decoding.

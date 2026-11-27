@@ -1,0 +1,10 @@
+PASS real smoke baseline
+PASS rejected missing pass marker
+PASS rejected missing expected output
+PASS rejected unexpected duplicate output
+PASS rejected timeout
+PASS rejected incomplete simulation
+PASS rejected missing process status
+PASS rejected inconsistent mode counts
+PASS rejected inconsistent delivery summary
+PASS rejected deliberate mismatch marker

@@ -1,0 +1,46 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 09:16:48 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/integrated/xsim_script.tcl
+# xsim {integrated} -testplusarg CASE=maximum -testplusarg SEED=1 -wdb {maximum-1.wdb} -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+TRANSACTION,maximum,1,1,0,a0,a0,0,0,18022173,11796300,18022455,65535,65535,8         66
+INTEGRATION_FAIL case=maximum mode=0 id=1 t=18022512000 bounded end-to-end latency
+MAXIMUM,0,1835012,x
+TRANSACTION,maximum,1,2,1,a1,a1,0,0,6554573,6553500,24577255,65535,8,8         66
+INTEGRATION_FAIL case=maximum mode=1 id=2 t=24577312000 bounded end-to-end latency
+MAXIMUM,1,655502,x
+TRANSACTION,maximum,1,3,2,a2,a2,0,0,57998523,50461950,82576005,65535,8,65535         66
+INTEGRATION_FAIL case=maximum mode=2 id=3 t=83231412000 bounded end-to-end latency
+MAXIMUM,2,5898182,x
+TRANSACTION,maximum,1,4,3,a3,a3,0,0,6557693,6553500,89789275,65535,8,8         66
+INTEGRATION_FAIL case=maximum mode=3 id=4 t=89789332000 bounded end-to-end latency
+MAXIMUM,3,655850,x
+TRANSACTION,maximum,1,5,4,a4,a4,0,0,51773723,50461950,141563225,16,8,65535         66
+INTEGRATION_FAIL case=maximum mode=4 id=5 t=142218632000 bounded end-to-end latency
+MAXIMUM,4,5242952,x
+TRANSACTION,maximum,1,6,5,a5,a5,0,0,11800493,11796300,154019295,16,65535,8         66
+INTEGRATION_FAIL case=maximum mode=5 id=6 t=154019352000 bounded end-to-end latency
+MAXIMUM,5,1180130,x
+MODE_RESULT,0,1,1,18022173,x,x,0000000000000000000000010000000000000000000000000000000000000000
+MODE_RESULT,1,1,1,6554573,x,x,0000000000000000000000020000000000000000000000000000000000000000
+MODE_RESULT,2,1,1,57998523,x,x,0000000000000000000000040000000000000000000000000000000000000000
+MODE_RESULT,3,1,1,6557693,x,x,0000000000000000000000080000000000000000000000000000000000000000
+MODE_RESULT,4,1,1,51773723,x,x,0000000000000000000000100000000000000000000000000000000000000000
+MODE_RESULT,5,1,1,11800493,x,x,0000000000000000000000200000000000000000000000000000000000000000
+OCCUPANCY,003,1
+ACCOUNT,6,6,6,0,0,6,6,0,0,0,0,0
+INTEGRATION_RESULT maximum seed=1 checks=141 failures=6 delivered=6
+$finish called at time : 154019352 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/integration/common/bridge_scenarios.svh" Line 359
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 236.602 ; gain = 0.000
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 09:16:56 2026...
+EXIT_CODE=0

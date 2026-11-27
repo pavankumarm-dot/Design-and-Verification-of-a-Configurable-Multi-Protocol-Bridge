@@ -1,0 +1,73 @@
+Clock period 10 ns (100 MHz simulation assumption).
+All 216 sampled pin-duration and request-to-done measurements matched the analytical state machines.
+Lossless throughput uses 32 deliveries. Steady estimate uses 23 intervals between deliveries 5 and 28.
+Controlled overload uses two 12-frame windows on every route. Overload latency was not sampled separately.
+
+Mode Category       Samples MeanLatencyCycles PayloadBytesPerSecond SteadyPayloadBytesPerSecond MaximumFifoOccupancy
+---- --------       ------- ----------------- --------------------- --------------------------- --------------------
+   0 minimum              1 115.3                                                                                  1
+   0 default              1 301.3                                                                                  1
+   0 intermediate         1 533.3                                                                                  1
+   0 maximum              1 1802217.3                                                                              1
+   0 lossless_burst      32 301.444           607187.583            624490.904                                     1
+   0 overload            18                   13873.228                                                            8
+   1 minimum              1 147.3                                                                                  1
+   1 default              1 267.3                                                                                  1
+   1 intermediate         1 417.3                                                                                  1
+   1 maximum              1 655457.3                                                                               1
+   1 lossless_burst      32 318.444           541711.809            555153.271                                     1
+   1 overload            18                   1999.391                                                             8
+   2 minimum              1 359.3                                                                                  1
+   2 default              1 789.3                                                                                  1
+   2 intermediate         1 1800.3                                                                                 1
+   2 maximum              1 5799852.3                                                                              1
+   2 lossless_burst      32 1397.444          122071.244            124979.623                                     1
+   2 overload            18                   3124.206                                                             8
+   3 minimum              1 459.3                                                                                  1
+   3 default              1 579.3                                                                                  1
+   3 intermediate         1 729.3                                                                                  1
+   3 maximum              1 655769.3                                                                               1
+   3 lossless_burst      32 682.975           169966.856            170914.766                                     1
+   3 overload            18                   1249.221                                                             8
+   4 minimum              1 423.3                                                                                  1
+   4 default              1 739.3                                                                                  1
+   4 intermediate         1 1608.3                                                                                 1
+   4 maximum              1 5177372.3                                                                              1
+   4 lossless_burst      32 1249.444          135672.554            138863.732                                     1
+   4 overload            18                   3123.513                                                             8
+   5 minimum              1 491.3                                                                                  1
+   5 default              1 563.3                                                                                  1
+   5 intermediate         1 653.3                                                                                  1
+   5 maximum              1 1180049.3                                                                              1
+   5 lossless_burst      32 666.975           170111.423            170914.766                                     1
+   5 overload            18                   13793.283                                                            8
+
+
+
+Steady-state source-limited rate versus observed:
+
+Mode SourcePeriodNs SourceLimitedBytesPerSecond MeasuredSteadyBytesPerSecond PercentageDifference
+---- -------------- --------------------------- ---------------------------- --------------------
+   0           1601                  624609.619 624490.904                                 -0.019
+   1           1801                  555247.085 555153.271                                 -0.017
+   2           8001                  124984.377 124979.623                                 -0.004
+   3           5851                  170910.955 170914.766                                  0.002
+   4           7201                  138869.601 138863.732                                 -0.004
+   5           5851                  170910.955 170914.766                                  0.002
+
+
+
+Maximum-divider completion observations:
+
+Mode EndToEndPinCycles RequestToEngineDoneCycles EndToEndCompletionObservedCycles MaximumBoundCycles
+---- ----------------- ------------------------- -------------------------------- ------------------
+   0         1802217.3                   1179630                        1802219.3            1835012
+   1          655457.3                    655350                         655459.3             655502
+   2         5799852.3                   5242800                        5865389.3            5898182
+   3          655769.3                    655350                         655771.3             655850
+   4         5177372.3                   5242800                        5242909.3            5242952
+   5         1180049.3                   1179630                        1180051.3            1180130
+
+
+
+No FPGA Fmax or hardware throughput was measured.

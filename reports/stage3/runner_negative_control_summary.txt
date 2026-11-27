@@ -1,0 +1,13 @@
+Hardware-independent negative tests
+Injected expected-byte mismatch: XSim exit 0, regression runner exit 1 and FAIL.
+Parser fixtures also reject missing output, duplicate output, missing/late completion, timeout, malformed accounting and missing overall marker.
+PASS real smoke baseline
+PASS rejected missing pass marker
+PASS rejected missing expected output
+PASS rejected unexpected duplicate output
+PASS rejected timeout
+PASS rejected incomplete simulation
+PASS rejected missing process status
+PASS rejected inconsistent mode counts
+PASS rejected inconsistent delivery summary
+PASS rejected deliberate mismatch marker

@@ -1,0 +1,28 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 09:16:35 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/integrated/xsim_script.tcl
+# xsim {integrated} -testplusarg CASE=fifo -testplusarg SEED=1 -wdb {fifo-1.wdb} -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+INTEGRATION_FAIL case=fifo mode=0 id=83 t=27467811000 STATUS mask=0f03 expected=0401 observed=0301
+MODE_RESULT,0,21,19,72430,x,x,000000000000000000000020000000000000000000000000000001ff000001ff
+MODE_RESULT,1,20,19,501070,x,x,000000000000000000000020000000000000000000000000000001ff000001ff
+MODE_RESULT,2,0,0,x,x,x,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,3,20,19,804190,x,x,000000000000000000000020000000000000000000000000000001ff000001ff
+MODE_RESULT,4,0,0,x,x,x,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,5,0,0,x,x,x,0000000000000000000000000000000000000000000000000000000000000000
+OCCUPANCY,1ff,8
+ACCOUNT,83,83,65,18,0,61,61,0,4,0,0,0
+INTEGRATION_RESULT fifo seed=1 checks=573 failures=1 delivered=61
+$finish called at time : 27538292 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/integration/common/bridge_scenarios.svh" Line 359
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 09:16:37 2026...
+EXIT_CODE=0

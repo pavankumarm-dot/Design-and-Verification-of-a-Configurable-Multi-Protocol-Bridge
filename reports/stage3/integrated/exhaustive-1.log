@@ -1,0 +1,27 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 09:33:32 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/integrated/xsim_script.tcl
+# xsim {integrated} -testplusarg CASE=exhaustive -testplusarg SEED=1 -wdb {exhaustive-1.wdb} -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+MODE_RESULT,0,256,256,3011,3019,771838,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,1,256,256,2671,2679,684798,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,2,256,256,7891,7899,2021118,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,3,256,256,5791,5799,1483518,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,4,256,256,7391,7399,1893118,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,5,256,256,5631,5639,1442558,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+OCCUPANCY,003,1
+ACCOUNT,1536,1536,1536,0,0,1536,1536,0,0,0,0,0,0,0,0
+INTEGRATION_RESULT exhaustive seed=1 checks=12891 failures=0 delivered=1536
+$finish called at time : 8426592 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/integration/common/bridge_scenarios.svh" Line 435
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 09:33:34 2026...
+EXIT_CODE=0

@@ -1,0 +1,25 @@
+Mandatory Stage 3 scenario bins by group. This coverage is separate from the 108 legacy bins and from RTL code coverage.
+
+Group                                               Defined  Hit Uncovered Excluded Rationale                                                             
+-----                                               -------  --- --------- -------- ---------                                                             
+valid route                                               6    6         0        0 Six independent outputs                                               
+route x byte                                           1536 1536         0        0 Pin-validated 256-bit bitmaps                                         
+SPI mode x route                                         16   16         0        0 Four SPI configs on each SPI route                                    
+I2C address x route                                      20   20         0        0 Five nonreserved addresses on each I2C route                          
+divider class x route                                    24   24         0        0 Min/default/intermediate matrix plus six maximum routes               
+valid distinct ordered transitions                       30   30         0        6 Same-mode writes exercised separately                                 
+invalid ordered transitions                              26   26         0        2 Invalid self-transition outside distinct transition grid              
+burst length x route                                     42   42         0        0 7 lengths on 6 routes                                                 
+FIFO occupancy                                            9    9         0        0 Occupancy 0 through 8 only                                            
+FIFO simultaneous write/read boundaries                   2    2         0        0 Pin-scheduled partial and full                                        
+FIFO UART/SPI overflow, I2C capacity NACK and flush       4    4         0        0 Checked outcomes, sticky flags and ordered recovery in fifo           
+configuration accept/reject                               2    2         0        0 Readback and sticky error in arbitration                              
+UART framing and I2C destination address/data NACK        3    3         0        0 Independent decoder and sticky checks in errors                       
+SPI partial source length                                 7    7         0        0 No conversion at lengths 1 through 7, then successful recovery        
+reset during ingress, buffering, egress                   3    3         0        0 Independent cancellation and recovery in reset                        
+recovery after error                                      1    1         0        0 Successful conversion following error handling                        
+asynchronous phase characterization                       0    0         0        1 One pre-observation write measured, outside mandatory synchronous bins
+
+
+
+Totals defined=1731 hit=1731 uncovered=0

@@ -1,0 +1,14 @@
+XSim 2026.1 VCD waveform manifest. Source timebase is 1 ps. Intervals below use ns.
+Run from repository root in PowerShell: & .\scripts\run_integration_tests.ps1 -Tests smoke,fifo,arbitration,errors,reset -Waves
+Captured scopes: tb_bridge_integrated and dut. See docs/waveform_viewing_guide.md.
+UART to SPI | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/smoke-1.vcd | reports/stage3/waveforms/smoke-1.log | expected=00 observed=00 | ns=282..3295
+SPI to UART | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/smoke-1.vcd | reports/stage3/waveforms/smoke-1.log | expected=00 observed=00 | ns=6592..9265
+UART to I2C | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/smoke-1.vcd | reports/stage3/waveforms/smoke-1.log | expected=00 observed=00 | ns=12222..20115
+I2C to UART | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/smoke-1.vcd | reports/stage3/waveforms/smoke-1.log | expected=00 observed=00 | ns=28452..34245
+SPI to I2C | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/smoke-1.vcd | reports/stage3/waveforms/smoke-1.log | expected=00 observed=00 | ns=40322..47715
+I2C to SPI | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/smoke-1.vcd | reports/stage3/waveforms/smoke-1.log | expected=00 observed=00 | ns=55552..61185
+FIFO full | build/stage3/run-7a58488a46c048a5a8aeda473af87972/fifo-1.vcd | reports/stage3/waveforms/fifo-1.log | expected=8 observed=8 | center=3915ns, inspect +/-1000ns | dut.fifo_count, dut.fifo_ovf, dut.fifo_rd
+Configuration rejection | build/stage3/run-889af41ec2b648bcbfae453aa53ca4b1/arbitration-1.vcd | reports/stage3/waveforms/arbitration-1.log | expected=reject observed=cfg_rej high | center=301ns, inspect +/-60ns | cfg_we, cfg_addr, cfg_rdata, dut.cfg_rej
+I2C address NACK | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/errors-1.vcd | reports/stage3/waveforms/errors-1.log | expected=NACK before data observed=NACK/no data | ns=7635..10915 | mscl, msda, dut.i2c_nack_a
+UART framing error | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/errors-1.vcd | reports/stage3/waveforms/errors-1.log | expected=sticky frame error/no output observed=err_frame high | center=2105ns, inspect -1700ns through +500ns | uart_rxd, dut.uart_rx_err, dut.u_ctl.err_frame
+Reset while SPI selected | build/stage3/run-64e11e4aad4b48d68ef763a95e2ce374/reset-1.vcd | reports/stage3/waveforms/reset-1.log | expected=abort and deselect observed=rst_n fell while CS active | center=22461ns, inspect +/-100ns | rst_n, spi_m_cs_n, spi_m_sclk

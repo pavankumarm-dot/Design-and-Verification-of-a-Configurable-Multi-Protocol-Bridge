@@ -1,0 +1,24 @@
+starting PASS 3537 checks, 9 benches
+Build build/stage2/unit-6a6f89cf2e8e48b09a9fe6c42ffa0f7c
+uart_tx checks=173 PASS
+uart_rx checks=12 PASS
+spi_master checks=262 PASS
+spi_slave checks=8 PASS
+i2c_master checks=149 PASS
+i2c_slave checks=27 PASS
+fifo checks=2607 PASS
+config_register checks=251 PASS
+config_lock checks=48 PASS
+
+final PASS 3537 checks, 9 benches
+Build build/stage2/unit-2a0c6e56b19043cc9f9961eb321c56fa
+uart_tx checks=173 PASS
+uart_rx checks=12 PASS
+spi_master checks=262 PASS
+spi_slave checks=8 PASS
+i2c_master checks=149 PASS
+i2c_slave checks=27 PASS
+fifo checks=2607 PASS
+config_register checks=251 PASS
+config_lock checks=48 PASS
+
