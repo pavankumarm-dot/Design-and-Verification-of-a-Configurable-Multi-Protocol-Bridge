@@ -1,0 +1,61 @@
+ M README.md
+ M docs/design_issue_register.md
+ M docs/regression_workflow.md
+ M docs/structural_coverage_limitation.md
+ M docs/verification_signoff.md
+ M scripts/invoke_vivado_tool.ps1
+ M scripts/run_full_verification.ps1
+?? docs/stage4_final_verification_signoff.md
+?? docs/stage4b_structural_coverage_recovery.md
+?? docs/structural_coverage_closure.md
+?? docs/structural_coverage_reporting_workflow.md
+?? docs/structural_coverage_results.md
+?? reports/stage4b/artifact_manifest.csv
+?? reports/stage4b/assertion_activation_summary.txt
+?? reports/stage4b/baseline_structural_coverage.csv
+?? reports/stage4b/baseline_structural_coverage_summary.txt
+?? reports/stage4b/closure_iteration_summary.txt
+?? reports/stage4b/coverage_before_after.csv
+?? reports/stage4b/coverage_exclusion_review.txt
+?? reports/stage4b/coverage_gap_analysis.txt
+?? reports/stage4b/coverage_merge_compatibility.csv
+?? reports/stage4b/coverage_merge_summary.txt
+?? reports/stage4b/coverage_runner_negative_controls.txt
+?? reports/stage4b/database_integrity.txt
+?? reports/stage4b/database_inventory.csv
+?? reports/stage4b/final_coverage_summary.txt
+?? reports/stage4b/final_git_status.txt
+?? reports/stage4b/final_regression_summary.txt
+?? reports/stage4b/final_structural_coverage.csv
+?? reports/stage4b/functional_coverage_summary.txt
+?? reports/stage4b/individual_database_results.csv
+?? reports/stage4b/individual_report_summary.txt
+?? reports/stage4b/integrated_coverage.svg
+?? reports/stage4b/module_coverage_analysis.txt
+?? reports/stage4b/module_coverage_before_after.csv
+?? reports/stage4b/module_coverage_breakdown.csv
+?? reports/stage4b/original_closure_impact.csv
+?? reports/stage4b/original_closure_impact_summary.txt
+?? reports/stage4b/proposed_coverage_exclusions.csv
+?? reports/stage4b/regression-enhanced.log
+?? reports/stage4b/regression-integrated.log
+?? reports/stage4b/regression-legacy-retry.log
+?? reports/stage4b/regression-legacy.log
+?? reports/stage4b/regression-parsers.log
+?? reports/stage4b/regression-unit.log
+?? reports/stage4b/regression_verdict.json
+?? reports/stage4b/source_integrity.txt
+?? reports/stage4b/stage4b_summary.txt
+?? reports/stage4b/starting_state.txt
+?? reports/stage4b/targeted_closure_results.csv
+?? reports/stage4b/targeted_closure_test_plan.txt
+?? reports/stage4b/uncovered_items.csv
+?? reports/stage4b/verification_signoff.txt
+?? reports/stage4b/xcrg_capability_summary.txt
+?? reports/stage4b/xcrg_license_probe.log
+?? reports/stage4b/xcrg_license_probe.txt
+?? scripts/check_structural_coverage.py
+?? scripts/run_structural_coverage.ps1
+?? scripts/test_structural_coverage_checker.py
+?? verification/vivado/coverage/tb_flush_handoff.sv
+?? reports/stage4b/final_git_status.txt

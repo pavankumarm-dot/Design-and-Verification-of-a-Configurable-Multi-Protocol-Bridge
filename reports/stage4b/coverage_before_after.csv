@@ -1,0 +1,5 @@
+Metric,Covered,Total,Uncovered,Percent,Goal,Scope,Baseline28,FinalComparable
+statement,447,453,6,98.68,95,Integrated 16-snapshot native source projection,Unavailable,Unavailable
+branch,366,382,16,95.81,90,Integrated 16-snapshot native source projection,Unavailable,Unavailable
+condition,162,164,2,98.78,90,Integrated 16-snapshot native source projection,Unavailable,Unavailable
+toggle,778,1122,344,69.34,90,Integrated 16-snapshot native source projection,Unavailable,Unavailable

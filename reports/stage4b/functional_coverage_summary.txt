@@ -1,0 +1,1 @@
+Original legacy runner validated all 108 functional bins and both 133/133 seeds. Original integrated runner validated all 16 scenarios including 1,536 exhaustive conversions and 1,000 randomized deliveries. The Stage 3 1,731-bin functional inventory remains preserved; repeated runs are not added to the independent check count.

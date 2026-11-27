@@ -1,0 +1,7 @@
+﻿# Structural coverage closure
+
+The integrated baseline exposed FIFO line 41 `(!flush)__FALSE` as a zero-hit condition. This outcome is covered in the standalone FIFO baseline. The new top-level test `tb_flush_handoff` uses legal SPI ingress and a host CTRL flush in the receive-valid cycle. Its four checks verify status, suppression of the flushed byte and successful UART recovery. The standalone XCRG reports for this bridge scenario record 6/6 FIFO condition outcomes compared with 5/6 in the integrated group. The diagnostic mixed-hierarchy merge still reports 5/6 and changes the FIFO branch denominator from 16 to 12 and the toggle denominator from 148 to 36. These artifacts cannot establish a monotonic before/after union.
+
+SPI master initial polarity alignment is absent in the integrated projection and observed twice in the retained SPI master unit snapshot. The original Stage 4 closure scenario independently covers UART RX and SPI slave behavior. Adding it to the native integrated merge raises the SPI slave toggle numerator from 26 to 70 of 74 while UART RX drops from 68 to 40 of 126. These projections cannot establish the original closure's exact incremental items.
+
+The [gap inventory](../reports/stage4b/uncovered_items.csv) preserves zero-hit details. Default controller and I2C master state branches are defensive candidates. Unclassified conditions and toggles require further review. No exclusion specification was applied and no unresolved item was removed.

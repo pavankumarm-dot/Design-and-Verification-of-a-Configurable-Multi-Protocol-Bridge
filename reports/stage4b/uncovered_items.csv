@@ -1,0 +1,96 @@
+Item,Module,Source,Line,Metric,Detail,Category,Disposition
+i2c_master:120:statement:1,i2c_master,rtl/i2c_master.sv,120,statement,execution default: state <= S_IDLE;,C,Default state recovery. Legal next-state assignments enter enumerated states.
+i2c_master:120:branch:2,i2c_master,rtl/i2c_master.sv,120,branch,0T default: state <= S_IDLE;,C,Default state recovery. Legal next-state assignments enter enumerated states.
+i2c_master:32:toggle:3,i2c_master,rtl/i2c_master.sv,32,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:32:toggle:4,i2c_master,rtl/i2c_master.sv,32,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:34:toggle:5,i2c_master,rtl/i2c_master.sv,34,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:34:toggle:6,i2c_master,rtl/i2c_master.sv,34,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:35:toggle:7,i2c_master,rtl/i2c_master.sv,35,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:35:toggle:8,i2c_master,rtl/i2c_master.sv,35,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:35:toggle:9,i2c_master,rtl/i2c_master.sv,35,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:35:toggle:10,i2c_master,rtl/i2c_master.sv,35,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:36:toggle:11,i2c_master,rtl/i2c_master.sv,36,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:36:toggle:12,i2c_master,rtl/i2c_master.sv,36,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:36:toggle:13,i2c_master,rtl/i2c_master.sv,36,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_master:36:toggle:14,i2c_master,rtl/i2c_master.sv,36,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:65:statement:15,i2c_slave,rtl/i2c_slave.sv,65,statement,execution 65,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:44:toggle:16,i2c_slave,rtl/i2c_slave.sv,44,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:44:toggle:17,i2c_slave,rtl/i2c_slave.sv,44,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:33:toggle:18,i2c_slave,rtl/i2c_slave.sv,33,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:33:toggle:19,i2c_slave,rtl/i2c_slave.sv,33,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:35:toggle:20,i2c_slave,rtl/i2c_slave.sv,35,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:35:toggle:21,i2c_slave,rtl/i2c_slave.sv,35,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:38:toggle:22,i2c_slave,rtl/i2c_slave.sv,38,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:38:toggle:23,i2c_slave,rtl/i2c_slave.sv,38,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:39:toggle:24,i2c_slave,rtl/i2c_slave.sv,39,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+i2c_slave:39:toggle:25,i2c_slave,rtl/i2c_slave.sv,39,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+protocol_router:81:statement:26,protocol_router,rtl/protocol_router.sv,81,statement,execution default:begin sink_busy = 1'b ...,I,Default sink selector. Invalid-mode behavioral tests pass; source branch mapping needs review.
+protocol_router:64:branch:27,protocol_router,rtl/protocol_router.sv,64,branch,0T default: ;,I,Unresolved at this item identity; review native detail and legal stimulus.
+protocol_router:81:branch:28,protocol_router,rtl/protocol_router.sv,81,branch,0T default:begin sink_busy = 1'b ...,I,Default sink selector. Invalid-mode behavioral tests pass; source branch mapping needs review.
+bridge_top:42:toggle:29,bridge_top,rtl/bridge_top.sv,42,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:42:toggle:30,bridge_top,rtl/bridge_top.sv,42,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:42:toggle:31,bridge_top,rtl/bridge_top.sv,42,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:42:toggle:32,bridge_top,rtl/bridge_top.sv,42,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:42:toggle:33,bridge_top,rtl/bridge_top.sv,42,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:42:toggle:34,bridge_top,rtl/bridge_top.sv,42,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:46:toggle:35,bridge_top,rtl/bridge_top.sv,46,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:46:toggle:36,bridge_top,rtl/bridge_top.sv,46,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:54:toggle:37,bridge_top,rtl/bridge_top.sv,54,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:54:toggle:38,bridge_top,rtl/bridge_top.sv,54,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:57:toggle:39,bridge_top,rtl/bridge_top.sv,57,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:57:toggle:40,bridge_top,rtl/bridge_top.sv,57,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:60:toggle:41,bridge_top,rtl/bridge_top.sv,60,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:60:toggle:42,bridge_top,rtl/bridge_top.sv,60,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:60:toggle:43,bridge_top,rtl/bridge_top.sv,60,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:60:toggle:44,bridge_top,rtl/bridge_top.sv,60,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:60:toggle:45,bridge_top,rtl/bridge_top.sv,60,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:60:toggle:46,bridge_top,rtl/bridge_top.sv,60,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:62:toggle:47,bridge_top,rtl/bridge_top.sv,62,toggle,rise wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+bridge_top:62:toggle:48,bridge_top,rtl/bridge_top.sv,62,toggle,fall wire,I,Unresolved at this item identity; review native detail and legal stimulus.
+config_register:26:statement:49,config_register,rtl/config_register.sv,26,statement,execution 26,I,Unresolved at this item identity; review native detail and legal stimulus.
+fifo:12:statement:50,fifo,rtl/fifo.sv,12,statement,execution 12,I,Unresolved at this item identity; review native detail and legal stimulus.
+fifo:41:condition:51,fifo,rtl/fifo.sv,41,condition,(!flush)__FALSE (!flush)__FALSE,B,Concurrent CTRL flush and source-valid handoff. Unit FIFO and the new top-level test hit this outcome.
+bridge_controller:74:statement:52,bridge_controller,rtl/bridge_controller.sv,74,statement,execution default: state <= C_IDLE;,C,Default state recovery. Legal state transitions do not target the default arm.
+bridge_controller:74:branch:53,bridge_controller,rtl/bridge_controller.sv,74,branch,0T default: state <= C_IDLE;,C,Default state recovery. Legal state transitions do not target the default arm.
+uart_rx:41:statement:54,uart_rx,rtl/uart_rx.sv,41,statement,execution 41,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:22:toggle:55,uart_rx,rtl/uart_rx.sv,22,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:22:toggle:56,uart_rx,rtl/uart_rx.sv,22,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:24:toggle:57,uart_rx,rtl/uart_rx.sv,24,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:24:toggle:58,uart_rx,rtl/uart_rx.sv,24,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:25:toggle:59,uart_rx,rtl/uart_rx.sv,25,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:25:toggle:60,uart_rx,rtl/uart_rx.sv,25,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:26:toggle:61,uart_rx,rtl/uart_rx.sv,26,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_rx:26:toggle:62,uart_rx,rtl/uart_rx.sv,26,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_tx:36:statement:63,uart_tx,rtl/uart_tx.sv,36,statement,execution 36,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_tx:21:toggle:64,uart_tx,rtl/uart_tx.sv,21,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_tx:21:toggle:65,uart_tx,rtl/uart_tx.sv,21,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_tx:22:toggle:66,uart_tx,rtl/uart_tx.sv,22,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_tx:22:toggle:67,uart_tx,rtl/uart_tx.sv,22,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_tx:23:toggle:68,uart_tx,rtl/uart_tx.sv,23,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+uart_tx:23:toggle:69,uart_tx,rtl/uart_tx.sv,23,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:47:statement:70,spi_slave,rtl/spi_slave.sv,47,statement,execution 47,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:24:toggle:71,spi_slave,rtl/spi_slave.sv,24,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:24:toggle:72,spi_slave,rtl/spi_slave.sv,24,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:26:toggle:73,spi_slave,rtl/spi_slave.sv,26,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:26:toggle:74,spi_slave,rtl/spi_slave.sv,26,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:28:toggle:75,spi_slave,rtl/spi_slave.sv,28,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:28:toggle:76,spi_slave,rtl/spi_slave.sv,28,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:28:toggle:77,spi_slave,rtl/spi_slave.sv,28,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:28:toggle:78,spi_slave,rtl/spi_slave.sv,28,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:29:toggle:79,spi_slave,rtl/spi_slave.sv,29,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:29:toggle:80,spi_slave,rtl/spi_slave.sv,29,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:29:toggle:81,spi_slave,rtl/spi_slave.sv,29,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:29:toggle:82,spi_slave,rtl/spi_slave.sv,29,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:30:toggle:83,spi_slave,rtl/spi_slave.sv,30,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_slave:30:toggle:84,spi_slave,rtl/spi_slave.sv,30,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:75:statement:85,spi_master,rtl/spi_master.sv,75,statement,execution cs_n <= 1'b0;,A,Standalone SPI baseline exercises deferred CS assertion.
+spi_master:73:branch:86,spi_master,rtl/spi_master.sv,73,branch,0T if (cs_n) begin,A,Standalone SPI baseline hits CS-high setup branch twice.
+spi_master:59:condition:87,spi_master,rtl/spi_master.sv,59,condition,(sclk != cpol)__TRUE (sclk != cpol)__TRUE,A,Standalone SPI baseline hits polarity mismatch twice. Integrated traffic allows idle clock alignment before start.
+spi_master:29:toggle:88,spi_master,rtl/spi_master.sv,29,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:29:toggle:89,spi_master,rtl/spi_master.sv,29,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:31:toggle:90,spi_master,rtl/spi_master.sv,31,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:31:toggle:91,spi_master,rtl/spi_master.sv,31,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:31:toggle:92,spi_master,rtl/spi_master.sv,31,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:31:toggle:93,spi_master,rtl/spi_master.sv,31,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:32:toggle:94,spi_master,rtl/spi_master.sv,32,toggle,rise reg,I,Unresolved at this item identity; review native detail and legal stimulus.
+spi_master:32:toggle:95,spi_master,rtl/spi_master.sv,32,toggle,fall reg,I,Unresolved at this item identity; review native detail and legal stimulus.

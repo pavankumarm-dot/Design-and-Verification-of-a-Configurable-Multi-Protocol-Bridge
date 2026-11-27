@@ -1,0 +1,45 @@
+Report,Module,Metric,Total,Covered,Uncovered,XcrgPercent,Status
+integrated-plus-both-closures,i2c_slave,statement,65,62,3,95.3846,valid
+integrated-plus-both-closures,i2c_slave,branch,40,22,18,55.0,valid
+integrated-plus-both-closures,i2c_slave,condition,12,10,2,83.3333,valid
+integrated-plus-both-closures,i2c_slave,toggle,50,20,30,40.0,valid
+integrated-plus-both-closures,protocol_router,statement,40,26,14,65.0,valid
+integrated-plus-both-closures,protocol_router,branch,32,0,32,0.0,valid
+integrated-plus-both-closures,protocol_router,condition,10,8,2,80.0,valid
+integrated-plus-both-closures,protocol_router,toggle,,,,,not exposed
+integrated-plus-both-closures,spi_master,statement,56,51,5,91.0714,valid
+integrated-plus-both-closures,spi_master,branch,34,18,16,52.9412,valid
+integrated-plus-both-closures,spi_master,condition,22,18,4,81.8182,valid
+integrated-plus-both-closures,spi_master,toggle,112,20,92,17.85,valid
+integrated-plus-both-closures,uart_tx,statement,36,36,0,100.0,valid
+integrated-plus-both-closures,uart_tx,branch,22,12,10,54.5455,valid
+integrated-plus-both-closures,uart_tx,condition,12,12,0,100.0,valid
+integrated-plus-both-closures,uart_tx,toggle,90,12,78,13.33,valid
+integrated-plus-both-closures,uart_rx,statement,41,41,0,100.0,valid
+integrated-plus-both-closures,uart_rx,branch,30,28,2,93.3333,valid
+integrated-plus-both-closures,uart_rx,condition,20,20,0,100.0,valid
+integrated-plus-both-closures,uart_rx,toggle,126,40,86,31.74,valid
+integrated-plus-both-closures,spi_slave,statement,47,47,0,100.0,valid
+integrated-plus-both-closures,spi_slave,branch,26,26,0,100.0,valid
+integrated-plus-both-closures,spi_slave,condition,8,8,0,100.0,valid
+integrated-plus-both-closures,spi_slave,toggle,74,70,4,94.59,valid
+integrated-plus-both-closures,bridge_controller,statement,35,34,1,97.1429,valid
+integrated-plus-both-closures,bridge_controller,branch,26,18,8,69.2308,valid
+integrated-plus-both-closures,bridge_controller,condition,8,8,0,100.0,valid
+integrated-plus-both-closures,bridge_controller,toggle,16,8,8,50.0,valid
+integrated-plus-both-closures,bridge_top,statement,0,0,0,,valid
+integrated-plus-both-closures,bridge_top,branch,,,,,not exposed
+integrated-plus-both-closures,bridge_top,condition,,,,,not exposed
+integrated-plus-both-closures,bridge_top,toggle,376,142,234,37.76,valid
+integrated-plus-both-closures,config_register,statement,26,26,0,100.0,valid
+integrated-plus-both-closures,config_register,branch,34,4,30,11.7647,valid
+integrated-plus-both-closures,config_register,condition,10,10,0,100.0,valid
+integrated-plus-both-closures,config_register,toggle,12,8,4,66.66,valid
+integrated-plus-both-closures,fifo,statement,12,12,0,100.0,valid
+integrated-plus-both-closures,fifo,branch,12,12,0,100.0,valid
+integrated-plus-both-closures,fifo,condition,6,5,1,83.3333,valid
+integrated-plus-both-closures,fifo,toggle,36,7,29,19.44,valid
+integrated-plus-both-closures,i2c_master,statement,95,24,71,25.2632,valid
+integrated-plus-both-closures,i2c_master,branch,72,6,66,8.33333,valid
+integrated-plus-both-closures,i2c_master,condition,56,6,50,10.7143,valid
+integrated-plus-both-closures,i2c_master,toggle,118,2,116,1.69,valid

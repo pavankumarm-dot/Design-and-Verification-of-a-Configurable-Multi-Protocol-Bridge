@@ -1,0 +1,45 @@
+Report,Module,Metric,Total,Covered,Uncovered,XcrgPercent,Status
+merge-tb_bridge_integrated,i2c_master,statement,95,94,1,98.9474,valid
+merge-tb_bridge_integrated,i2c_master,branch,106,104,2,98.1132,valid
+merge-tb_bridge_integrated,i2c_master,condition,56,56,0,100.0,valid
+merge-tb_bridge_integrated,i2c_master,toggle,118,72,46,61.01,valid
+merge-tb_bridge_integrated,i2c_slave,statement,65,65,0,100.0,valid
+merge-tb_bridge_integrated,i2c_slave,branch,40,40,0,100.0,valid
+merge-tb_bridge_integrated,i2c_slave,condition,12,12,0,100.0,valid
+merge-tb_bridge_integrated,i2c_slave,toggle,50,20,30,40.0,valid
+merge-tb_bridge_integrated,protocol_router,statement,40,37,3,92.5,valid
+merge-tb_bridge_integrated,protocol_router,branch,32,28,4,87.5,valid
+merge-tb_bridge_integrated,protocol_router,condition,10,10,0,100.0,valid
+merge-tb_bridge_integrated,protocol_router,toggle,,,,,not exposed
+merge-tb_bridge_integrated,bridge_top,statement,0,0,0,,valid
+merge-tb_bridge_integrated,bridge_top,branch,,,,,not exposed
+merge-tb_bridge_integrated,bridge_top,condition,,,,,not exposed
+merge-tb_bridge_integrated,bridge_top,toggle,376,334,42,88.82,valid
+merge-tb_bridge_integrated,config_register,statement,26,26,0,100.0,valid
+merge-tb_bridge_integrated,config_register,branch,34,34,0,100.0,valid
+merge-tb_bridge_integrated,config_register,condition,10,10,0,100.0,valid
+merge-tb_bridge_integrated,config_register,toggle,12,12,0,100.0,valid
+merge-tb_bridge_integrated,fifo,statement,12,12,0,100.0,valid
+merge-tb_bridge_integrated,fifo,branch,16,16,0,100.0,valid
+merge-tb_bridge_integrated,fifo,condition,6,5,1,83.3333,valid
+merge-tb_bridge_integrated,fifo,toggle,148,148,0,100.0,valid
+merge-tb_bridge_integrated,bridge_controller,statement,35,34,1,97.1429,valid
+merge-tb_bridge_integrated,bridge_controller,branch,36,34,2,94.4444,valid
+merge-tb_bridge_integrated,bridge_controller,condition,8,8,0,100.0,valid
+merge-tb_bridge_integrated,bridge_controller,toggle,16,16,0,100.0,valid
+merge-tb_bridge_integrated,uart_rx,statement,41,41,0,100.0,valid
+merge-tb_bridge_integrated,uart_rx,branch,30,28,2,93.3333,valid
+merge-tb_bridge_integrated,uart_rx,condition,20,20,0,100.0,valid
+merge-tb_bridge_integrated,uart_rx,toggle,126,68,58,53.96,valid
+merge-tb_bridge_integrated,uart_tx,statement,36,36,0,100.0,valid
+merge-tb_bridge_integrated,uart_tx,branch,22,20,2,90.9091,valid
+merge-tb_bridge_integrated,uart_tx,condition,12,12,0,100.0,valid
+merge-tb_bridge_integrated,uart_tx,toggle,90,36,54,40.0,valid
+merge-tb_bridge_integrated,spi_slave,statement,47,47,0,100.0,valid
+merge-tb_bridge_integrated,spi_slave,branch,26,26,0,100.0,valid
+merge-tb_bridge_integrated,spi_slave,condition,8,8,0,100.0,valid
+merge-tb_bridge_integrated,spi_slave,toggle,74,26,48,35.13,valid
+merge-tb_bridge_integrated,spi_master,statement,56,55,1,98.2143,valid
+merge-tb_bridge_integrated,spi_master,branch,40,36,4,90.0,valid
+merge-tb_bridge_integrated,spi_master,condition,22,21,1,95.4545,valid
+merge-tb_bridge_integrated,spi_master,toggle,112,46,66,41.07,valid

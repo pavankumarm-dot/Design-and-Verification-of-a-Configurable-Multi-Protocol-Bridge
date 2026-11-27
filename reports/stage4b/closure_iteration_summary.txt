@@ -1,0 +1,1 @@
+One evidence-driven iteration. Four checks PASS. The standalone bridge closure report shows FIFO condition 6/6, compared with 5/6 in the 16-snapshot integrated projection. Native mixed-hierarchy merge leaves it at 5/6 and changes denominators. No aggregate improvement assigned.

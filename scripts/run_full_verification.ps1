@@ -1,12 +1,13 @@
 param(
-    [ValidateSet('smoke','burst','integrated','maximum','legacy','unit','config_lock','controls','rulecontrols','fixed','closure')]
+    [ValidateSet('smoke','burst','integrated','maximum','legacy','unit','config_lock','controls','rulecontrols','fixed','closure','flush_handoff')]
     [string[]]$Suite=@('smoke'),
     [ValidateSet('Enhanced','Original')][string]$Checker='Enhanced',
     [switch]$Coverage,
     [switch]$ReportCoverage,
     [uint32[]]$Seeds=@(1,7,42,123,2026),
     [ValidateRange(1,1800)][int]$TimeoutSeconds=240,
-    [string]$VivadoBin=$env:BRIDGE_VIVADO_BIN
+    [string]$VivadoBin=$env:BRIDGE_VIVADO_BIN,
+    [ValidateSet('stage4','stage4b')][string]$BuildStage='stage4'
 )
 $ErrorActionPreference='Stop'
 if(!$VivadoBin){$VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin'}
@@ -14,7 +15,7 @@ foreach($helper in 'invoke_vivado_tool','check_xsim_log','check_integration_log'
     . (Join-Path $PSScriptRoot "$helper.ps1")
 }
 $root=Split-Path $PSScriptRoot -Parent
-$run=Join-Path $root "build/stage4/run-$([guid]::NewGuid().ToString('N'))"
+$run=Join-Path $root "build/$BuildStage/run-$([guid]::NewGuid().ToString('N'))"
 New-Item -ItemType Directory -Force $run | Out-Null
 $tb=Join-Path $root 'verification/vivado'
 $a=Join-Path $tb 'assertions'
@@ -106,7 +107,7 @@ try{
             }
             default{
                 $top="tb_$selected";$family='unit'
-                $folder=if($selected -eq 'config_lock'){'integration'}else{'unit'}
+                $folder=switch($selected){'config_lock'{'integration'} 'flush_handoff'{'coverage'} default{'unit'}}
                 $include="-i ""$tb\unit"""
                 $unitSource=Join-Path $tb "$folder/$top.sv"
                 if($selected -eq 'config_lock' -and $Checker -eq 'Enhanced'){

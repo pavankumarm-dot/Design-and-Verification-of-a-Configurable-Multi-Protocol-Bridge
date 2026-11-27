@@ -1,0 +1,46 @@
+{
+    "status":  "PARTIAL",
+    "licensed_reports":  29,
+    "preserved_databases":  29,
+    "functional":  {
+                       "enhanced":  {
+                                        "status":  "PASS",
+                                        "cases":  48,
+                                        "artifact":  "build/stage4/run-0768dfb6897f47e2b0d7a3a206058c43/verdict.json"
+                                    },
+                       "legacy_original":  {
+                                               "status":  "PASS",
+                                               "cases":  3,
+                                               "artifact":  "build/stage4b/run-3cbd06ad2deb41f9984d0928ee163503/verdict.json"
+                                           },
+                       "integrated_original":  {
+                                                   "status":  "PASS",
+                                                   "cases":  16,
+                                                   "artifact":  "build/stage3/run-06d4bf3e2d1f471894fec1ca7e6409c7/verdict.json"
+                                               },
+                       "targeted":  {
+                                        "status":  "PASS",
+                                        "cases":  1,
+                                        "artifact":  "build/stage4b/run-3d5f61222a48441ab87bbd88a4b59bce/verdict.json"
+                                    },
+                       "unit_original":  {
+                                             "status":  "PASS",
+                                             "cases":  9,
+                                             "checks":  3537,
+                                             "artifact":  "reports/stage4b/regression-unit.log"
+                                         }
+                   },
+    "obligations":  {
+                        "created":  3892,
+                        "completed":  3884,
+                        "cancelled":  8,
+                        "expired":  0,
+                        "outstanding":  0,
+                        "failures":  0
+                    },
+    "enhanced_rules_hit":  28,
+    "new_behavioral_checks":  4,
+    "coverage_union":  "unavailable",
+    "exclusions_applied":  0,
+    "stage5_started":  false
+}

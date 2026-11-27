@@ -1,0 +1,16 @@
+Requirement | Result | Evidence | Status | Limitation or next action
+SRC-ORIG / SRC-MOD | 12 original and 11 modular files match | source_integrity.txt | PASS | Preserve
+HISTORY | Stage 0–4 reports match HEAD | source_integrity.txt | PASS | Preserve the historical PARTIAL verdict
+DATABASE | 29 hashes reverified | database_inventory.csv | PASS | Keep ignored originals
+LICENSE | 29 HTML and text report pairs | xcrg_license_probe.log; individual_database_results.csv | PASS | Licensed 2026.1 used
+METRICS | Statement, branch, condition, toggle exposed | xcrg_capability_summary.txt | PASS | Expression and FSM separate metrics not advertised
+UNION | Native instance copies and changing denominators | module_coverage_before_after.csv | PARTIAL | Investigate unified coverage harness or exact item identities
+DUT | All eleven files accounted for in integrated source projection | baseline_structural_coverage.csv | PARTIAL | Instance-level union unavailable
+STMT / BRANCH / COND | 447/453; 366/382; 162/164 integrated projection | coverage_before_after.csv | PARTIAL | Complete raw union unavailable
+TOGGLE | 778/1122 integrated projection | coverage_before_after.csv | PARTIAL | 69.34% on scoped projection, below 90% goal
+GAPS / CLOSURE | Four new behavioral checks, FIFO outcome verified | uncovered_items.csv; targeted_closure_results.csv | PARTIAL | Review unresolved reachability and aggregation
+EXCLUSIONS | Zero applied | coverage_exclusion_review.txt | PASS | Approval required for any future exclusions
+FUNCTIONAL / REGRESSION | PASS on all completed functional suites | final_regression_summary.txt | PASS | Run preservation evidence retained
+ASSERTION / COMPLETION | 28 rules hit; zero expired, unresolved or unexpected failures | assertion_activation_summary.txt | PASS | Synthetic controls separate
+NEGATIVE | Original and enhanced checks detected intended faults; parser fixtures passed | regression-enhanced.log; regression-legacy-retry.log; coverage_runner_negative_controls.txt | PARTIAL | Parser fixtures cover representative faults; full runner fault matrix incomplete
+IMPLEMENTATION | No synthesis, constraints or hardware qualification | stage4b_summary.txt | N/A | Stage 5 requires approval

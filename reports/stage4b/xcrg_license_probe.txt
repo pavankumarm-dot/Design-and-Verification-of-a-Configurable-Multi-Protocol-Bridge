@@ -1,0 +1,17 @@
+
+
+Id       : closure-closure
+Scenario : closure/closure
+Seed     : N/A
+Inputs   : 1
+Exit     : 0
+Valid    : True
+Path     : build\stage4b\recovery-cbc66ec2c4ba44c9b8660f9959e51d10\closure-closure
+Command  : call "P:\AMDDesignTools\2026.1\Vivado\bin\xcrg.bat" "-cov_db_dir" 
+           "P:\INTERNSHIP_PROJECT\build\stage4\run-52eadbcdb1cf4549ae0f51adf7387dc3\closure" "-cov_db_name" 
+           "cov_closure" -report_dir report -report_format all -merge_dir merge -merge_db_name recovered -log 
+           native.log
+
+
+
+

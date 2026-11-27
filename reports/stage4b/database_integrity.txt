@@ -1,0 +1,1 @@
+29/29 files match committed byte sizes and SHA-256; 28 baseline and 1 closure. Semantic readability is assessed by XCRG.

@@ -1,0 +1,9 @@
+
+Id                         Inputs Exit Valid Path                                                                      
+--                         ------ ---- ----- ----                                                                      
+merge-tb_bridge_integrated     16    0  True build\stage4b\recovery-cbc66ec2c4ba44c9b8660f9959e51d10\merge-tb_bridge...
+merge-tb_top                    3    0  True build\stage4b\recovery-cbc66ec2c4ba44c9b8660f9959e51d10\merge-tb_top      
+
+
+
+Integrated and legacy native merge reports generated, but XCRG creates copied instance identities. The mixed-hierarchy union was rejected by the count validator and by source identity review. Legacy UART TX file statements are numerically inconsistent. Use individual reports and the explicitly limited 16-snapshot source projection.

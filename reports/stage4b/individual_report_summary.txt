@@ -1,0 +1,9 @@
+
+Name Count
+---- -----
+True    29
+
+
+
+
+All 29 restored snapshots generated nonempty HTML and text dashboards and separate copied databases. Module-level count validation flagged four legacy-scope UART TX statement summaries, including the legacy merge. Artifact generation and count validity are separate checks.

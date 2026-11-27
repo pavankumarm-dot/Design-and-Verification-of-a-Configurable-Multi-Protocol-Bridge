@@ -1,0 +1,32 @@
+Property | Enabled | Hits | Failures
+R_CONFIG_DECODE | 27396053 | 11554 | 0
+R_CONFIG_STABLE | 27396053 | 89 | 0
+R_CTRL | 27396053 | 11554 | 0
+R_FIFO_EMPTY_POP | 27396053 | 5516 | 0
+R_FIFO_EVENTS | 27396053 | 12876 | 0
+R_FIFO_FLAGS | 27396053 | 27396053 | 0
+R_FIFO_POINTERS | 27396053 | 27395996 | 0
+R_FIFO_RANGE | 27396053 | 27396053 | 0
+R_FIFO_UPDATE | 27396053 | 27395996 | 0
+R_I2C_GATE | 27396053 | 22219398 | 0
+R_I2C_NACK | 27396053 | 2734 | 0
+R_I2C_SIGNAL | 27396053 | 3648 | 0
+R_KNOWN | 27396053 | 27396053 | 0
+R_LOCK | 27396053 | 27255266 | 0
+R_NATIVE_INVALID | 27396053 | 22904 | 0
+R_NATIVE_ONEHOT | 27396053 | 5515 | 0
+R_NATIVE_UART | 27396053 | 1849 | 0
+R_RESET | 27396053 | 295 | 0
+R_ROUTE | 27396053 | 28419 | 0
+R_SPI_ALIGN | 27396053 | 3673 | 0
+R_SPI_EDGES | 27396053 | 1832 | 0
+R_SPI_RX | 27396053 | 7 | 0
+R_STATE | 27396053 | 27396053 | 0
+R_STATUS | 27396053 | 23639632 | 0
+R_STICKY | 27396053 | 27395996 | 0
+R_UART_IDLE | 27396053 | 22667580 | 0
+R_UART_RX | 27396053 | 1953 | 0
+R_UART_START | 27396053 | 1849 | 0
+Completion tracker: {'created': 3892, 'completed': 3884, 'cancelled': 8, 'expired': 0, 'outstanding': 0, 'failures': 0}
+Synthetic checker controls excluded.
+Completion accounting matches Stage 4 at 3,891 created, 3,883 completed and eight reset cancellations when the separate one-obligation fixed-deadline reproduction is excluded. The full rerun summary includes that separate reproduction.

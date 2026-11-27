@@ -1,0 +1,6 @@
+Integrated 16-snapshot source-file projection (reported bins only):
+statement: 447/453 (98.68%)
+branch: 366/382 (95.81%)
+condition: 162/164 (98.78%)
+toggle: 778/1122 (69.34%)
+All 28 cannot be defensibly combined.

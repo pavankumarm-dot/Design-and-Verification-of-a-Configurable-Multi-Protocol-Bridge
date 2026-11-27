@@ -1,0 +1,1 @@
+Address FIFO line 41 condition (!flush)__FALSE with an external SPI byte and a concurrent host CTRL flush. Verify empty status, no UART output for the flushed byte, then independently decode a recovery UART frame. Use internal source-valid observation only to schedule the host write.

@@ -42,3 +42,5 @@ XCRG reported that the Vivado Simulator BASIC license does not meet the requirem
 5. Review DUT-only raw counts and uncovered items before any exclusions. Establish native merge compatibility before combining snapshots, and keep unit and full-bridge hierarchies separate where equivalence is unverified. Retain the raw denominators before considering adjusted coverage.
 
 Structural percentages, uncovered-item counts, and item-level closure remain unverified. The functional and assertion results remain unchanged.
+
+Stage 4B update (2026-11-27). The Enterprise evaluation resolved the reporting restriction. See [the recovery evidence](stage4b_structural_coverage_recovery.md) for the remaining aggregation limitations.

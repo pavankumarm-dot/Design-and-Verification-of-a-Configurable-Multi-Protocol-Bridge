@@ -1,0 +1,9 @@
+enhanced: PASS; 48 cases; build/stage4/run-0768dfb6897f47e2b0d7a3a206058c43/verdict.json
+legacy_original: PASS; 3 cases; build/stage4b/run-3cbd06ad2deb41f9984d0928ee163503/verdict.json
+integrated_original: PASS; 16 cases; build/stage3/run-06d4bf3e2d1f471894fec1ca7e6409c7/verdict.json
+targeted: PASS; 1 cases; build/stage4b/run-3d5f61222a48441ab87bbd88a4b59bce/verdict.json
+Nine unit benches: 3,537 checks. Integrated: 36,518 checks, 3,472 deliveries. Legacy 1 and 7: 133/133 each. Legacy negative control: 134 expected violations on 134 starts. Enhanced run includes original closure, fixed deadline probe, synthetic controls and all required scenarios. New closure: four checks. A failed Vivado manifest startup and the subsequent successful legacy retry were retained in their run directories. No discrepancy found in final functional verdicts.
+
+Legacy, integrated and assertion parser self-tests passed (17, 10 and 14 fixtures). New structural report parser passed one positive and ten rejected synthetic fixtures. Invalid-path and invalid-name XCRG controls and mixed-hierarchy union rejection were also observed.
+
+Original standalone unit runner confirmed nine PASS and 3,537 checks. Console verdict is in regression-unit.log.

@@ -1,0 +1,1 @@
+A certified 28-database baseline or final DUT-only union is unavailable. final_structural_coverage.csv records the diagnostic projection only, with matching scopes and incompatibilities documented in module_coverage_before_after.csv. The integrated projection misses its toggle target and remains subject to native instance-copy limitations.

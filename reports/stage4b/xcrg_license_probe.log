@@ -1,0 +1,33 @@
+
+ Options Set are : 
+
+   Command Line               : xcrg -cov_db_dir P:\INTERNSHIP_PROJECT\build\stage4\run-52eadbcdb1cf4549ae0f51adf7387dc3\closure -cov_db_name cov_closure -report_dir report -report_format all -merge_dir merge -merge_db_name recovered -log native.log
+   Report Format              : all
+   Log File                   : native.log
+   Code Coverage Dir[s]       : P:\INTERNSHIP_PROJECT\build\stage4\run-52eadbcdb1cf4549ae0f51adf7387dc3\closure
+   Code Coverage DB[s]        : cov_closure
+
+
+********************************************************
+                  Code Coverage Report 
+********************************************************
+
+ Restoring Code Coverage DB[s] from : 
+  1	P:\INTERNSHIP_PROJECT\build\stage4\run-52eadbcdb1cf4549ae0f51adf7387dc3\closure/xsim.codeCov/cov_closure/xsim.CCInfo
+
+ Code Coverage Merge Directory                    : merge
+ Code Coverage Merge DB                           : recovered
+ Saving the Merged Code Coverage Info at          : merge/xsim.codeCov/recovered/xsim.CCInfo
+ Created Coverage Report Directory     : report/codeCoverageReport
+
+ Code Coverage HTML Report directory              : report/codeCoverageReport
+
+ Code Coverage Text Report directory              : report/codeCoverageReport
+
+ Line Coverage Score 98.4127
+ Branch Coverage Score 92.3077
+ Condition Coverage Score 77.7778
+ Toggle Coverage Score 40
+
+  Code Coverage Report Generation done 
+

@@ -1,0 +1,3 @@
+All eleven RTL files are represented in the integrated source projection. The largest reported toggle deficits are SPI master 66, UART RX 58 and UART TX 54; I2C master has 46, bridge top 42 and SPI slave 48. No expression or FSM bins are projected. Detailed report identities and missing fields are recorded in module_coverage_breakdown.csv.
+
+The integrated source projection reports full exposed branch coverage for config_register, FIFO, SPI slave and I2C slave. The router has 28/32 branches, tying SPI master at four uncovered branch items. SPI master leads in uncovered toggle items (66 of 112); SPI slave has the lowest percentage among modules with exposed toggle totals (26/74), while UART TX and I2C slave both report 40%.

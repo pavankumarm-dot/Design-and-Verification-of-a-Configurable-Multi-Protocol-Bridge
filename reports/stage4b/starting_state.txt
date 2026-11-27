@@ -1,0 +1,20 @@
+P:\INTERNSHIP_PROJECT
+vivado-migration
+356d42789e93205fd76cb82f76e7e38fb26d6eb1
+00fda40e2ed46513d2e6a24807742ac4578cd5f4
+00fda40e2ed46513d2e6a24807742ac4578cd5f4
+356d42789e93205fd76cb82f76e7e38fb26d6eb1
+00fda40e2ed46513d2e6a24807742ac4578cd5f4	refs/heads/main
+356d42789e93205fd76cb82f76e7e38fb26d6eb1	refs/heads/vivado-migration
+Starting worktree clean; historical report trees match HEAD.
+P free bytes: 83940069376
+P:\AMDDesignTools\2026.1\Vivado\bin
+vivado v2026.1 (64-bit)
+Tool Version Limit: 2026.06
+SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Vivado Simulator Coverage Report Generator v2026.1
+Copyright 1986-2026  Xilinx, Inc. All Rights Reserved.

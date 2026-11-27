@@ -1,0 +1,1 @@
+No exclusions proposed or applied. Defensive paths and constant/unused candidates need exact item identification and approval before any exclusion. Raw projections are preserved.

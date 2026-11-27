@@ -1,0 +1,45 @@
+Module,Metric,BaselineCovered,BaselineTotal,WithOriginalCovered,WithOriginalTotal,WithBothCovered,WithBothTotal,Comparison
+i2c_master,statement,94,95,24,95,24,95,Hits decreased after adding stimulus
+i2c_master,branch,104,106,6,72,6,72,Denominator changed
+i2c_master,condition,56,56,6,56,6,56,Hits decreased after adding stimulus
+i2c_master,toggle,72,118,2,118,2,118,Hits decreased after adding stimulus
+i2c_slave,statement,65,65,62,65,62,65,Hits decreased after adding stimulus
+i2c_slave,branch,40,40,22,40,22,40,Hits decreased after adding stimulus
+i2c_slave,condition,12,12,10,12,10,12,Hits decreased after adding stimulus
+i2c_slave,toggle,20,50,20,50,20,50,Scope/item identity unverified
+protocol_router,statement,37,40,26,40,26,40,Hits decreased after adding stimulus
+protocol_router,branch,28,32,0,32,0,32,Hits decreased after adding stimulus
+protocol_router,condition,10,10,8,10,8,10,Hits decreased after adding stimulus
+protocol_router,toggle,,,,,,,Scope/item identity unverified
+bridge_top,statement,0,0,0,0,0,0,Scope/item identity unverified
+bridge_top,branch,,,,,,,Scope/item identity unverified
+bridge_top,condition,,,,,,,Scope/item identity unverified
+bridge_top,toggle,334,376,142,376,142,376,Hits decreased after adding stimulus
+config_register,statement,26,26,26,26,26,26,Scope/item identity unverified
+config_register,branch,34,34,4,34,4,34,Hits decreased after adding stimulus
+config_register,condition,10,10,10,10,10,10,Scope/item identity unverified
+config_register,toggle,12,12,8,12,8,12,Hits decreased after adding stimulus
+fifo,statement,12,12,12,12,12,12,Scope/item identity unverified
+fifo,branch,16,16,12,12,12,12,Denominator changed
+fifo,condition,5,6,5,6,5,6,Scope/item identity unverified
+fifo,toggle,148,148,7,36,7,36,Denominator changed
+bridge_controller,statement,34,35,34,35,34,35,Scope/item identity unverified
+bridge_controller,branch,34,36,18,26,18,26,Denominator changed
+bridge_controller,condition,8,8,8,8,8,8,Scope/item identity unverified
+bridge_controller,toggle,16,16,8,16,8,16,Hits decreased after adding stimulus
+uart_rx,statement,41,41,41,41,41,41,Scope/item identity unverified
+uart_rx,branch,28,30,28,30,28,30,Scope/item identity unverified
+uart_rx,condition,20,20,20,20,20,20,Scope/item identity unverified
+uart_rx,toggle,68,126,40,126,40,126,Hits decreased after adding stimulus
+uart_tx,statement,36,36,36,36,36,36,Scope/item identity unverified
+uart_tx,branch,20,22,12,22,12,22,Hits decreased after adding stimulus
+uart_tx,condition,12,12,12,12,12,12,Scope/item identity unverified
+uart_tx,toggle,36,90,12,90,12,90,Hits decreased after adding stimulus
+spi_slave,statement,47,47,47,47,47,47,Scope/item identity unverified
+spi_slave,branch,26,26,26,26,26,26,Scope/item identity unverified
+spi_slave,condition,8,8,8,8,8,8,Scope/item identity unverified
+spi_slave,toggle,26,74,70,74,70,74,Scope/item identity unverified
+spi_master,statement,55,56,51,56,51,56,Hits decreased after adding stimulus
+spi_master,branch,36,40,18,34,18,34,Denominator changed
+spi_master,condition,21,22,18,22,18,22,Hits decreased after adding stimulus
+spi_master,toggle,46,112,20,112,20,112,Hits decreased after adding stimulus
