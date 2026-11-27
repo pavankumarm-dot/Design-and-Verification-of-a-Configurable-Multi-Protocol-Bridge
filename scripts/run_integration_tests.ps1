@@ -5,6 +5,7 @@ param(
     [ValidateRange(1,1800)][int]$TimeoutSeconds=240,
     [string]$VivadoBin=$env:BRIDGE_VIVADO_BIN,
     [switch]$Waves,
+    [ValidateSet('stage3','stage5')][string]$BuildStage='stage3',
     [switch]$InjectFailure
 )
 $ErrorActionPreference='Stop'
@@ -12,7 +13,7 @@ if(!$VivadoBin){$VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin'}
 . (Join-Path $PSScriptRoot 'invoke_vivado_tool.ps1')
 . (Join-Path $PSScriptRoot 'check_integration_log.ps1')
 $root=Split-Path $PSScriptRoot -Parent
-$run=Join-Path $root "build/stage3/run-$([guid]::NewGuid().ToString('N'))"
+$run=Join-Path $root "build/$BuildStage/run-$([guid]::NewGuid().ToString('N'))"
 New-Item -ItemType Directory -Force $run | Out-Null
 if($Tests -contains 'all'){$Tests=@('smoke','exhaustive','matrix','burst','fifo','modes','arbitration','errors','reset','maximum','random','performance')}
 $results=[ordered]@{}

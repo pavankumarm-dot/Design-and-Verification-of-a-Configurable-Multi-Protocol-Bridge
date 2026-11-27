@@ -1,0 +1,14 @@
+case,seed,checks,attempted,valid_ingress,accepted,dropped,rejected,egress,delivered,nacked,flushed,aborted,unexpected,missing,capacity_nack,ingress_aborted,handoff_aborted,Status
+smoke,1,149,12,12,12,0,0,12,12,0,0,0,0,0,0,0,0,PASS
+exhaustive,1,12855,1536,1536,1536,0,0,1536,1536,0,0,0,0,0,0,0,0,PASS
+matrix,1,701,48,48,48,0,0,48,48,0,0,0,0,0,0,0,0,PASS
+burst,1,3259,432,432,432,0,0,432,432,0,0,0,0,0,0,0,0,PASS
+fifo,1,1202,175,175,138,25,0,134,134,0,4,0,0,0,12,0,0,PASS
+modes,1,1363,109,73,73,0,36,73,73,0,0,0,0,0,0,0,0,PASS
+arbitration,1,42,2,2,2,0,0,2,2,0,0,0,0,0,0,0,0,PASS
+errors,1,161,18,7,7,0,11,7,5,2,0,0,0,0,0,0,0,PASS
+reset,1,84,10,9,9,0,0,3,3,0,0,6,0,0,0,1,0,PASS
+maximum,1,105,6,6,6,0,0,6,6,0,0,0,0,0,0,0,0,PASS
+random,1,2173,200,200,200,0,0,200,200,0,0,0,0,0,0,0,0,PASS
+random,7,2152,200,200,200,0,0,200,200,0,0,0,0,0,0,0,0,PASS
+random,42,2057,200,200,200,0,0,200,200,0,0,0,0,0,0,0,0,PASS

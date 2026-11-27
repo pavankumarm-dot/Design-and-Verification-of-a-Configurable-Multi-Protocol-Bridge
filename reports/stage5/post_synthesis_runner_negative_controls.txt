@@ -1,0 +1,5 @@
+PASS missing netlist location rejected
+PASS injected expected-payload mismatch rejected by actual netlist simulation
+PASS malformed-result rejected
+PASS missing-completion rejected
+The first control invocation reproduced the intended payload mismatch and exposed a Windows PowerShell stderr handling problem in the control wrapper. The retry classified all four deliberate failures. First and final attempt logs are retained.

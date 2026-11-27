@@ -17,7 +17,9 @@
         logic [15:0] before_value;
         @(negedge clk); cfg_addr=3'(a); #1; before_value=cfg_rdata;
         cfg_wdata=16'(v);cfg_we=1; #1;
+`ifndef STAGE5_PIN_ONLY
         check(dut.cfg_rej===reject,$sformatf("register %0d reject=%0b",a,reject));
+`endif
         @(negedge clk);cfg_we=0;#1;
         if(a<6) check(cfg_rdata===(reject?before_value:16'(v)),"configuration readback");
         if(reject) begin
@@ -158,7 +160,9 @@
                 if(elapsed>max_latency[e.route]) max_latency[e.route]=elapsed;
             end else nacked++;
         end
+`ifndef STAGE5_PIN_ONLY
         if(scenario=="random" || scenario=="maximum" || scenario=="performance" || $test$plusargs("WAVES"))
+`endif
             $display("TRANSACTION,%s,%0d,%0d,%0d,%02h,%02h,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d",
                      scenario,seed,e.id,e.route,e.payload,payload,e.outcome,outcome,
                      elapsed,duration,ended,e.baud,e.spi,e.i2c,e.address);

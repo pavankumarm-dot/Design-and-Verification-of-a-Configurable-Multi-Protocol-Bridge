@@ -1,0 +1,8 @@
+Input,Stage1,Stage2,Stage1Primitive,Stage2Primitive,InputNet,DirectQtoDNet,SynchronizedNet,Status
+uart_rxd,u_urx/rx_m_reg,u_urx/rx_s_reg,FDPE,FDPE,u_urx/uart_rxd_IBUF,u_urx/rx_m,u_urx/rx_s,PASS
+spi_s_sclk,u_ss/sclk_s1_reg,u_ss/sclk_s2_reg,FDCE,FDCE,u_ss/spi_s_sclk_IBUF,u_ss/sclk_s1,u_ss/sclk_s2,PASS
+spi_s_cs_n,u_ss/cs_s1_reg,u_ss/cs_s2_reg,FDPE,FDPE,u_ss/spi_s_cs_n_IBUF,u_ss/cs_s1,u_ss/cs_s2,PASS
+spi_s_mosi,u_ss/mosi_s1_reg,u_ss/mosi_s2_reg,FDCE,FDCE,u_ss/spi_s_mosi_IBUF,u_ss/mosi_s1,u_ss/mosi_s2,PASS
+i2c_m_sda_i,u_im/sda_m_reg,u_im/sda_s_reg,FDPE,FDPE,u_im/i2c_m_sda_i_IBUF,u_im/sda_m,u_im/sda_s,PASS
+i2c_s_scl_i,u_is/scl_m_reg,u_is/scl_s_reg,FDPE,FDPE,u_is/i2c_s_scl_i_IBUF,u_is/scl_m,u_is/scl_s,PASS
+i2c_s_sda_i,u_is/sda_m_reg,u_is/sda_s_reg,FDPE,FDPE,u_is/i2c_s_sda_i_IBUF,u_is/sda_m,u_is/sda_s,PASS

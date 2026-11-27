@@ -2,12 +2,13 @@ param(
     [string[]]$Tests = @('uart_tx','uart_rx','spi_master','spi_slave','i2c_master','i2c_slave','fifo','config_register','config_lock'),
     [ValidateRange(1,1800)][int]$TimeoutSeconds = 180,
     [string]$VivadoBin = $env:BRIDGE_VIVADO_BIN,
+    [ValidateSet('stage2','stage5')][string]$BuildStage='stage2',
     [switch]$InjectFailure
 )
 $ErrorActionPreference = 'Stop'
 if (!$VivadoBin) { $VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin' }
 $root=Split-Path $PSScriptRoot -Parent
-$run=Join-Path $root "build/stage2/unit-$([guid]::NewGuid().ToString('N'))"
+$run=Join-Path $root "build/$BuildStage/unit-$([guid]::NewGuid().ToString('N'))"
 New-Item -ItemType Directory -Force $run | Out-Null
 . (Join-Path $PSScriptRoot 'invoke_vivado_tool.ps1')
 $all=[ordered]@{}

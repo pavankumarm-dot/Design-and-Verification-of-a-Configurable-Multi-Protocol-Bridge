@@ -1,0 +1,13 @@
+Stage 5A PASS
+
+The nine independent unit benches passed 3,537 checks. The original single-scenario integrated execution path passed all 16 cases with 36,518 checks and 3,472 deliveries. The full fresh case verdict objects match the committed Stage 3 records, including all transaction accounting fields. Exhaustive coverage was 256 values on each of six routes, and all five historical random seeds delivered 200 bytes each.
+
+The functional-bin reader observed 1,731/1,731 mandatory bins. Four additional case replays emitted verification-only markers after already-existing checks of flush, arbitration, errors and reset phases, with identical check counts and accounting. These replays add no independent checks. The mandatory inventory is integrated_functional_bins.csv.
+
+Original legacy seeds 1 and 7 each passed 108 generated/driven plus 25 extra expectations for 133 comparisons, 58 directed checks, all 12 production assertions exercised and all 108 legacy functional bins. The deliberate violation control recorded 134 expected violations on 134 starts. The original parser checks the detailed counters, the coverage rows and assertion outcomes.
+
+The enhanced runner passed all 49 selected cases, including closure, flush-handoff, the fixed-deadline reproduction, checker controls and invariant controls. All 28 rule IDs had positive actual activation counts across applicable positive production cases. Positive integrated, legacy and configuration-lock cases tracked 3,757 obligations, 3,750 completed and seven reset cancellations. Zero expired, unresolved or unexpectedly failed. Controls, the intentional negative legacy run and the separate fixed-deadline reproduction are outside those positive obligation totals.
+
+The original unit, legacy, integrated and assertion parsers and the unified scenario validator were exercised where applicable. The XSim injected smoke mismatch was rejected with an explicit payload mismatch. Stage 5A requested no native structural coverage. The historical cumulative check count remains 40,128.
+
+First startup attempts returned exit zero with [Common 17-356] Tcl Store application startup errors. Every runner rejected its empty result. Retried in a fresh run with XILINX_LOCAL_USER_DATA=NO for the child process and TEMP/TMP directed onto P:. The actual logs, commands, verdicts and both attempt sets remain under build/stage5.

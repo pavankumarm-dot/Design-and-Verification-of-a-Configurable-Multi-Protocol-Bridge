@@ -49,3 +49,7 @@ Stage 4B update (2026-11-27). Enterprise-enabled XCRG reporting succeeded. Struc
 ## H. XCRG structural coverage attribution
 
 Stage 4C reproduced native shared-line statement attribution and unstable hierarchy accounting during native merges. The production RTL remains preserved. See the [coverage audit](../reports/stage4c/coverage_accounting_audit.txt).
+
+## I. Synthesized timing and implementation boundaries
+
+Stage 5 passed synthesized functional verification. External delays, physical I/O, reset release and placement-aware CDC remain open. The separate Stage 4 structural coverage attribution issue remains OPEN. See the [Stage 5 sign-off](stage5_synthesis_signoff.md).

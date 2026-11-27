@@ -1,0 +1,12 @@
+Resource,Used,Available,Percent,Evidence
+Slice LUTs,358,20800,1.72,Vivado utilization
+LUT as Logic,350,20800,1.68,Vivado utilization
+LUT as Memory,8,9600,0.08,Vivado utilization
+Slice Registers,296,41600,0.71,Vivado utilization
+Register as Flip Flop,296,41600,0.71,Vivado utilization
+Register as Latch,0,41600,0.00,Vivado utilization
+Block RAM Tile,0,50,0.00,Vivado utilization
+DSPs,0,90,0.00,Vivado utilization
+Bonded IOB,54,106,50.94,Vivado utilization
+BUFGCTRL,1,32,3.13,Vivado utilization
+CARRY4,42,8150,0.52,Native primitive inventory and get_bels device count

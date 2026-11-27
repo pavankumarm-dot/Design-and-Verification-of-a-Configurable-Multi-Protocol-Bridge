@@ -30,6 +30,9 @@
     task automatic status_check(input int mask,value);
         cfg_addr=7;#1;
         check((cfg_rdata & mask)===16'(value),$sformatf("STATUS mask=%04x expected=%04x observed=%04x",mask,value,cfg_rdata));
+`ifdef STAGE5_PIN_ONLY
+        $display("PIN_STATUS,%04x,%04x,%04x",16'(mask),16'(value),cfg_rdata & 16'(mask));
+`endif
     endtask
 
     function automatic int address_at(input int index);
@@ -152,6 +155,7 @@
             flushed++;
         end
         status_check('h0f03,'h0003);
+        if (failures==0 && flushed==4) $display("FUNCTIONAL_BIN,fifo,flush");
         drain(1000000);
         // Same UART start phase, shifted by 724 clocks to coincide with the next FIFO pop.
         for(int full_case=0;full_case<2;full_case++) begin
@@ -164,8 +168,10 @@
             drain(1000000);
             status_check('h20,full_case?'h20:0);
         end
+`ifndef STAGE5_PIN_ONLY
         check(simultaneous_full>0 && simultaneous_partial>0,"simultaneous full and partial pin-scheduled boundaries");
         $display("FIFO_BOUNDARY,%0d,%0d",simultaneous_full,simultaneous_partial);
+`endif
     endtask
 
     task automatic modes;
@@ -193,6 +199,7 @@
         send('hc3);drain();
     endtask
 
+`ifndef STAGE5_PIN_ONLY
     task automatic lock_boundaries;
         for(int m=0;m<=3;m++) if(m!=2) begin
             setup(m,32,40,16);
@@ -235,6 +242,7 @@
             begin
                 wait(dut.src_valid);
                 write_cfg(0,6,1);
+                if (failures==0) $display("FUNCTIONAL_BIN,arbitration,reject");
                 wait(dut.sink_start);
                 // START is a single cycle. Observe the write decode from its falling edge.
                 write_cfg(0,7,1);
@@ -249,6 +257,7 @@
                 check(cfg_rdata==101,"first safe idle write committed");
                 sdiv=101;
                 $display("ARBITRATION,first_safe_idle_after_completion");
+                if (failures==0) $display("FUNCTIONAL_BIN,arbitration,accept");
             end
         join
         drain(1000000);
@@ -272,6 +281,7 @@
         drain();
     endtask
 
+`endif
     task automatic errors;
         bit a,d;
         setup(0);
@@ -279,6 +289,9 @@
         uart_rxd=0;#9;uart_rxd=1;#210;
         status_check('h80,0);drain();
         attempted++;rejected++;
+`ifdef STAGE5_PIN_ONLY
+        uart_frame('h55,0);
+`else
         fork
             uart_frame('h55,0);
             begin
@@ -286,7 +299,9 @@
                 write_cfg(6,1);
             end
         join
+`endif
         #200;status_check('h80,'h80);drain();
+        if (failures==0) $display("FUNCTIONAL_BIN,errors,uart_framing");
         for(int i=1;i<=5;i+=2) for(int invalid=0;invalid<4;invalid++) write_cfg(i,invalid,1);
         write_cfg(7,0,1);status_check('h90,'h90);
         send('h5a);drain();status_check('h90,'h90);
@@ -294,6 +309,7 @@
         setup(2);
         for(int j=1;j<=2;j++) begin
             target_outcome=j;send('ha5,1,j);drain();status_check('h40,'h40);
+            if (failures==0 && nacked==j) $display("FUNCTIONAL_BIN,errors,i2c_nack_%0d",j);
             target_outcome=0;send('h5a);drain();status_check('h40,'h40);
             write_cfg(6,1);status_check('h40,0);
         end
@@ -305,10 +321,13 @@
         for(int j=1;j<=7;j++) begin
             attempted++;rejected++;
             #(j);spi_frame('haa,j,50+j);drain();
+            if (failures==0) $display("FUNCTIONAL_BIN,errors,spi_partial_%0d",j);
         end
         send('hcc);drain();
+        if (failures==0 && delivered==5) $display("FUNCTIONAL_BIN,errors,recovery");
     endtask
 
+`ifndef STAGE5_PIN_ONLY
     task automatic resets;
         setup(0);
         uart_rxd=0;#70;attempted++;ingress_aborted++;reset_bridge();
@@ -319,6 +338,7 @@
         setup(3);
         source_sda_low=1;#60;attempted++;ingress_aborted++;reset_bridge();
         send('ha3);drain();
+        if (failures==0 && ingress_aborted==3) $display("FUNCTIONAL_BIN,reset,ingress");
         for(int phase=0;phase<2;phase++) begin
             setup(0);
             fork
@@ -334,6 +354,7 @@
         setup(0,4,400);
         for(int j=0;j<5;j++) send(byte'(j));
         #40;status_check('h0f07,'h0401);reset_bridge();drain();send(8'hd3);drain();
+        if (failures==0 && aborted>=4) $display("FUNCTIONAL_BIN,reset,buffering");
         // Use a slow sink to hold a known one-plus-eight occupancy.
         setup(0,4,400);
         for(int j=0;j<9;j++) send(byte'(j));
@@ -342,10 +363,12 @@
             setup(m,32,80,40);
             send('ha5);wait(dut.sink_busy);reset_bridge();
             drain();send('ha6);drain();
+            if (m==2 && failures==0 && aborted==18) $display("FUNCTIONAL_BIN,reset,egress");
         end
         write_cfg(0,6);status_check(8,8);reset_bridge();send('ha7);drain();
     endtask
 
+`endif
     task automatic maximum;
         int bound;
         for(int m=0;m<6;m++) begin
@@ -412,9 +435,14 @@
             "burst":bursts();
             "fifo":fifo_stress();
             "modes":modes();
+`ifdef STAGE5_PIN_ONLY
+            "arbitration":pin_lock();
+            "reset":pin_reset();
+`else
             "arbitration":lock_boundaries();
-            "errors":errors();
             "reset":resets();
+`endif
+            "errors":errors();
             "maximum":maximum();
             "random":random_trials();
             "performance":performance();
@@ -478,6 +506,10 @@
         if($test$plusargs("WAVES")) begin
             $dumpfile("bridge.vcd");$dumpvars(0,tb_bridge_integrated);
         end
+`ifdef STAGE5_PIN_ONLY
+        // The default UNISIM startup GSR pulse has completed before the first case.
+        #200;
+`endif
         run_integrated_scenario();
         $finish;
     end

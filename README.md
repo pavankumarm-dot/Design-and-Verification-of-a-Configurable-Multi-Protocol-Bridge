@@ -19,3 +19,5 @@ Stage 4: PARTIAL — functional and assertion verification passed; structural co
 Stage 4B recovered all 29 preserved structural coverage reports with licensed XCRG. Verification remains **PARTIAL** pending a defensible complete RTL coverage union and gap closure. See [Stage 4B evidence](docs/stage4b_structural_coverage_recovery.md).
 
 Stage 4C reproduced native coverage accounting limitations with licensed XCRG. Full structural verification sign-off is **BLOCKED**. See the [Stage 4C audit](docs/stage4c_unified_structural_coverage.md) and [sign-off](docs/stage4c_verification_signoff.md).
+
+Stage 5 passed default Artix-7 synthesis and paired RTL/functional-netlist verification. The Stage 4 structural coverage issue remains open. See [Stage 5 results](docs/stage5_full_rtl_synthesis.md).

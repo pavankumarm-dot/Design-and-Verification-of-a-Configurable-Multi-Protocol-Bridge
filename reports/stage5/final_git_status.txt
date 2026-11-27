@@ -1,0 +1,78 @@
+## vivado-migration...origin/vivado-migration
+ M README.md
+ M docs/design_issue_register.md
+ M docs/regression_workflow.md
+ M scripts/run_full_verification.ps1
+ M scripts/run_integration_tests.ps1
+ M scripts/run_unit_tests.ps1
+ M verification/vivado/integration/common/bridge_models.svh
+ M verification/vivado/integration/common/bridge_scenarios.svh
+ M verification/vivado/integration/tb_bridge_integrated.sv
+?? constraints/bridge_reference.xdc
+?? docs/fpga_resource_analysis.md
+?? docs/post_synthesis_verification.md
+?? docs/preliminary_timing_analysis.md
+?? docs/stage5_full_rtl_synthesis.md
+?? docs/stage5_synthesis_signoff.md
+?? docs/synthesis_warning_analysis.md
+?? docs/synthesis_workflow.md
+?? docs/synthesized_design_architecture.md
+?? reports/stage5/artifact_manifest.csv
+?? reports/stage5/cdc.rpt
+?? reports/stage5/cdc_synthesis_analysis.txt
+?? reports/stage5/clock_interaction.rpt
+?? reports/stage5/clocks.rpt
+?? reports/stage5/device_information.txt
+?? reports/stage5/fifo_synthesis_analysis.txt
+?? reports/stage5/final_git_status.txt
+?? reports/stage5/fsm_synthesis_analysis.txt
+?? reports/stage5/hierarchical_utilization.rpt
+?? reports/stage5/integrated_functional_bins.csv
+?? reports/stage5/methodology.rpt
+?? reports/stage5/module_utilization.csv
+?? reports/stage5/post_synthesis_boundary_results.csv
+?? reports/stage5/post_synthesis_exhaustive_results.csv
+?? reports/stage5/post_synthesis_random_results.csv
+?? reports/stage5/post_synthesis_random_stimulus.csv
+?? reports/stage5/post_synthesis_runner_negative_controls.txt
+?? reports/stage5/post_synthesis_status_observations.csv
+?? reports/stage5/post_synthesis_summary.txt
+?? reports/stage5/post_synthesis_test_results.csv
+?? reports/stage5/pre_synthesis_assertion_activation.csv
+?? reports/stage5/pre_synthesis_gate.json
+?? reports/stage5/pre_synthesis_regression_results.csv
+?? reports/stage5/pre_synthesis_regression_summary.txt
+?? reports/stage5/preliminary_timing_analysis.txt
+?? reports/stage5/regression_verdict.json
+?? reports/stage5/resource_analysis.txt
+?? reports/stage5/resource_utilization.csv
+?? reports/stage5/rtl_elaboration_summary.txt
+?? reports/stage5/rtl_hierarchy.txt
+?? reports/stage5/rtl_netlist_comparison.csv
+?? reports/stage5/rtl_port_inventory.csv
+?? reports/stage5/source_integrity.txt
+?? reports/stage5/stage5_summary.txt
+?? reports/stage5/starting_state.txt
+?? reports/stage5/synchronizer_inventory.csv
+?? reports/stage5/synthesis_signoff.txt
+?? reports/stage5/synthesis_summary.txt
+?? reports/stage5/synthesis_timing_paths.rpt
+?? reports/stage5/synthesis_timing_summary.rpt
+?? reports/stage5/synthesis_warning_analysis.txt
+?? reports/stage5/synthesis_warnings.csv
+?? reports/stage5/unconstrained_path_inventory.txt
+?? reports/stage5/utilization.rpt
+?? scripts/check_stage5_functional_bins.py
+?? scripts/check_stage5_netlist_ports.py
+?? scripts/check_stage5_post_log.py
+?? scripts/check_stage5_pre_synthesis.py
+?? scripts/compare_stage5_post_results.py
+?? scripts/read_stage5_synthesis_reports.py
+?? scripts/run_stage5_post_simulation.ps1
+?? scripts/run_stage5_pre_synthesis.cmd
+?? scripts/run_stage5_synthesis.cmd
+?? scripts/run_stage5_synthesis.ps1
+?? scripts/stage5_synthesis.tcl
+?? scripts/test_stage5_post_runner.ps1
+?? scripts/write_stage5_artifact_manifest.py
+?? verification/vivado/post_synthesis/bridge_pin_boundaries.svh

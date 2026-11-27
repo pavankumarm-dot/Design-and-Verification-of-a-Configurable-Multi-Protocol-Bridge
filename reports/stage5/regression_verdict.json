@@ -1,0 +1,61 @@
+﻿{
+    "stage":  5,
+    "status":  "PASS",
+    "phases":  {
+                   "preSynthesis":  "PASS",
+                   "rtlElaboration":  "PASS",
+                   "synthesis":  "PASS",
+                   "synthesizedAnalysis":  "PASS",
+                   "postSynthesis":  "PASS"
+               },
+    "branch":  "vivado-migration",
+    "head":  "13b7edb7183612cb6f2c7eb5a800d9e359e8c2a8",
+    "vivado":  "2026.1 SW Build 6511674",
+    "part":  "xc7a35tcpg236-1",
+    "top":  "bridge_top",
+    "preSynthesis":  {
+                         "status":  "PASS",
+                         "unitChecks":  3537,
+                         "integratedChecks":  36518,
+                         "deliveries":  3472,
+                         "bins":  1731,
+                         "enhancedCases":  49,
+                         "completion":  {
+                                            "created":  3757,
+                                            "completed":  3750,
+                                            "cancelled":  7,
+                                            "expired":  0,
+                                            "outstanding":  0,
+                                            "failures":  0
+                                        },
+                         "runs":  {
+                                      "unit":  "build\\stage5\\unit-647c76c751284194acd7392fd2ba9036",
+                                      "legacy":  "build\\stage5\\run-341ecd39239a49b8a699dc988e6fa5bf",
+                                      "original":  "build\\stage5\\run-d2d2a36f544b421c9ccf323736efb6ff",
+                                      "enhanced":  "build\\stage5\\run-792fa955c48f423f98f3a1dd7223673a"
+                                  }
+                     },
+    "synthesis":  {
+                      "run":  "build/stage5/synthesis-583b9eba528d45619fe6930548588735",
+                      "warnings":  1,
+                      "criticalWarnings":  0,
+                      "errors":  0,
+                      "licenseCheckout":  true,
+                      "checkpointReopened":  true
+                  },
+    "postSynthesis":  {
+                          "rtl":  "build\\stage5\\post-RTL-7066bab0af484f03b104e342e597d737",
+                          "netlist":  "build\\stage5\\post-Netlist-68df43c0a55e42939cd0363692970196",
+                          "casesPerDesign":  13,
+                          "checksPerDesign":  26303,
+                          "pairedRecords":  2853,
+                          "deliveriesPerDesign":  2851,
+                          "exhaustivePerDesign":  1536,
+                          "randomPerDesign":  600,
+                          "expectedNacksPerDesign":  2,
+                          "negativeControlsPassed":  4
+                      },
+    "stage4c":  "BLOCKED for structural coverage",
+    "stage6Started":  false,
+    "newHistoricalIndependentChecks":  0
+}

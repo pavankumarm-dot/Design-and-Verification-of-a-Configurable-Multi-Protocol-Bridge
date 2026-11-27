@@ -47,3 +47,7 @@ Stage 4B licensed report recovery and targeted reruns are documented in the [str
 ## Stage 4C structural diagnostics
 
 See the [unified coverage reporting workflow](unified_coverage_reporting_workflow.md) to reproduce the licensed XCRG probes and the single-hierarchy diagnostic simulation.
+
+## Stage 5 synthesis and functional netlist regression
+
+See the [Stage 5 workflow](synthesis_workflow.md) for the functional-bin gate, default synthesis and paired RTL/netlist checks.

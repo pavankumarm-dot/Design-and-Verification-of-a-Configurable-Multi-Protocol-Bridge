@@ -1,0 +1,3 @@
+Source,MessageId,Severity,Occurrences,AffectedScope,SourceLocation,ObservedMessage,Disposition,RTLChangeRequired
+synth.log,Synth 8-7129,Warning,1,bridge_top.spi_m_miso,rtl/bridge_top.sv:23 and 140-141,Port spi_m_miso is either unconnected or has no load,Expected unused SPI master readback has no consumer at the bridge interface,No
+methodology.rpt,TIMING-18,Warning,52,External interfaces,constraints/bridge_reference.xdc,Missing input or output delay,External requirements remain open for implementation constraints,No

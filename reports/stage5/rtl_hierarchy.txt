@@ -1,0 +1,11 @@
+bridge_top
+u_cfg config_register
+u_ctl bridge_controller
+u_fifo fifo
+u_im i2c_master
+u_is i2c_slave
+u_rt protocol_router
+u_sm spi_master
+u_ss spi_slave
+u_urx uart_rx
+u_utx uart_tx

@@ -40,6 +40,10 @@ module tb_bridge_integrated;
     time sum_latency[6],min_latency[6],max_latency[6];
     bit [8:0] occupancy;
     int maximum_occupancy;
+`ifdef STAGE5_PIN_ONLY
+    int simultaneous_full, simultaneous_partial;
+    int timing_rx_id, timing_pop_id, timing_start_id, timing_done_id;
+`else
     wire [3:0] fifo_count=dut.fifo_count;
     int simultaneous_full, simultaneous_partial;
     always @(posedge clk) if(rst_n && dut.src_valid && dut.fifo_rd) begin
@@ -60,12 +64,15 @@ module tb_bridge_integrated;
                      timing_pop[timing_done_id],timing_start[timing_done_id],$time);
         end
     end
+`endif
     always #5 clk=~clk;
+`ifndef STAGE5_PIN_ONLY
     always @(negedge clk) if(rst_n) begin
         if(fifo_count>8) check(0,"FIFO count above eight");
         else occupancy[fifo_count]=1;
         if(fifo_count>maximum_occupancy) maximum_occupancy=fifo_count;
     end
+`endif
 `ifdef STAGE4C_UNIFIED
     initial #2000000000 $fatal(1,"global unified watchdog");
 `else
@@ -73,5 +80,8 @@ module tb_bridge_integrated;
 `endif
     `include "bridge_models.svh"
     `include "bridge_monitors.svh"
+    `ifdef STAGE5_PIN_ONLY
+    `include "bridge_pin_boundaries.svh"
+    `endif
     `include "bridge_scenarios.svh"
 endmodule

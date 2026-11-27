@@ -1,0 +1,10 @@
+Stage 5 overall PASS
+
+5A PASS | Fresh original regression and mandatory bin inventory | pre_synthesis_regression_summary.txt and integrated_functional_bins.csv
+5B PASS | FPGA part, eleven-module production elaboration and matching 55 port bits | rtl_hierarchy.txt, rtl_port_inventory.csv, device_information.txt
+5C PASS | Default constrained synthesis, entitlement, checkpoint and functional netlist | synthesis_summary.txt, synthesis_warnings.csv, artifact_manifest.csv
+5D PASS | Measured utilization, FIFO, FSM, synchronizer connectivity and preliminary timing | resource_utilization.csv, module_utilization.csv, synchronizer_inventory.csv, preliminary_timing_analysis.txt
+5E PASS | Identical external pin-level RTL/functional-netlist results and four rejection controls | post_synthesis_summary.txt, rtl_netlist_comparison.csv, post_synthesis_runner_negative_controls.txt
+Integrity PASS | Original and modular sources, prior reports, native coverage artifacts and Git identities | source_integrity.txt
+
+Original 40,128 cumulative independent behavioral checks preserved. Replay and comparison evidence is counted separately. Stage 4C qualified structural coverage remains BLOCKED. Physical timing, asynchronous interface and reset release constraints, CDC placement and board integration remain open. Synthesis estimates meet the constrained test clock only. Stage 6 can be considered after engineering review and approval.

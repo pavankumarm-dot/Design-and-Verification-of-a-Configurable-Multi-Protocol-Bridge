@@ -1,0 +1,3 @@
+Vivado issued one synthesis warning. spi_master can sample MISO, but bridge_top does not consume the receive byte. Synthesis trims that path and preserves the input port in the functional interface. The SPI slave's fixed zero reply is also consistent with the design contract. The report showed no unintended latch, unsupported construct, driver warning or critical warning. check_timing showed no combinational or latch loops.
+
+The Stage 2 SPI master reset fix is preserved. rtl/spi_master.sv resets sclk to constant zero. The functional netlist maps u_sm/sclk_reg to FDCE with CLR driven by the reset network and D driven by the clocked next-value logic. Idle CPOL alignment remains in the datapath and all four SPI formats passed paired functional simulation.

@@ -1,0 +1,5 @@
+Instance,Module,Total LUTs,Logic LUTs,LUTRAMs,SRLs,FFs,RAMB36,RAMB18,DSP Blocks
+bridge_top,(top),358,350,8,0,296,0,0,0
+(bridge_top),(top),0,0,0,0,0,0,0,0
+u_cfg,config_register,136,136,0,0,60,0,0,0
+u_im,i2c_master,51,51,0,0,47,0,0,0

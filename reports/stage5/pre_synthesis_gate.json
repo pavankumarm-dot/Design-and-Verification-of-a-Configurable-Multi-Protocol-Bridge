@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "unitChecks": 3537,
+  "integratedChecks": 36518,
+  "deliveries": 3472,
+  "bins": 1731,
+  "enhancedCases": 49,
+  "completion": {
+    "created": 3757,
+    "completed": 3750,
+    "cancelled": 7,
+    "expired": 0,
+    "outstanding": 0,
+    "failures": 0
+  },
+  "runs": {
+    "unit": "build\\stage5\\unit-647c76c751284194acd7392fd2ba9036",
+    "legacy": "build\\stage5\\run-341ecd39239a49b8a699dc988e6fa5bf",
+    "original": "build\\stage5\\run-d2d2a36f544b421c9ccf323736efb6ff",
+    "enhanced": "build\\stage5\\run-792fa955c48f423f98f3a1dd7223673a"
+  }
+}

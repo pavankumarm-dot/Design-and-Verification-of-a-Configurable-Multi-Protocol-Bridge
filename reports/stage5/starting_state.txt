@@ -1,0 +1,16 @@
+Project P:\INTERNSHIP_PROJECT
+Starting branch vivado-migration
+HEAD and origin/vivado-migration 13b7edb7183612cb6f2c7eb5a800d9e359e8c2a8
+main and origin/main 00fda40e2ed46513d2e6a24807742ac4578cd5f4
+Starting tree clean
+P: starting available bytes 83654422528
+Vivado, xvlog, xelab and xsim paths under P:\AMDDesignTools\2026.1\Vivado\bin
+Vivado version 2026.1, SW Build 6511674
+Starting historical report tree IDs
+stage0 f6e412a05b94c0ac694818205eea4109c43803fb
+stage1 cdf9b2df8cb1fdb04e2353f2d9ae1d63350b8cee
+stage2 c5c81f7d65ef1a250808a1390a29fb418f1143ad
+stage3 f1d18ac5579c778d703fbb8311f2bbc402acd2fd
+stage4 33a077d9474cce3e774b6c4cb93d0afbd5260aa6
+stage4b 7d921e787799db5c23720dee52b7f53edcde4528
+stage4c b34a6aa37d671551e46fe333c4a05047a3e3d29a
