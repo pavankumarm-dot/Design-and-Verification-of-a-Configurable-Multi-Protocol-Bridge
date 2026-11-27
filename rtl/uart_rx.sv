@@ -11,6 +11,7 @@ module uart_rx (
     input  wire        rx,
     output reg  [7:0]  rx_data,
     output reg         rx_valid,   // 1-cycle pulse, rx_data valid
+    output wire        rx_active,
     output reg         frame_err   // 1-cycle pulse, stop bit was not 1
 );
     localparam [1:0] S_IDLE  = 2'd0,
@@ -18,11 +19,13 @@ module uart_rx (
                      S_DATA  = 2'd2,
                      S_STOP  = 2'd3;
 
-    reg        rx_m, rx_s;          // synchronizer
+    (* ASYNC_REG = "TRUE" *) reg rx_m, rx_s;          // synchronizer
     reg [1:0]  state;
     reg [15:0] cnt;
     reg [2:0]  bit_idx;
     reg [7:0]  shreg;
+
+    assign rx_active = (state != S_IDLE) || !rx_s;
 
     wire [15:0] last   = baud_div - 16'd1;
     wire [15:0] half_m1 = (baud_div >> 1) - 16'd1;

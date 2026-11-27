@@ -1,0 +1,145 @@
+Original class-based verification, baseline and corrected modular RTL.
+stage1-reference seed-1
+Random seed = 1
+[DIR] 25 extra expected transactions, 58 directed checks
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=228736  canary cover=0  negative-control failures=0 (sink_start events=134)
+engine self-test: PASS (A4 evaluated on most clocks)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=228727 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=228727 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=84     antecedent_hits=84     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=81     antecedent_hits=81     failures=0                               
+A10               UART start bit after start passes=51     antecedent_hits=51     failures=0                               
+A11                     I2C ACK gate (bus B) passes=98732  antecedent_hits=98733  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+EXIT_CODE=0
+stage1-reference seed-7
+Random seed = 7
+[DIR] 25 extra expected transactions, 58 directed checks
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=224206  canary cover=0  negative-control failures=0 (sink_start events=134)
+engine self-test: PASS (A4 evaluated on most clocks)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=224197 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=224197 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=76     antecedent_hits=76     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=95     antecedent_hits=95     failures=0                               
+A10               UART start bit after start passes=48     antecedent_hits=48     failures=0                               
+A11                     I2C ACK gate (bus B) passes=96751  antecedent_hits=96752  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+EXIT_CODE=0
+stage1-reference negative-control
+Random seed = 1
+[DIR] 25 extra expected transactions, 58 directed checks
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=228736  canary cover=0  negative-control failures=134 (sink_start events=134)
+engine self-test: PASS (     negative control fired)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=228727 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=228727 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=84     antecedent_hits=84     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=81     antecedent_hits=81     failures=0                               
+A10               UART start bit after start passes=51     antecedent_hits=51     failures=0                               
+A11                     I2C ACK gate (bus B) passes=98732  antecedent_hits=98733  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+EXIT_CODE=0
+corrected-legacy seed-1
+Random seed = 1
+[DIR] 25 extra expected transactions, 58 directed checks
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=228736  canary cover=0  negative-control failures=0 (sink_start events=134)
+engine self-test: PASS (A4 evaluated on most clocks)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=228727 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=228727 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=84     antecedent_hits=84     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=81     antecedent_hits=81     failures=0                               
+A10               UART start bit after start passes=51     antecedent_hits=51     failures=0                               
+A11                     I2C ACK gate (bus B) passes=98732  antecedent_hits=98733  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+EXIT_CODE=0
+corrected-legacy seed-7
+Random seed = 7
+[DIR] 25 extra expected transactions, 58 directed checks
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=224206  canary cover=0  negative-control failures=0 (sink_start events=134)
+engine self-test: PASS (A4 evaluated on most clocks)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=224197 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=224197 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=76     antecedent_hits=76     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=95     antecedent_hits=95     failures=0                               
+A10               UART start bit after start passes=48     antecedent_hits=48     failures=0                               
+A11                     I2C ACK gate (bus B) passes=96751  antecedent_hits=96752  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+EXIT_CODE=0
+corrected-legacy negative-control
+Random seed = 1
+[DIR] 25 extra expected transactions, 58 directed checks
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=228736  canary cover=0  negative-control failures=134 (sink_start events=134)
+engine self-test: PASS (     negative control fired)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=228727 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=228727 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=84     antecedent_hits=84     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=81     antecedent_hits=81     failures=0                               
+A10               UART start bit after start passes=51     antecedent_hits=51     failures=0                               
+A11                     I2C ACK gate (bus B) passes=98732  antecedent_hits=98733  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+EXIT_CODE=0

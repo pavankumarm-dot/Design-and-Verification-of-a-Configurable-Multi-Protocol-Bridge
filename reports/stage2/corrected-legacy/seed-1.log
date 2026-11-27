@@ -1,0 +1,198 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 02:12:28 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/bridge_tb/xsim_script.tcl
+# xsim {bridge_tb} -testplusarg SEED=1 -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+Random seed = 1
+[SCB] #1 mode=0 UART->SPI exp=00 obs=00 : PASS                       
+[SCB] #2 mode=0 UART->SPI exp=ff obs=ff : PASS                       
+[SCB] #3 mode=0 UART->SPI exp=aa obs=aa : PASS                       
+[SCB] #4 mode=0 UART->SPI exp=55 obs=55 : PASS                       
+[SCB] #5 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #6 mode=1 SPI->UART exp=00 obs=00 : PASS                       
+[SCB] #7 mode=1 SPI->UART exp=ff obs=ff : PASS                       
+[SCB] #8 mode=1 SPI->UART exp=aa obs=aa : PASS                       
+[SCB] #9 mode=1 SPI->UART exp=55 obs=55 : PASS                       
+[SCB] #10 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #11 mode=2 UART->I2C exp=00 obs=00 : PASS                       
+[SCB] #12 mode=2 UART->I2C exp=ff obs=ff : PASS                       
+[SCB] #13 mode=2 UART->I2C exp=aa obs=aa : PASS                       
+[SCB] #14 mode=2 UART->I2C exp=55 obs=55 : PASS                       
+[SCB] #15 mode=2 UART->I2C exp=a5 obs=a5 : PASS                       
+[SCB] #16 mode=3 I2C->UART exp=00 obs=00 : PASS                       
+[SCB] #17 mode=3 I2C->UART exp=ff obs=ff : PASS                       
+[SCB] #18 mode=3 I2C->UART exp=aa obs=aa : PASS                       
+[SCB] #19 mode=3 I2C->UART exp=55 obs=55 : PASS                       
+[SCB] #20 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+[SCB] #21 mode=4  SPI->I2C exp=00 obs=00 : PASS                       
+[SCB] #22 mode=4  SPI->I2C exp=ff obs=ff : PASS                       
+[SCB] #23 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+[SCB] #24 mode=4  SPI->I2C exp=55 obs=55 : PASS                       
+[SCB] #25 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+[SCB] #26 mode=5  I2C->SPI exp=00 obs=00 : PASS                       
+[SCB] #27 mode=5  I2C->SPI exp=ff obs=ff : PASS                       
+[SCB] #28 mode=5  I2C->SPI exp=aa obs=aa : PASS                       
+[SCB] #29 mode=5  I2C->SPI exp=55 obs=55 : PASS                       
+[SCB] #30 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #31 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #32 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #33 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #34 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #35 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #36 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #37 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #38 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #39 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+[SCB] #40 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+[SCB] #41 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+[SCB] #42 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+[SCB] #43 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #44 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #45 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #46 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #47 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #48 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #49 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #50 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #51 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #52 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #53 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #54 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+[SCB] #55 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #56 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #57 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #58 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #59 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #60 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #61 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #62 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+[SCB] #63 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #64 mode=0 UART->SPI exp=5a obs=5a : PASS                       
+[SCB] #65 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #66 mode=1 SPI->UART exp=5a obs=5a : PASS                       
+[SCB] #67 mode=0 UART->SPI exp=c3 obs=c3 : PASS                       
+[SCB] #68 mode=0 UART->SPI exp=3c obs=3c : PASS                       
+[SCB] #69 mode=1 SPI->UART exp=eb obs=eb : PASS                       
+[SCB] #70 mode=3 I2C->UART exp=16 obs=16 : PASS                       
+[SCB] #71 mode=3 I2C->UART exp=55 obs=55 : PASS                       
+[SCB] #72 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+[SCB] #73 mode=5  I2C->SPI exp=aa obs=aa : PASS                       
+[SCB] #74 mode=2 UART->I2C exp=95 obs=95 : PASS                       
+[SCB] #75 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+[SCB] #76 mode=3 I2C->UART exp=10 obs=10 : PASS                       
+[SCB] #77 mode=3 I2C->UART exp=55 obs=55 : PASS                       
+[SCB] #78 mode=2 UART->I2C exp=ff obs=ff : PASS                       
+[SCB] #79 mode=4  SPI->I2C exp=e1 obs=e1 : PASS                       
+[SCB] #80 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+[SCB] #81 mode=3 I2C->UART exp=ff obs=ff : PASS                       
+[SCB] #82 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #83 mode=2 UART->I2C exp=21 obs=21 : PASS                       
+[SCB] #84 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+[SCB] #85 mode=3 I2C->UART exp=2c obs=2c : PASS                       
+[SCB] #86 mode=0 UART->SPI exp=1d obs=1d : PASS                       
+[SCB] #87 mode=0 UART->SPI exp=5c obs=5c : PASS                       
+[SCB] #88 mode=5  I2C->SPI exp=91 obs=91 : PASS                       
+[SCB] #89 mode=5  I2C->SPI exp=55 obs=55 : PASS                       
+[SCB] #90 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #91 mode=2 UART->I2C exp=a5 obs=a5 : PASS                       
+[SCB] #92 mode=2 UART->I2C exp=00 obs=00 : PASS                       
+[SCB] #93 mode=1 SPI->UART exp=00 obs=00 : PASS                       
+[SCB] #94 mode=4  SPI->I2C exp=55 obs=55 : PASS                       
+[SCB] #95 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+[SCB] #96 mode=1 SPI->UART exp=b2 obs=b2 : PASS                       
+[SCB] #97 mode=2 UART->I2C exp=55 obs=55 : PASS                       
+[SCB] #98 mode=4  SPI->I2C exp=00 obs=00 : PASS                       
+[SCB] #99 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+[SCB] #100 mode=4  SPI->I2C exp=db obs=db : PASS                       
+[SCB] #101 mode=3 I2C->UART exp=8a obs=8a : PASS                       
+[SCB] #102 mode=4  SPI->I2C exp=00 obs=00 : PASS                       
+[SCB] #103 mode=2 UART->I2C exp=b5 obs=b5 : PASS                       
+[SCB] #104 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+[SCB] #105 mode=4  SPI->I2C exp=e5 obs=e5 : PASS                       
+[SCB] #106 mode=3 I2C->UART exp=bc obs=bc : PASS                       
+[SCB] #107 mode=1 SPI->UART exp=a7 obs=a7 : PASS                       
+[SCB] #108 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+---------------- DIRECTED ERROR / BOUNDARY TESTS ----------------
+[DIR] invalid mode 6
+[DIR] invalid mode 7
+[DIR] I2C address NACK
+[SCB] #109 mode=2 UART->I2C exp=a5 obs=00 : PASS  (expected-error case)
+[SCB] #110 mode=2 UART->I2C exp=5a obs=5a : PASS                       
+[DIR] I2C data NACK
+[SCB] #111 mode=4  SPI->I2C exp=3c obs=3c : PASS  (expected-error case)
+[SCB] #112 mode=4  SPI->I2C exp=c3 obs=c3 : PASS                       
+[DIR] UART bad stop bit
+[SCB] #113 mode=0 UART->SPI exp=3c obs=3c : PASS                       
+[DIR] rejected configuration writes
+[DIR] config lock during a transfer
+[SCB] #114 mode=0 UART->SPI exp=5a obs=5a : PASS                       
+[DIR] FIFO overflow: 12 fast UART bytes, very slow SPI sink
+[SCB] #115 mode=0 UART->SPI exp=b0 obs=b0 : PASS                       
+[SCB] #116 mode=0 UART->SPI exp=b1 obs=b1 : PASS                       
+[SCB] #117 mode=0 UART->SPI exp=b2 obs=b2 : PASS                       
+[SCB] #118 mode=0 UART->SPI exp=b3 obs=b3 : PASS                       
+[SCB] #119 mode=0 UART->SPI exp=b4 obs=b4 : PASS                       
+[SCB] #120 mode=0 UART->SPI exp=b5 obs=b5 : PASS                       
+[SCB] #121 mode=0 UART->SPI exp=b6 obs=b6 : PASS                       
+[SCB] #122 mode=0 UART->SPI exp=b7 obs=b7 : PASS                       
+[SCB] #123 mode=0 UART->SPI exp=b8 obs=b8 : PASS                       
+[DIR] FIFO full -> I2C data NACK (mode 011, slow UART sink)
+[SCB] #124 mode=3 I2C->UART exp=30 obs=30 : PASS                       
+[SCB] #125 mode=3 I2C->UART exp=31 obs=31 : PASS                       
+[SCB] #126 mode=3 I2C->UART exp=32 obs=32 : PASS                       
+[SCB] #127 mode=3 I2C->UART exp=33 obs=33 : PASS                       
+[SCB] #128 mode=3 I2C->UART exp=34 obs=34 : PASS                       
+[SCB] #129 mode=3 I2C->UART exp=35 obs=35 : PASS                       
+[SCB] #130 mode=3 I2C->UART exp=36 obs=36 : PASS                       
+[SCB] #131 mode=3 I2C->UART exp=37 obs=37 : PASS                       
+[SCB] #132 mode=3 I2C->UART exp=38 obs=38 : PASS                       
+[DIR] reset in the middle of a transfer
+[DIR] reset asserted at 2272975 ns
+[SCB] #133 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[DIR] 25 extra expected transactions, 58 directed checks
+==================== SUMMARY ====================
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+transaction problems = 0
+---------------- FUNCTIONAL COVERAGE ----------------
+cg_mode_data : 100.00 %   (55 bins: 6 mode, 7 data, 42 cross)
+cg_spi       : 100.00 %   (24 bins: 4 mode, 4 cfg, 16 cross)
+cg_i2c       : 100.00 %   (14 bins: 4 addr, 2 speed, 8 cross)
+cg_baud      : 100.00 %   (3 bins)
+cg_sdiv      : 100.00 %   (3 bins)
+cg_error     : 100.00 %   (9 bins, error scenarios)
+traffic tier (99 bins)  : 100.00 %   goal >= 80 :     MET
+all groups  (108 bins)  : 100.00 %
+---------------- ASSERTION SUMMARY ----------------
+clocks (plain code)=228736  canary cover=0  negative-control failures=0 (sink_start events=134)
+engine self-test: PASS (A4 evaluated on most clocks)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=228727 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=228727 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=84     antecedent_hits=84     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=81     antecedent_hits=81     failures=0                               
+A10               UART start bit after start passes=51     antecedent_hits=51     failures=0                               
+A11                     I2C ACK gate (bus B) passes=98732  antecedent_hits=98733  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+$finish called at time : 2287365 ns : File "P:/INTERNSHIP_PROJECT/testbench.sv" Line 109
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:13 . Memory (MB): peak = 236.156 ; gain = 0.000
+## exit
+INFO: xsimkernel Simulation Memory Usage: 25620 KB (Peak: 25620 KB), Simulation CPU Usage: 13171 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 02:12:43 2026...
+EXIT_CODE=0

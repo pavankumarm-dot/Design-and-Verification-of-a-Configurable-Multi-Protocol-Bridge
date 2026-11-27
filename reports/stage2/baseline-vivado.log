@@ -1,0 +1,54 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 26-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Nov 27 02:05:57 2026
+# Process ID         : 15204
+# Current directory  : P:/INTERNSHIP_PROJECT/build/stage1/run-8635914bda3c4779b4bb428890716256/modular
+# Command line       : vivado.exe -mode batch -source P:\INTERNSHIP_PROJECT\scripts\export_rtl_sources.tcl
+# Log file           : P:/INTERNSHIP_PROJECT/build/stage1/run-8635914bda3c4779b4bb428890716256/modular/vivado.log
+# Journal file       : P:/INTERNSHIP_PROJECT/build/stage1/run-8635914bda3c4779b4bb428890716256/modular\vivado.jou
+# Running On         : LAPTOP-72QB3FDO
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 7445HS w/ Radeon 740M Graphics     
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16396 MB
+# Swap memory        : 3221 MB
+# Total Virtual      : 19617 MB
+# Available Virtual  : 2737 MB
+#-----------------------------------------------------------
+source {P:\INTERNSHIP_PROJECT\scripts\export_rtl_sources.tcl}
+# source [file join [file dirname [info script]] rtl_sources.tcl]
+## set repo_root [file dirname [file dirname [file normalize [info script]]]]
+## set rtl_sources {}
+## foreach name {
+##     uart_tx uart_rx spi_master spi_slave i2c_master i2c_slave
+##     fifo config_register protocol_router bridge_controller bridge_top
+## } {
+##     set path [file join $repo_root rtl ${name}.sv]
+##     if {![file isfile $path] || [file tail $path] eq "design.sv" ||
+##         [file dirname [file normalize $path]] ne [file join $repo_root rtl]} {
+##         error "Invalid modular RTL source: $path"
+##     }
+##     lappend rtl_sources $path
+## }
+## if {[llength [lsort -unique $rtl_sources]] != 11} {error "Expected eleven unique RTL files"}
+# foreach path $rtl_sources {puts "RTL_SOURCE=$path"}
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/uart_tx.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/uart_rx.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/spi_master.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/spi_slave.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/i2c_master.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/i2c_slave.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/fifo.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/config_register.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/protocol_router.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/bridge_controller.sv
+RTL_SOURCE=P:/INTERNSHIP_PROJECT/rtl/bridge_top.sv
+# exit
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 02:06:01 2026...

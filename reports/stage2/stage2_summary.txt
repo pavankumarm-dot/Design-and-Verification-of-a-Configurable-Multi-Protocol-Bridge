@@ -1,0 +1,149 @@
+Stage 2 status: PASS
+Starting branch and HEAD: vivado-migration f0a048c55cd1905221322ff4544d7a50264cb21d
+Stage 1 baseline: both seeds and negative control PASS before edits
+Root sources: 12/12 SHA-256 hashes match Stage 0; Stage 1 evidence preserved
+Reproduction: lock bench recorded 16 failures in 30 checks before edits, including pending-byte loss
+Corrected configuration lock: 48 passing checks including observed SPI forwarding of the retained byte
+Corrected SPI OOC: Synth 8-7137 resolved; single FDCE drives SCLK; zero inferred latches
+Corrected SPI diagnostic utilization: 55 LUTs, 51 registers, versus 56 LUTs, 53 registers including one latch
+Unit suite: 9/9 pass, 3537 checks, zero failures; deliberate failure negative test rejected despite XSim exit 0
+Maximum divider: UART TX 655350 clocks; SPI 1179630 clocks from CS assertion; I2C ACK path 5242800 clocks
+Legacy: seeds 1 and 7 PASS 133/133; 58 directed checks each; no missing, duplicate, driver or scoreboard errors
+Legacy: all 12 production assertions exercised with zero failures, all six covergroups and all 108 bins covered
+Negative control: 134 intentional failures for 134 starts, zero production failures
+Legacy parser tests: 17/17 PASS
+Vivado XSim 2026.1, SW build 6511674. Temporary OOC device xc7a35tcpg236-1 only.
+No full-bridge synthesis, implementation, timing closure, permanent part selection or physical FPGA testing.
+Timing/CDC assumptions and characterization limits are in docs/cdc_and_timing_assumptions.md.
+No commit, push or Stage 3 work performed.
+
+Final Git inventory:
+## vivado-migration...origin/vivado-migration
+ M README.md
+ M docs/design_issue_register.md
+ M docs/regression_workflow.md
+ M docs/rtl_architecture.md
+ M rtl/bridge_top.sv
+ M rtl/i2c_master.sv
+ M rtl/i2c_slave.sv
+ M rtl/spi_master.sv
+ M rtl/spi_slave.sv
+ M rtl/uart_rx.sv
+ M scripts/check_xsim_log.ps1
+ M scripts/run_regression.ps1
+?? docs/cdc_and_timing_assumptions.md
+?? docs/configuration_lock_contract.md
+?? docs/stage2_design_improvements.md
+?? docs/stage2_unit_verification.md
+?? reports/stage2/baseline-negative-control.log
+?? reports/stage2/baseline-rtl-compile.log
+?? reports/stage2/baseline-rtl-elaborate.log
+?? reports/stage2/baseline-rtl-manifest.log
+?? reports/stage2/baseline-seed-1.log
+?? reports/stage2/baseline-seed-7.log
+?? reports/stage2/baseline-tb-compile.log
+?? reports/stage2/baseline-tb-elaborate.log
+?? reports/stage2/baseline-vivado.log
+?? reports/stage2/baseline-xelab.log
+?? reports/stage2/baseline-xsim.log
+?? reports/stage2/baseline-xvlog.log
+?? reports/stage2/configuration_lock_summary.txt
+?? reports/stage2/configuration_test_summary.txt
+?? reports/stage2/corrected-legacy/negative-control.log
+?? reports/stage2/corrected-legacy/results.json
+?? reports/stage2/corrected-legacy/rtl-compile.log
+?? reports/stage2/corrected-legacy/rtl-elaborate.log
+?? reports/stage2/corrected-legacy/rtl-manifest.log
+?? reports/stage2/corrected-legacy/seed-1.log
+?? reports/stage2/corrected-legacy/seed-7.log
+?? reports/stage2/corrected-legacy/tb-compile.log
+?? reports/stage2/corrected-legacy/tb-elaborate.log
+?? reports/stage2/corrected-legacy/verdict.json
+?? reports/stage2/debug-undriven-spi-active.log
+?? reports/stage2/defect_reproduction_summary.txt
+?? reports/stage2/fifo_test_summary.txt
+?? reports/stage2/i2c_test_summary.txt
+?? reports/stage2/injected-verdict.json
+?? reports/stage2/injected-verdict.log
+?? reports/stage2/legacy-parser-tests.txt
+?? reports/stage2/legacy_regression_summary.txt
+?? reports/stage2/lock-before.log
+?? reports/stage2/rtl_change_summary.txt
+?? reports/stage2/source_integrity.txt
+?? reports/stage2/spi-after.log
+?? reports/stage2/spi-before.log
+?? reports/stage2/spi-corrected.log
+?? reports/stage2/spi_synthesis_comparison.txt
+?? reports/stage2/spi_test_summary.txt
+?? reports/stage2/stage1-reference/negative-control.log
+?? reports/stage2/stage1-reference/results.json
+?? reports/stage2/stage1-reference/rtl-compile.log
+?? reports/stage2/stage1-reference/rtl-elaborate.log
+?? reports/stage2/stage1-reference/rtl-manifest.log
+?? reports/stage2/stage1-reference/seed-1.log
+?? reports/stage2/stage1-reference/seed-7.log
+?? reports/stage2/stage1-reference/tb-compile.log
+?? reports/stage2/stage1-reference/tb-elaborate.log
+?? reports/stage2/stage1-reference/verdict.json
+?? reports/stage2/stage2_summary.txt
+?? reports/stage2/starting_state.txt
+?? reports/stage2/uart_test_summary.txt
+?? reports/stage2/unit-manifest.log
+?? reports/stage2/unit-verdict.json
+?? reports/stage2/unit_regression_summary.txt
+?? reports/stage2/units/config_lock/compile.log
+?? reports/stage2/units/config_lock/elaborate.log
+?? reports/stage2/units/config_lock/simulate.log
+?? reports/stage2/units/config_register/compile.log
+?? reports/stage2/units/config_register/elaborate.log
+?? reports/stage2/units/config_register/simulate.log
+?? reports/stage2/units/fifo/compile.log
+?? reports/stage2/units/fifo/elaborate.log
+?? reports/stage2/units/fifo/simulate.log
+?? reports/stage2/units/i2c_master/compile.log
+?? reports/stage2/units/i2c_master/elaborate.log
+?? reports/stage2/units/i2c_master/simulate.log
+?? reports/stage2/units/i2c_slave/compile.log
+?? reports/stage2/units/i2c_slave/elaborate.log
+?? reports/stage2/units/i2c_slave/simulate.log
+?? reports/stage2/units/spi_master/compile.log
+?? reports/stage2/units/spi_master/elaborate.log
+?? reports/stage2/units/spi_master/simulate.log
+?? reports/stage2/units/spi_slave/compile.log
+?? reports/stage2/units/spi_slave/elaborate.log
+?? reports/stage2/units/spi_slave/simulate.log
+?? reports/stage2/units/uart_rx/compile.log
+?? reports/stage2/units/uart_rx/elaborate.log
+?? reports/stage2/units/uart_rx/simulate.log
+?? reports/stage2/units/uart_tx/compile.log
+?? reports/stage2/units/uart_tx/elaborate.log
+?? reports/stage2/units/uart_tx/simulate.log
+?? reports/stage2/xsim_22440.backup.log
+?? reports/stage2/xsim_23780.backup.log
+?? scripts/check_original_sources.ps1
+?? scripts/invoke_vivado_tool.ps1
+?? scripts/run_unit_tests.cmd
+?? scripts/run_unit_tests.ps1
+?? verification/vivado/integration/tb_config_lock.sv
+?? verification/vivado/unit/tb_config_register.sv
+?? verification/vivado/unit/tb_fifo.sv
+?? verification/vivado/unit/tb_i2c_master.sv
+?? verification/vivado/unit/tb_i2c_slave.sv
+?? verification/vivado/unit/tb_spi_master.sv
+?? verification/vivado/unit/tb_spi_slave.sv
+?? verification/vivado/unit/tb_uart_rx.sv
+?? verification/vivado/unit/tb_uart_tx.sv
+?? verification/vivado/unit/unit_checks.svh
+ README.md                     |  2 ++
+ docs/design_issue_register.md |  4 +++-
+ docs/regression_workflow.md   |  2 ++
+ docs/rtl_architecture.md      |  2 ++
+ rtl/bridge_top.sv             | 16 ++++++++++++----
+ rtl/i2c_master.sv             |  2 +-
+ rtl/i2c_slave.sv              |  8 ++++++--
+ rtl/spi_master.sv             | 13 +++++++------
+ rtl/spi_slave.sv              | 10 +++++++---
+ rtl/uart_rx.sv                |  5 ++++-
+ scripts/check_xsim_log.ps1    |  4 ++--
+ scripts/run_regression.ps1    | 21 +--------------------
+ 12 files changed, 49 insertions(+), 40 deletions(-)

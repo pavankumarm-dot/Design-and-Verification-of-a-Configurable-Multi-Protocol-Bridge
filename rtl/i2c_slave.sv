@@ -18,6 +18,7 @@ module i2c_slave (
     output reg        rx_valid,
     output reg        addr_hit,
     output reg        nack_sent,
+    output wire       rx_active,
     output wire       busy
 );
     localparam [2:0] S_IDLE     = 3'd0,
@@ -29,8 +30,10 @@ module i2c_slave (
                      S_DATA_ACK = 3'd6,
                      S_IGN      = 3'd7;   // not addressed / NACKed: wait for STOP/START
 
-    reg scl_m, scl_s, scl_p;
-    reg sda_m, sda_s, sda_p;
+    (* ASYNC_REG = "TRUE" *) reg scl_m, scl_s;
+    reg scl_p;
+    (* ASYNC_REG = "TRUE" *) reg sda_m, sda_s;
+    reg sda_p;
     reg [2:0] state;
     reg [3:0] bit_cnt;
     reg [7:0] sh;
@@ -40,6 +43,7 @@ module i2c_slave (
     wire start_det =  scl_s &  sda_p & ~sda_s;   // SDA falls while SCL high
     wire stop_det  =  scl_s & ~sda_p &  sda_s;   // SDA rises while SCL high
     assign busy = (state != S_IDLE);
+    assign rx_active = busy || start_det;
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin

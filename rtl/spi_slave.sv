@@ -18,11 +18,14 @@ module spi_slave (
     input  wire [7:0] tx_data,
     output reg  [7:0] rx_data,
     output reg        rx_valid,
+    output wire       rx_active,
     output reg        abort
 );
-    reg sclk_s1, sclk_s2, sclk_p;
-    reg cs_s1,   cs_s2,   cs_p;
-    reg mosi_s1, mosi_s2;
+    (* ASYNC_REG = "TRUE" *) reg sclk_s1, sclk_s2;
+    reg sclk_p;
+    (* ASYNC_REG = "TRUE" *) reg cs_s1, cs_s2;
+    reg cs_p;
+    (* ASYNC_REG = "TRUE" *) reg mosi_s1, mosi_s2;
     reg [7:0] rx_sh, tx_sh;
     reg [3:0] bit_cnt;
 
@@ -31,6 +34,7 @@ module spi_slave (
     wire cs_fall   = ~cs_s2 & cs_p;
     wire cs_rise   =  cs_s2 & ~cs_p;
     wire active    = ~cs_s2;
+    assign rx_active = active;
 
     wire leading   = cpol ? sclk_fall : sclk_rise;
     wire trailing  = cpol ? sclk_rise : sclk_fall;

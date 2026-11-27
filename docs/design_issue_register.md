@@ -1,6 +1,6 @@
 # Design issue register
 
-All proposed changes are pending approval. Stage 1 retains the original implementation.
+The entries below record Stage 1 findings. The Stage 2 update at the end summarizes the implemented corrections.
 
 ## A. Configuration locking during ingress
 
@@ -37,3 +37,5 @@ Writing 6 or 7 while unlocked stores the reserved value, flushes pending data, r
 ## G. I2C scope
 
 The master emits single-byte writes. The target returns to S_DATA after a data ACK and can receive additional bytes before STOP. That receive path exists in the implementation, while the regressions exercise single-byte transactions. Multi-byte support has no Stage 1 verification claim.
+
+Stage 2 implemented the selected-ingress and queued-data lock, corrected SPI master SCLK reset, and annotated the existing synchronizers. See the [Stage 2 design improvements](stage2_design_improvements.md) and [configuration lock contract](configuration_lock_contract.md) for the current implementation. The descriptions above record the Stage 1 findings. The Stage 4 assertion-deadline update remains pending.

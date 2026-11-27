@@ -1,0 +1,20 @@
+Test uart_tx
+UART_TX divider=4 clocks=40
+UART_TX divider=16 clocks=160
+UART_TX divider=31 clocks=310
+UART_TX divider=65535 clocks=655350
+UART_TX divider=16 clocks=160
+UART_TX divider=16 clocks=160
+UART_TX divider=4 clocks=40
+UART_TX divider=4 clocks=40
+UNIT_RESULT tb_uart_tx checks=173 failures=0
+EXIT_CODE=0
+Test uart_rx
+UART_RX divider=4 stimulus_ns=40 phase_ns=2
+UART_RX divider=4 stimulus_ns=40 phase_ns=7
+UART_RX divider=16 stimulus_ns=157 phase_ns=2
+UART_RX divider=16 stimulus_ns=163 phase_ns=7
+UART_RX divider=31 stimulus_ns=310 phase_ns=4
+UART_RX divider=65535 stimulus_ns=655350 phase_ns=6
+UNIT_RESULT tb_uart_rx checks=12 failures=0
+EXIT_CODE=0

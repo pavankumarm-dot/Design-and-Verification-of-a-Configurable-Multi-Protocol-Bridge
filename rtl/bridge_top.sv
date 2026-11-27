@@ -39,6 +39,7 @@ module bridge_top (
     wire        mode_wr, mode_err, cfg_rej, clr_status, fifo_flush;
     wire [15:0] status;
     wire        c_busy;
+    wire        uart_rx_active, spi_rx_active, i2c_rx_active;
 
     // ---------------- source engines ----------------
     wire [7:0]  uart_rx_data, spi_rx_data, i2c_rx_data;
@@ -68,9 +69,16 @@ module bridge_top (
     wire i2c_src_en = mode_valid && (src_sel == 2'd2);
     assign i2c_s_sda_o = i2c_s_sda_raw | ~i2c_src_en;
 
+    wire selected_rx_active = mode_valid &&
+        ((src_sel == 2'd0 && uart_rx_active) ||
+         (src_sel == 2'd1 && spi_rx_active) ||
+         (src_sel == 2'd2 && i2c_rx_active));
+    wire cfg_lock = selected_rx_active || src_valid || !fifo_empty || c_busy ||
+                    (mode_valid && sink_busy);
+
     config_register u_cfg (
         .clk(clk), .rst_n(rst_n), .cfg_we(cfg_we), .cfg_addr(cfg_addr),
-        .cfg_wdata(cfg_wdata), .cfg_rdata(cfg_rdata), .lock(c_busy), .status_in(status),
+        .cfg_wdata(cfg_wdata), .cfg_rdata(cfg_rdata), .lock(cfg_lock), .status_in(status),
         .mode(mode), .baud_div(baud_div), .cpol(cpol), .cpha(cpha),
         .spi_clk_div(spi_clk_div), .i2c_addr(i2c_addr), .i2c_clk_div(i2c_clk_div),
         .mode_wr(mode_wr), .mode_err(mode_err), .cfg_rej(cfg_rej),
@@ -113,7 +121,7 @@ module bridge_top (
     // ---------------- UART ----------------
     uart_rx u_urx (
         .clk(clk), .rst_n(rst_n), .baud_div(baud_div), .rx(uart_rxd),
-        .rx_data(uart_rx_data), .rx_valid(uart_rx_valid), .frame_err(uart_rx_err));
+        .rx_data(uart_rx_data), .rx_valid(uart_rx_valid), .frame_err(uart_rx_err), .rx_active(uart_rx_active));
 
     uart_tx u_utx (
         .clk(clk), .rst_n(rst_n), .baud_div(baud_div),
@@ -124,7 +132,7 @@ module bridge_top (
     spi_slave u_ss (
         .clk(clk), .rst_n(rst_n), .cpol(cpol), .cpha(cpha),
         .sclk(spi_s_sclk), .mosi(spi_s_mosi), .cs_n(spi_s_cs_n), .miso(spi_s_miso),
-        .tx_data(8'h00), .rx_data(spi_rx_data), .rx_valid(spi_rx_valid), .abort(spi_abort));
+        .tx_data(8'h00), .rx_data(spi_rx_data), .rx_valid(spi_rx_valid), .abort(spi_abort), .rx_active(spi_rx_active));
 
     spi_master u_sm (
         .clk(clk), .rst_n(rst_n), .clk_div(spi_clk_div), .cpol(cpol), .cpha(cpha),
@@ -144,5 +152,5 @@ module bridge_top (
         .clk(clk), .rst_n(rst_n), .own_addr(i2c_addr), .rx_ready(i2c_rx_ready),
         .scl_i(i2c_s_scl_i), .sda_i(i2c_s_sda_i), .sda_o(i2c_s_sda_raw),
         .rx_data(i2c_rx_data), .rx_valid(i2c_rx_valid),
-        .addr_hit(i2c_addr_hit), .nack_sent(i2c_nack_sent), .busy(i2c_s_busy));
+        .addr_hit(i2c_addr_hit), .nack_sent(i2c_nack_sent), .busy(i2c_s_busy), .rx_active(i2c_rx_active));
 endmodule

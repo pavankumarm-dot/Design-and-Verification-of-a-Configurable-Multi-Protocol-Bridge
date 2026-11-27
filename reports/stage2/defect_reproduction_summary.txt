@@ -1,0 +1,22 @@
+Stage 1 reference lock test, before edits
+LOCK_FAIL UART ingress decode
+LOCK_FAIL UART ingress readback
+LOCK_FAIL UART ingress sticky
+LOCK_FAIL SPI ingress decode
+LOCK_FAIL SPI ingress readback
+LOCK_FAIL SPI ingress sticky
+LOCK_FAIL I2C ingress decode
+LOCK_FAIL I2C ingress readback
+LOCK_FAIL I2C ingress sticky
+LOCK_FAIL RX handoff decode
+LOCK_FAIL RX handoff readback
+LOCK_FAIL RX handoff sticky
+LOCK_FAIL pending FIFO decode
+LOCK_FAIL pending FIFO readback
+LOCK_FAIL pending FIFO sticky
+LOCK_FAIL pending byte preserved
+UNIT_RESULT tb_config_lock checks=30 failures=16
+EXIT_CODE=0
+Reproduced accepted writes in selected UART, SPI, I2C, RX-valid handoff and FIFO pending windows. Pending MODE write flushed a queued byte.
+Separate synthesis concern: out-of-context Synth 8-7137 with a latch in the mapped SCLK path. See spi-before.log.
+Synchronizer phase and metastability behavior remain device timing risks.

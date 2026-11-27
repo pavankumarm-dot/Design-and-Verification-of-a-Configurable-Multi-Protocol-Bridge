@@ -1,0 +1,23 @@
+Vivado 2026.1 out-of-context spi_master synthesis on diagnostic part xc7a35tcpg236-1
+Before: Synth 8-7137 and 8-6014. SCLK mapped to FDCE, FDPE, LDCE and output selection logic.
+After: no reset warning or latch. SCLK mapped to a single FDCE driven by update/hold logic and constant async clear.
+Probe before
+WARNING: [Synth 8-6014] Unused sequential element cpol_l_reg was removed.  [P:/INTERNSHIP_PROJECT/rtl/spi_master.sv:46]
+WARNING: [Synth 8-7137] Register sclk_reg in module spi_master has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [P:/INTERNSHIP_PROJECT/rtl/spi_master.sv:48]
+| Slice LUTs*             |   56 |     0 |          0 |     20800 |  0.27 |
+| Slice Registers         |   53 |     0 |          0 |     41600 |  0.13 |
+|   Register as Flip Flop |   52 |     0 |          0 |     41600 |  0.13 |
+|   Register as Latch     |    1 |     0 |          0 |     41600 | <0.01 |
+| FDCE     |   50 |        Flop & Latch |
+| FDPE     |    2 |        Flop & Latch |
+| LDCE     |    1 |        Flop & Latch |
+EXIT_CODE=0
+Probe corrected
+| Slice LUTs*             |   55 |     0 |          0 |     20800 |  0.26 |
+| Slice Registers         |   51 |     0 |          0 |     41600 |  0.12 |
+|   Register as Flip Flop |   51 |     0 |          0 |     41600 |  0.12 |
+|   Register as Latch     |    0 |     0 |          0 |     41600 |  0.00 |
+| FDCE     |   50 |        Flop & Latch |
+| FDPE     |    1 |        Flop & Latch |
+EXIT_CODE=0
+These are synthesis results for the standalone module. No timing closure established.

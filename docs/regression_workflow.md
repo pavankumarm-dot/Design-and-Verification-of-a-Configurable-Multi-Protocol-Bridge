@@ -27,3 +27,5 @@ XSim receives a local copy of run_simulation.tcl. An initial diagnostic run show
 
 
 For project-creation automation, check for PROJECT_PATH and the requested PROJECT_PART in the log. The invalid-part test printed ERROR before creating a project, although the Vivado batch launcher returned 0 after the Tcl exit 2.
+
+For Stage 2 use run_xsim.cmd -Configuration Modular. The negative control expects one deliberate diagnostic per reported sink start and continues to enforce zero production failures. The Stage 1 equivalence command applies to commit f0a048c. Use scripts/check_original_sources.ps1 for source protection on Stage 2. See [unit workflow](stage2_unit_verification.md).

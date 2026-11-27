@@ -1,0 +1,220 @@
+Approved RTL delta versus f0a048c
+bridge_top: selected ingress, RX handoff, FIFO occupancy, controller and active sink gate protected writes.
+uart_rx, spi_slave, i2c_slave: internal receive-active outputs and synchronizer attributes.
+i2c_master: SDA synchronizer attribute only.
+spi_master: constant reset, conditional one-cycle deselected alignment, and removal of unused CPOL register.
+FIFO, router, config register, controller and UART transmitter unchanged.
+ rtl/bridge_top.sv | 16 ++++++++++++----
+ rtl/i2c_master.sv |  2 +-
+ rtl/i2c_slave.sv  |  8 ++++++--
+ rtl/spi_master.sv | 13 +++++++------
+ rtl/spi_slave.sv  | 10 +++++++---
+ rtl/uart_rx.sv    |  5 ++++-
+ 6 files changed, 37 insertions(+), 17 deletions(-)
+diff --git a/rtl/bridge_top.sv b/rtl/bridge_top.sv
+index 2c53390..34e72b5 100644
+--- a/rtl/bridge_top.sv
++++ b/rtl/bridge_top.sv
+@@ -39,6 +39,7 @@ module bridge_top (
+     wire        mode_wr, mode_err, cfg_rej, clr_status, fifo_flush;
+     wire [15:0] status;
+     wire        c_busy;
++    wire        uart_rx_active, spi_rx_active, i2c_rx_active;
+ 
+     // ---------------- source engines ----------------
+     wire [7:0]  uart_rx_data, spi_rx_data, i2c_rx_data;
+@@ -68,9 +69,16 @@ module bridge_top (
+     wire i2c_src_en = mode_valid && (src_sel == 2'd2);
+     assign i2c_s_sda_o = i2c_s_sda_raw | ~i2c_src_en;
+ 
++    wire selected_rx_active = mode_valid &&
++        ((src_sel == 2'd0 && uart_rx_active) ||
++         (src_sel == 2'd1 && spi_rx_active) ||
++         (src_sel == 2'd2 && i2c_rx_active));
++    wire cfg_lock = selected_rx_active || src_valid || !fifo_empty || c_busy ||
++                    (mode_valid && sink_busy);
++
+     config_register u_cfg (
+         .clk(clk), .rst_n(rst_n), .cfg_we(cfg_we), .cfg_addr(cfg_addr),
+-        .cfg_wdata(cfg_wdata), .cfg_rdata(cfg_rdata), .lock(c_busy), .status_in(status),
++        .cfg_wdata(cfg_wdata), .cfg_rdata(cfg_rdata), .lock(cfg_lock), .status_in(status),
+         .mode(mode), .baud_div(baud_div), .cpol(cpol), .cpha(cpha),
+         .spi_clk_div(spi_clk_div), .i2c_addr(i2c_addr), .i2c_clk_div(i2c_clk_div),
+         .mode_wr(mode_wr), .mode_err(mode_err), .cfg_rej(cfg_rej),
+@@ -113,7 +121,7 @@ module bridge_top (
+     // ---------------- UART ----------------
+     uart_rx u_urx (
+         .clk(clk), .rst_n(rst_n), .baud_div(baud_div), .rx(uart_rxd),
+-        .rx_data(uart_rx_data), .rx_valid(uart_rx_valid), .frame_err(uart_rx_err));
++        .rx_data(uart_rx_data), .rx_valid(uart_rx_valid), .frame_err(uart_rx_err), .rx_active(uart_rx_active));
+ 
+     uart_tx u_utx (
+         .clk(clk), .rst_n(rst_n), .baud_div(baud_div),
+@@ -124,7 +132,7 @@ module bridge_top (
+     spi_slave u_ss (
+         .clk(clk), .rst_n(rst_n), .cpol(cpol), .cpha(cpha),
+         .sclk(spi_s_sclk), .mosi(spi_s_mosi), .cs_n(spi_s_cs_n), .miso(spi_s_miso),
+-        .tx_data(8'h00), .rx_data(spi_rx_data), .rx_valid(spi_rx_valid), .abort(spi_abort));
++        .tx_data(8'h00), .rx_data(spi_rx_data), .rx_valid(spi_rx_valid), .abort(spi_abort), .rx_active(spi_rx_active));
+ 
+     spi_master u_sm (
+         .clk(clk), .rst_n(rst_n), .clk_div(spi_clk_div), .cpol(cpol), .cpha(cpha),
+@@ -144,5 +152,5 @@ module bridge_top (
+         .clk(clk), .rst_n(rst_n), .own_addr(i2c_addr), .rx_ready(i2c_rx_ready),
+         .scl_i(i2c_s_scl_i), .sda_i(i2c_s_sda_i), .sda_o(i2c_s_sda_raw),
+         .rx_data(i2c_rx_data), .rx_valid(i2c_rx_valid),
+-        .addr_hit(i2c_addr_hit), .nack_sent(i2c_nack_sent), .busy(i2c_s_busy));
++        .addr_hit(i2c_addr_hit), .nack_sent(i2c_nack_sent), .busy(i2c_s_busy), .rx_active(i2c_rx_active));
+ endmodule
+\ No newline at end of file
+diff --git a/rtl/i2c_master.sv b/rtl/i2c_master.sv
+index b5c6538..449d2ad 100644
+--- a/rtl/i2c_master.sv
++++ b/rtl/i2c_master.sv
+@@ -33,7 +33,7 @@ module i2c_master (
+     reg [15:0] cnt;
+     reg [2:0]  bit_idx;
+     reg [7:0]  sh, data_l;
+-    reg        sda_m, sda_s;        // input synchronizer
++    (* ASYNC_REG = "TRUE" *) reg sda_m, sda_s;        // input synchronizer
+ 
+     wire [15:0] last = clk_div - 16'd1;
+     wire        tick = (cnt == last);
+diff --git a/rtl/i2c_slave.sv b/rtl/i2c_slave.sv
+index 60317cc..dd74a8e 100644
+--- a/rtl/i2c_slave.sv
++++ b/rtl/i2c_slave.sv
+@@ -18,6 +18,7 @@ module i2c_slave (
+     output reg        rx_valid,
+     output reg        addr_hit,
+     output reg        nack_sent,
++    output wire       rx_active,
+     output wire       busy
+ );
+     localparam [2:0] S_IDLE     = 3'd0,
+@@ -29,8 +30,10 @@ module i2c_slave (
+                      S_DATA_ACK = 3'd6,
+                      S_IGN      = 3'd7;   // not addressed / NACKed: wait for STOP/START
+ 
+-    reg scl_m, scl_s, scl_p;
+-    reg sda_m, sda_s, sda_p;
++    (* ASYNC_REG = "TRUE" *) reg scl_m, scl_s;
++    reg scl_p;
++    (* ASYNC_REG = "TRUE" *) reg sda_m, sda_s;
++    reg sda_p;
+     reg [2:0] state;
+     reg [3:0] bit_cnt;
+     reg [7:0] sh;
+@@ -40,6 +43,7 @@ module i2c_slave (
+     wire start_det =  scl_s &  sda_p & ~sda_s;   // SDA falls while SCL high
+     wire stop_det  =  scl_s & ~sda_p &  sda_s;   // SDA rises while SCL high
+     assign busy = (state != S_IDLE);
++    assign rx_active = busy || start_det;
+ 
+     always @(posedge clk or negedge rst_n) begin
+         if (!rst_n) begin
+diff --git a/rtl/spi_master.sv b/rtl/spi_master.sv
+index 56558ae..63ac32b 100644
+--- a/rtl/spi_master.sv
++++ b/rtl/spi_master.sv
+@@ -29,7 +29,7 @@ module spi_master (
+     reg [15:0] cnt;
+     reg [3:0]  edge_cnt;          // 0..15, even = leading, odd = trailing
+     reg [7:0]  tx_sh, rx_sh;
+-    reg        cpol_l, cpha_l;
++    reg        cpha_l;
+ 
+     wire [15:0] last    = clk_div - 16'd1;
+     wire        leading = ~edge_cnt[0];
+@@ -43,9 +43,8 @@ module spi_master (
+             tx_sh    <= 8'd0;
+             rx_sh    <= 8'd0;
+             rx_data  <= 8'd0;
+-            cpol_l   <= 1'b0;
+             cpha_l   <= 1'b0;
+-            sclk     <= cpol;
++            sclk     <= 1'b0;
+             mosi     <= 1'b0;
+             cs_n     <= 1'b1;
+             done     <= 1'b0;
+@@ -56,9 +55,8 @@ module spi_master (
+                     sclk <= cpol;
+                     cs_n <= 1'b1;
+                     if (start) begin
+-                        cpol_l   <= cpol;
+                         cpha_l   <= cpha;
+-                        cs_n     <= 1'b0;
++                        cs_n     <= (sclk != cpol);
+                         cnt      <= 16'd0;
+                         edge_cnt <= 4'd0;
+                         if (!cpha) begin               // CPHA=0: bit 7 must be on MOSI before 1st edge
+@@ -72,7 +70,10 @@ module spi_master (
+                 end
+ 
+                 S_SETUP: begin                         // CS-to-first-edge setup, one half period
+-                    if (cnt == last) begin
++                    if (cs_n) begin
++                        // SCLK was aligned with CS high on the start edge.
++                        cs_n <= 1'b0;
++                    end else if (cnt == last) begin
+                         cnt   <= 16'd0;
+                         state <= S_XFER;
+                     end else cnt <= cnt + 16'd1;
+diff --git a/rtl/spi_slave.sv b/rtl/spi_slave.sv
+index eac5777..6c6235e 100644
+--- a/rtl/spi_slave.sv
++++ b/rtl/spi_slave.sv
+@@ -18,11 +18,14 @@ module spi_slave (
+     input  wire [7:0] tx_data,
+     output reg  [7:0] rx_data,
+     output reg        rx_valid,
++    output wire       rx_active,
+     output reg        abort
+ );
+-    reg sclk_s1, sclk_s2, sclk_p;
+-    reg cs_s1,   cs_s2,   cs_p;
+-    reg mosi_s1, mosi_s2;
++    (* ASYNC_REG = "TRUE" *) reg sclk_s1, sclk_s2;
++    reg sclk_p;
++    (* ASYNC_REG = "TRUE" *) reg cs_s1, cs_s2;
++    reg cs_p;
++    (* ASYNC_REG = "TRUE" *) reg mosi_s1, mosi_s2;
+     reg [7:0] rx_sh, tx_sh;
+     reg [3:0] bit_cnt;
+ 
+@@ -31,6 +34,7 @@ module spi_slave (
+     wire cs_fall   = ~cs_s2 & cs_p;
+     wire cs_rise   =  cs_s2 & ~cs_p;
+     wire active    = ~cs_s2;
++    assign rx_active = active;
+ 
+     wire leading   = cpol ? sclk_fall : sclk_rise;
+     wire trailing  = cpol ? sclk_rise : sclk_fall;
+diff --git a/rtl/uart_rx.sv b/rtl/uart_rx.sv
+index 2b08f0a..9d8cb44 100644
+--- a/rtl/uart_rx.sv
++++ b/rtl/uart_rx.sv
+@@ -11,6 +11,7 @@ module uart_rx (
+     input  wire        rx,
+     output reg  [7:0]  rx_data,
+     output reg         rx_valid,   // 1-cycle pulse, rx_data valid
++    output wire        rx_active,
+     output reg         frame_err   // 1-cycle pulse, stop bit was not 1
+ );
+     localparam [1:0] S_IDLE  = 2'd0,
+@@ -18,12 +19,14 @@ module uart_rx (
+                      S_DATA  = 2'd2,
+                      S_STOP  = 2'd3;
+ 
+-    reg        rx_m, rx_s;          // synchronizer
++    (* ASYNC_REG = "TRUE" *) reg rx_m, rx_s;          // synchronizer
+     reg [1:0]  state;
+     reg [15:0] cnt;
+     reg [2:0]  bit_idx;
+     reg [7:0]  shreg;
+ 
++    assign rx_active = (state != S_IDLE) || !rx_s;
++
+     wire [15:0] last   = baud_div - 16'd1;
+     wire [15:0] half_m1 = (baud_div >> 1) - 16'd1;
+ 

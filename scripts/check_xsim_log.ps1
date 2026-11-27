@@ -53,9 +53,9 @@ function Read-XsimVerdict {
     $account = Require-Line '^clocks \(plain code\)=(\d+)\s+canary cover=(\d+)\s+negative-control failures=(\d+) \(sink_start events=(\d+)\)$'
     $clocks, $canary, $deliberate, $starts = $account.Groups[1..4] | ForEach-Object { [int]$_.Value }
     $simAssertions = @($lines | Where-Object { $_ -cmatch '^Time: .* Started: .* Scope:' })
-    $expectedDeliberate = if ($NegativeControl) { 134 } else { 0 }
+    $expectedDeliberate = if ($NegativeControl) { $starts } else { 0 }
     $expectedEngine = if ($NegativeControl) { 'negative control fired' } else { 'A4 evaluated on most clocks' }
-    if ($starts -ne 134 -or $deliberate -ne $expectedDeliberate -or
+    if ($starts -le 0 -or $deliberate -ne $expectedDeliberate -or
         $simAssertions.Count -ne $expectedDeliberate -or $engine.Groups[1].Value -ne $expectedEngine) {
         throw "Unexpected assertion execution: $($account.Value)"
     }

@@ -9,3 +9,5 @@ This RTL bridge converts byte traffic between UART, SPI and I2C using protocol p
 - To reproduce the Windows regression, run scripts\run_xsim.cmd. The [workflow](docs/regression_workflow.md) describes tool path overrides, parser tests and temporary project creation.
 
 The original scope includes single-byte I2C writes, no clock stretching, fixed SPI slave reply 0x00, UART 8N1 and no transfer timeout. The [issue register](docs/design_issue_register.md) tracks ingress lock, SPI reset, assertion range and CDC work. Full bridge synthesis, implementation and FPGA hardware testing remain pending.
+
+Stage 2 applies targeted configuration locking and SPI reset changes to the modular RTL. See [design improvements](docs/stage2_design_improvements.md), [unit verification](docs/stage2_unit_verification.md), and the [measured results](reports/stage2/stage2_summary.txt).

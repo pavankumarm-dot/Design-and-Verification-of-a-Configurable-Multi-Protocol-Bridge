@@ -29,7 +29,7 @@ module spi_master (
     reg [15:0] cnt;
     reg [3:0]  edge_cnt;          // 0..15, even = leading, odd = trailing
     reg [7:0]  tx_sh, rx_sh;
-    reg        cpol_l, cpha_l;
+    reg        cpha_l;
 
     wire [15:0] last    = clk_div - 16'd1;
     wire        leading = ~edge_cnt[0];
@@ -43,9 +43,8 @@ module spi_master (
             tx_sh    <= 8'd0;
             rx_sh    <= 8'd0;
             rx_data  <= 8'd0;
-            cpol_l   <= 1'b0;
             cpha_l   <= 1'b0;
-            sclk     <= cpol;
+            sclk     <= 1'b0;
             mosi     <= 1'b0;
             cs_n     <= 1'b1;
             done     <= 1'b0;
@@ -56,9 +55,8 @@ module spi_master (
                     sclk <= cpol;
                     cs_n <= 1'b1;
                     if (start) begin
-                        cpol_l   <= cpol;
                         cpha_l   <= cpha;
-                        cs_n     <= 1'b0;
+                        cs_n     <= (sclk != cpol);
                         cnt      <= 16'd0;
                         edge_cnt <= 4'd0;
                         if (!cpha) begin               // CPHA=0: bit 7 must be on MOSI before 1st edge
@@ -72,7 +70,10 @@ module spi_master (
                 end
 
                 S_SETUP: begin                         // CS-to-first-edge setup, one half period
-                    if (cnt == last) begin
+                    if (cs_n) begin
+                        // SCLK was aligned with CS high on the start edge.
+                        cs_n <= 1'b0;
+                    end else if (cnt == last) begin
                         cnt   <= 16'd0;
                         state <= S_XFER;
                     end else cnt <= cnt + 16'd1;

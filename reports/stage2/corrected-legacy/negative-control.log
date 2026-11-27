@@ -1,0 +1,466 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 02:12:58 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/bridge_tb/xsim_script.tcl
+# xsim {bridge_tb} -testplusarg NEG_CTRL -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+Random seed = 1
+
+Time: 2115 ns Started: 2115 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #1 mode=0 UART->SPI exp=00 obs=00 : PASS                       
+
+Time: 5855 ns Started: 5855 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #2 mode=0 UART->SPI exp=ff obs=ff : PASS                       
+
+Time: 9595 ns Started: 9595 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #3 mode=0 UART->SPI exp=aa obs=aa : PASS                       
+
+Time: 13335 ns Started: 13335 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #4 mode=0 UART->SPI exp=55 obs=55 : PASS                       
+
+Time: 17075 ns Started: 17075 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #5 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 20305 ns Started: 20305 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #6 mode=1 SPI->UART exp=00 obs=00 : PASS                       
+
+Time: 23685 ns Started: 23685 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #7 mode=1 SPI->UART exp=ff obs=ff : PASS                       
+
+Time: 27065 ns Started: 27065 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #8 mode=1 SPI->UART exp=aa obs=aa : PASS                       
+
+Time: 30445 ns Started: 30445 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #9 mode=1 SPI->UART exp=55 obs=55 : PASS                       
+
+Time: 33825 ns Started: 33825 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #10 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 37715 ns Started: 37715 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #11 mode=2 UART->I2C exp=00 obs=00 : PASS                       
+
+Time: 46395 ns Started: 46395 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #12 mode=2 UART->I2C exp=ff obs=ff : PASS                       
+
+Time: 55075 ns Started: 55075 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #13 mode=2 UART->I2C exp=aa obs=aa : PASS                       
+
+Time: 63755 ns Started: 63755 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #14 mode=2 UART->I2C exp=55 obs=55 : PASS                       
+
+Time: 72435 ns Started: 72435 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #15 mode=2 UART->I2C exp=a5 obs=a5 : PASS                       
+
+Time: 85265 ns Started: 85265 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #16 mode=3 I2C->UART exp=00 obs=00 : PASS                       
+
+Time: 93275 ns Started: 93275 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #17 mode=3 I2C->UART exp=ff obs=ff : PASS                       
+
+Time: 101285 ns Started: 101285 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #18 mode=3 I2C->UART exp=aa obs=aa : PASS                       
+
+Time: 109295 ns Started: 109295 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #19 mode=3 I2C->UART exp=55 obs=55 : PASS                       
+
+Time: 117305 ns Started: 117305 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #20 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+
+Time: 120655 ns Started: 120655 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #21 mode=4  SPI->I2C exp=00 obs=00 : PASS                       
+
+Time: 128845 ns Started: 128845 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #22 mode=4  SPI->I2C exp=ff obs=ff : PASS                       
+
+Time: 137035 ns Started: 137035 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #23 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+
+Time: 145225 ns Started: 145225 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #24 mode=4  SPI->I2C exp=55 obs=55 : PASS                       
+
+Time: 153415 ns Started: 153415 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #25 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+
+Time: 166265 ns Started: 166265 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #26 mode=5  I2C->SPI exp=00 obs=00 : PASS                       
+
+Time: 174145 ns Started: 174145 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #27 mode=5  I2C->SPI exp=ff obs=ff : PASS                       
+
+Time: 182025 ns Started: 182025 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #28 mode=5  I2C->SPI exp=aa obs=aa : PASS                       
+
+Time: 189905 ns Started: 189905 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #29 mode=5  I2C->SPI exp=55 obs=55 : PASS                       
+
+Time: 197785 ns Started: 197785 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #30 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 201515 ns Started: 201515 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #31 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 205255 ns Started: 205255 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #32 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 208995 ns Started: 208995 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #33 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 212735 ns Started: 212735 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #34 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 215965 ns Started: 215965 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #35 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 219345 ns Started: 219345 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #36 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 222785 ns Started: 222785 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #37 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 226165 ns Started: 226165 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #38 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 229485 ns Started: 229485 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #39 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+
+Time: 237675 ns Started: 237675 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #40 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+
+Time: 245925 ns Started: 245925 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #41 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+
+Time: 254115 ns Started: 254115 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #42 mode=4  SPI->I2C exp=a5 obs=a5 : PASS                       
+
+Time: 266905 ns Started: 266905 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #43 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 274785 ns Started: 274785 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #44 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 282665 ns Started: 282665 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #45 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 290545 ns Started: 290545 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #46 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 294275 ns Started: 294275 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #47 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 302955 ns Started: 302955 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #48 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 318005 ns Started: 318005 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #49 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 326685 ns Started: 326685 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #50 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 341735 ns Started: 341735 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #51 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 350415 ns Started: 350415 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #52 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 365465 ns Started: 365465 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #53 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 374145 ns Started: 374145 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #54 mode=2 UART->I2C exp=c3 obs=c3 : PASS                       
+
+Time: 393345 ns Started: 393345 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #55 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 407035 ns Started: 407035 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #56 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 415115 ns Started: 415115 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #57 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 428805 ns Started: 428805 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #58 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 436885 ns Started: 436885 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #59 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 450575 ns Started: 450575 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #60 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 458655 ns Started: 458655 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #61 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 472345 ns Started: 472345 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #62 mode=3 I2C->UART exp=c3 obs=c3 : PASS                       
+
+Time: 475515 ns Started: 475515 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #63 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 480735 ns Started: 480735 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #64 mode=0 UART->SPI exp=5a obs=5a : PASS                       
+
+Time: 483915 ns Started: 483915 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #65 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 486515 ns Started: 486515 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #66 mode=1 SPI->UART exp=5a obs=5a : PASS                       
+
+Time: 491965 ns Started: 491965 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #67 mode=0 UART->SPI exp=c3 obs=c3 : PASS                       
+
+Time: 494925 ns Started: 494925 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #68 mode=0 UART->SPI exp=3c obs=3c : PASS                       
+
+Time: 499585 ns Started: 499585 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #69 mode=1 SPI->UART exp=eb obs=eb : PASS                       
+
+Time: 513305 ns Started: 513305 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #70 mode=3 I2C->UART exp=16 obs=16 : PASS                       
+
+Time: 526805 ns Started: 526805 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #71 mode=3 I2C->UART exp=55 obs=55 : PASS                       
+
+Time: 530285 ns Started: 530285 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #72 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+
+Time: 548755 ns Started: 548755 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #73 mode=5  I2C->SPI exp=aa obs=aa : PASS                       
+
+Time: 552425 ns Started: 552425 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #74 mode=2 UART->I2C exp=95 obs=95 : PASS                       
+
+Time: 560595 ns Started: 560595 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #75 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+
+Time: 585495 ns Started: 585495 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #76 mode=3 I2C->UART exp=10 obs=10 : PASS                       
+
+Time: 593575 ns Started: 593575 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #77 mode=3 I2C->UART exp=55 obs=55 : PASS                       
+
+Time: 596655 ns Started: 596655 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #78 mode=2 UART->I2C exp=ff obs=ff : PASS                       
+
+Time: 604825 ns Started: 604825 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #79 mode=4  SPI->I2C exp=e1 obs=e1 : PASS                       
+
+Time: 624045 ns Started: 624045 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #80 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+
+Time: 636955 ns Started: 636955 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #81 mode=3 I2C->UART exp=ff obs=ff : PASS                       
+
+Time: 646595 ns Started: 646595 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #82 mode=5  I2C->SPI exp=a5 obs=a5 : PASS                       
+
+Time: 650995 ns Started: 650995 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #83 mode=2 UART->I2C exp=21 obs=21 : PASS                       
+
+Time: 663785 ns Started: 663785 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #84 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+
+Time: 679035 ns Started: 679035 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #85 mode=3 I2C->UART exp=2c obs=2c : PASS                       
+
+Time: 682705 ns Started: 682705 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #86 mode=0 UART->SPI exp=1d obs=1d : PASS                       
+
+Time: 687875 ns Started: 687875 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #87 mode=0 UART->SPI exp=5c obs=5c : PASS                       
+
+Time: 694985 ns Started: 694985 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #88 mode=5  I2C->SPI exp=91 obs=91 : PASS                       
+
+Time: 707765 ns Started: 707765 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #89 mode=5  I2C->SPI exp=55 obs=55 : PASS                       
+
+Time: 712415 ns Started: 712415 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #90 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 716985 ns Started: 716985 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #91 mode=2 UART->I2C exp=a5 obs=a5 : PASS                       
+
+Time: 731355 ns Started: 731355 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #92 mode=2 UART->I2C exp=00 obs=00 : PASS                       
+
+Time: 739485 ns Started: 739485 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #93 mode=1 SPI->UART exp=00 obs=00 : PASS                       
+
+Time: 742085 ns Started: 742085 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #94 mode=4  SPI->I2C exp=55 obs=55 : PASS                       
+
+Time: 754935 ns Started: 754935 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #95 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+
+Time: 758345 ns Started: 758345 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #96 mode=1 SPI->UART exp=b2 obs=b2 : PASS                       
+
+Time: 761415 ns Started: 761415 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #97 mode=2 UART->I2C exp=55 obs=55 : PASS                       
+
+Time: 776045 ns Started: 776045 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #98 mode=4  SPI->I2C exp=00 obs=00 : PASS                       
+
+Time: 794575 ns Started: 794575 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #99 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+
+Time: 799555 ns Started: 799555 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #100 mode=4  SPI->I2C exp=db obs=db : PASS                       
+
+Time: 824455 ns Started: 824455 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #101 mode=3 I2C->UART exp=8a obs=8a : PASS                       
+
+Time: 827935 ns Started: 827935 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #102 mode=4  SPI->I2C exp=00 obs=00 : PASS                       
+
+Time: 835815 ns Started: 835815 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #103 mode=2 UART->I2C exp=b5 obs=b5 : PASS                       
+
+Time: 850505 ns Started: 850505 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #104 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+
+Time: 853885 ns Started: 853885 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #105 mode=4  SPI->I2C exp=e5 obs=e5 : PASS                       
+
+Time: 872355 ns Started: 872355 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #106 mode=3 I2C->UART exp=bc obs=bc : PASS                       
+
+Time: 875515 ns Started: 875515 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #107 mode=1 SPI->UART exp=a7 obs=a7 : PASS                       
+
+Time: 878115 ns Started: 878115 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #108 mode=4  SPI->I2C exp=aa obs=aa : PASS                       
+---------------- DIRECTED ERROR / BOUNDARY TESTS ----------------
+[DIR] invalid mode 6
+[DIR] invalid mode 7
+[DIR] I2C address NACK
+
+Time: 921715 ns Started: 921715 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #109 mode=2 UART->I2C exp=a5 obs=00 : PASS  (expected-error case)
+
+Time: 927035 ns Started: 927035 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #110 mode=2 UART->I2C exp=5a obs=5a : PASS                       
+[DIR] I2C data NACK
+
+Time: 941095 ns Started: 941095 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #111 mode=4  SPI->I2C exp=3c obs=3c : PASS  (expected-error case)
+
+Time: 948755 ns Started: 948755 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #112 mode=4  SPI->I2C exp=c3 obs=c3 : PASS                       
+[DIR] UART bad stop bit
+
+Time: 968415 ns Started: 968415 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #113 mode=0 UART->SPI exp=3c obs=3c : PASS                       
+[DIR] rejected configuration writes
+[DIR] config lock during a transfer
+
+Time: 981685 ns Started: 981685 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #114 mode=0 UART->SPI exp=5a obs=5a : PASS                       
+[DIR] FIFO overflow: 12 fast UART bytes, very slow SPI sink
+
+Time: 1025845 ns Started: 1025845 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #115 mode=0 UART->SPI exp=b0 obs=b0 : PASS                       
+
+Time: 1061875 ns Started: 1061875 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #116 mode=0 UART->SPI exp=b1 obs=b1 : PASS                       
+
+Time: 1097905 ns Started: 1097905 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #117 mode=0 UART->SPI exp=b2 obs=b2 : PASS                       
+
+Time: 1133935 ns Started: 1133935 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #118 mode=0 UART->SPI exp=b3 obs=b3 : PASS                       
+
+Time: 1169965 ns Started: 1169965 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #119 mode=0 UART->SPI exp=b4 obs=b4 : PASS                       
+
+Time: 1205995 ns Started: 1205995 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #120 mode=0 UART->SPI exp=b5 obs=b5 : PASS                       
+
+Time: 1242025 ns Started: 1242025 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #121 mode=0 UART->SPI exp=b6 obs=b6 : PASS                       
+
+Time: 1278055 ns Started: 1278055 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #122 mode=0 UART->SPI exp=b7 obs=b7 : PASS                       
+
+Time: 1314085 ns Started: 1314085 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #123 mode=0 UART->SPI exp=b8 obs=b8 : PASS                       
+[DIR] FIFO full -> I2C data NACK (mode 011, slow UART sink)
+
+Time: 1362475 ns Started: 1362475 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #124 mode=3 I2C->UART exp=30 obs=30 : PASS                       
+
+Time: 1462505 ns Started: 1462505 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #125 mode=3 I2C->UART exp=31 obs=31 : PASS                       
+
+Time: 1562535 ns Started: 1562535 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #126 mode=3 I2C->UART exp=32 obs=32 : PASS                       
+
+Time: 1662565 ns Started: 1662565 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #127 mode=3 I2C->UART exp=33 obs=33 : PASS                       
+
+Time: 1762595 ns Started: 1762595 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #128 mode=3 I2C->UART exp=34 obs=34 : PASS                       
+
+Time: 1862625 ns Started: 1862625 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #129 mode=3 I2C->UART exp=35 obs=35 : PASS                       
+
+Time: 1962655 ns Started: 1962655 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #130 mode=3 I2C->UART exp=36 obs=36 : PASS                       
+
+Time: 2062685 ns Started: 2062685 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #131 mode=3 I2C->UART exp=37 obs=37 : PASS                       
+
+Time: 2162715 ns Started: 2162715 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #132 mode=3 I2C->UART exp=38 obs=38 : PASS                       
+[DIR] reset in the middle of a transfer
+
+Time: 2270925 ns Started: 2270925 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[DIR] reset asserted at 2272975 ns
+
+Time: 2277755 ns Started: 2277755 ns Scope: /tb_top/sva_i File: P:/INTERNSHIP_PROJECT/assertions.sv Line:78
+[SCB] #133 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[DIR] 25 extra expected transactions, 58 directed checks
+==================== SUMMARY ====================
+generated=133 driven=108 expected=133 observed=133 checked=133
+missing=0 unexpected/duplicate=0 scoreboard_errors=0 driver_errors=0
+transaction problems = 0
+---------------- FUNCTIONAL COVERAGE ----------------
+cg_mode_data : 100.00 %   (55 bins: 6 mode, 7 data, 42 cross)
+cg_spi       : 100.00 %   (24 bins: 4 mode, 4 cfg, 16 cross)
+cg_i2c       : 100.00 %   (14 bins: 4 addr, 2 speed, 8 cross)
+cg_baud      : 100.00 %   (3 bins)
+cg_sdiv      : 100.00 %   (3 bins)
+cg_error     : 100.00 %   (9 bins, error scenarios)
+traffic tier (99 bins)  : 100.00 %   goal >= 80 :     MET
+all groups  (108 bins)  : 100.00 %
+---------------- ASSERTION SUMMARY ----------------
+clocks (plain code)=228736  canary cover=0  negative-control failures=134 (sink_start events=134)
+engine self-test: PASS (     negative control fired)
+A1                       reset: outputs idle passes=7      antecedent_hits=7      failures=0                               
+A2              invalid mode: no start/write passes=2700   antecedent_hits=2700   failures=0                               
+A3   FIFO flag invariants (hits = FIFO full) passes=228727 antecedent_hits=7208   failures=0                               
+A4                        FIFO: no underflow passes=228727 antecedent_hits=134    failures=0                               
+A5               FIFO: overflow implies full passes=3      antecedent_hits=3      failures=0                               
+A6                   sink_start -> xfer_done passes=133    antecedent_hits=134    failures=0                               
+A7                        sink idle at start passes=134    antecedent_hits=134    failures=0                               
+A8             I2C SDA stable while SCL high passes=84     antecedent_hits=84     failures=0                               
+A9          SPI SCLK idle = CPOL at CS edges passes=81     antecedent_hits=81     failures=0                               
+A10               UART start bit after start passes=51     antecedent_hits=51     failures=0                               
+A11                     I2C ACK gate (bus B) passes=98732  antecedent_hits=98733  failures=0                               
+A12                 rej_activity -> err_mode passes=4      antecedent_hits=4      failures=0                               
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+$finish called at time : 2287365 ns : File "P:/INTERNSHIP_PROJECT/testbench.sv" Line 109
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:13 . Memory (MB): peak = 236.016 ; gain = 0.000
+## exit
+INFO: xsimkernel Simulation Memory Usage: 24520 KB (Peak: 24520 KB), Simulation CPU Usage: 12687 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 02:13:13 2026...
+EXIT_CODE=0

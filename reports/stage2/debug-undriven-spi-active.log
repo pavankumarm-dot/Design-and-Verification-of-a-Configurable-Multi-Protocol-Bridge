@@ -1,0 +1,347 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 02:11:35 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/bridge_tb/xsim_script.tcl
+# xsim {bridge_tb} -testplusarg SEED=1 -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+Random seed = 1
+[SCB] #1 mode=0 UART->SPI exp=00 obs=00 : PASS                       
+[SCB] #2 mode=0 UART->SPI exp=ff obs=ff : PASS                       
+[SCB] #3 mode=0 UART->SPI exp=aa obs=aa : PASS                       
+[SCB] #4 mode=0 UART->SPI exp=55 obs=55 : PASS                       
+[SCB] #5 mode=0 UART->SPI exp=a5 obs=a5 : PASS                       
+[SCB] #6 mode=1 SPI->UART exp=00 obs=00 : PASS                       
+[SCB] #7 mode=1 SPI->UART exp=ff obs=ff : PASS                       
+[SCB] #8 mode=1 SPI->UART exp=aa obs=aa : PASS                       
+[SCB] #9 mode=1 SPI->UART exp=55 obs=55 : PASS                       
+[SCB] #10 mode=1 SPI->UART exp=a5 obs=a5 : PASS                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: MODE readback 0001
+DRV ERROR: MODE readback 0001
+DRV ERROR: MODE readback 0001
+DRV ERROR: MODE readback 0001
+DRV ERROR: MODE readback 0001
+DRV ERROR: #16 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #17 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #18 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #19 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #20 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+[SCB] #11 mode=2 UART->I2C exp=00 obs=00 : FAIL [wrong sink] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+[SCB] #12 mode=2 UART->I2C exp=ff obs=ff : FAIL [wrong sink] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+[SCB] #13 mode=2 UART->I2C exp=aa obs=aa : FAIL [wrong sink] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+[SCB] #14 mode=2 UART->I2C exp=55 obs=55 : FAIL [wrong sink] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+[SCB] #15 mode=2 UART->I2C exp=a5 obs=a5 : FAIL [wrong sink] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: #26 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #27 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #28 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #29 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #30 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+[SCB] #16 mode=3 I2C->UART exp=00 obs=a5 : FAIL [data mismatch]                       
+DRV ERROR: SPI_CFG readback 0000
+[SCB] #17 mode=3 I2C->UART exp=ff obs=4b : FAIL [data mismatch]                       
+DRV ERROR: SPI_CFG readback 0000
+[SCB] #18 mode=3 I2C->UART exp=aa obs=a5 : FAIL [data mismatch]                       
+DRV ERROR: SPI_CFG readback 0000
+[SCB] #19 mode=3 I2C->UART exp=55 obs=a5 : FAIL [data mismatch]                       
+DRV ERROR: MODE readback 0001
+[SCB] #20 mode=3 I2C->UART exp=a5 obs=a5 : PASS                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+[SCB] #21 mode=4  SPI->I2C exp=00 obs=4b : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+[SCB] #22 mode=4  SPI->I2C exp=ff obs=a5 : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+[SCB] #23 mode=4  SPI->I2C exp=aa obs=a5 : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: #43 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: #44 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: #45 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: #46 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: MODE readback 0001
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: #55 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #56 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: #57 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #58 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: #59 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #60 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: #61 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #62 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: BAUD readback 0010
+[SCB] #24 mode=4  SPI->I2C exp=55 obs=66 : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte] [SCL period]                       
+[SCB] #25 mode=4  SPI->I2C exp=a5 obs=fe : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte]                       
+DRV ERROR: BAUD readback 0010
+DRV ERROR: MODE readback 0001
+DRV ERROR: SDIV readback 0008
+[SCB] #26 mode=5  I2C->SPI exp=00 obs=f3 : FAIL [wrong sink] [data mismatch] [SCLK edge count]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SDIV readback 0008
+DRV ERROR: SDIV readback 0008
+[SCB] #27 mode=5  I2C->SPI exp=ff obs=eb : FAIL [wrong sink] [data mismatch] [SCLK edge count]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #70 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #71 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+[SCB] #28 mode=5  I2C->SPI exp=aa obs=aa : FAIL [wrong sink] [SCLK edge count]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #73 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: MODE readback 0001
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+[SCB] #29 mode=5  I2C->SPI exp=55 obs=aa : FAIL [wrong sink] [data mismatch] [SCLK edge count]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #76 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SDIV readback 0008
+DRV ERROR: #77 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+[SCB] #30 mode=5  I2C->SPI exp=a5 obs=1e : FAIL [wrong sink] [data mismatch] [SCLK edge count] [SCLK idle polarity]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: #80 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #81 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: #82 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: #84 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #85 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SDIV readback 0008
+DRV ERROR: #88 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #89 bridge NACKed (addr=1 data=0)
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+[SCB] #31 mode=0 UART->SPI exp=a5 obs=66 : FAIL [wrong sink] [data mismatch] [SCLK edge count] [SCLK idle polarity]                       
+[SCB] #32 mode=0 UART->SPI exp=a5 obs=fe : FAIL [wrong sink] [data mismatch] [SCLK edge count]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+[SCB] #33 mode=0 UART->SPI exp=a5 obs=00 : FAIL [wrong sink] [data mismatch] [SCLK edge count] [SCLK idle polarity]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+[SCB] #34 mode=0 UART->SPI exp=a5 obs=55 : FAIL [wrong sink] [data mismatch] [SCLK edge count]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: #95 bridge NACKed (addr=1 data=0)
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+[SCB] #35 mode=1 SPI->UART exp=a5 obs=b2 : FAIL [data mismatch]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: I2C_ADDR readback 0042
+[SCB] #36 mode=1 SPI->UART exp=a5 obs=00 : FAIL [data mismatch]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #99 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: IDIV readback 0008
+[SCB] #37 mode=1 SPI->UART exp=a5 obs=fd : FAIL [data mismatch]                       
+DRV ERROR: #101 bridge NACKed (addr=1 data=0)
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: I2C_ADDR readback 0042
+[SCB] #38 mode=1 SPI->UART exp=a5 obs=00 : FAIL [data mismatch] [UART framing]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: IDIV readback 0008
+[SCB] #39 mode=4  SPI->I2C exp=a5 obs=a5 : FAIL [wrong sink] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: I2C_ADDR readback 0042
+[SCB] #40 mode=4  SPI->I2C exp=a5 obs=66 : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte] [SCL period]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: BAUD readback 0010
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+DRV ERROR: IDIV readback 0008
+DRV ERROR: #106 bridge NACKed (addr=1 data=0)
+DRV ERROR: BAUD readback 0010
+DRV ERROR: IDIV readback 0008
+[SCB] #41 mode=4  SPI->I2C exp=a5 obs=7e : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte] [SCL period]                       
+[SCB] #42 mode=4  SPI->I2C exp=a5 obs=fe : FAIL [wrong sink] [data mismatch] [I2C byte count] [I2C address byte]                       
+DRV ERROR: MODE readback 0001
+DRV ERROR: SPI_CFG readback 0000
+DRV ERROR: SDIV readback 0008
+DRV ERROR: I2C_ADDR readback 0042
+[SCB] #43 mode=5  I2C->SPI exp=a5 obs=54 : FAIL [wrong sink] [data mismatch] [SCLK edge count]                       
+FAIL: global watchdog timeout
+$finish called at time : 50 ms : File "P:/INTERNSHIP_PROJECT/testbench.sv" Line 115
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:25 . Memory (MB): peak = 236.773 ; gain = 0.000
+## exit
+INFO: xsimkernel Simulation Memory Usage: 24412 KB (Peak: 24412 KB), Simulation CPU Usage: 24780 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 02:12:02 2026...
+EXIT_CODE=0

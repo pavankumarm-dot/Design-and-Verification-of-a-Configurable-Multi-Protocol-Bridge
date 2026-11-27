@@ -33,7 +33,7 @@ module i2c_master (
     reg [15:0] cnt;
     reg [2:0]  bit_idx;
     reg [7:0]  sh, data_l;
-    reg        sda_m, sda_s;        // input synchronizer
+    (* ASYNC_REG = "TRUE" *) reg sda_m, sda_s;        // input synchronizer
 
     wire [15:0] last = clk_div - 16'd1;
     wire        tick = (cnt == last);

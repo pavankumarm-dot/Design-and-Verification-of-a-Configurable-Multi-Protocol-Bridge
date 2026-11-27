@@ -1,0 +1,11 @@
+# CDC and external timing assumptions
+
+Vivado ASYNC_REG marks only the two actual synchronization flops on UART RXD (rx_m/s), SPI slave SCLK (sclk_s1/s2), MOSI (mosi_s1/s2) and CS (cs_s1/s2), I2C slave SCL (scl_m/s) and SDA (sda_m/s), and I2C master SDA return (sda_m/s). Previous-sample edge detector registers are left unmarked. No additional input cycles or timing exceptions were introduced.
+
+Two independently sampled pins can be observed in different cycles. SPI needs SCLK high and low widths long enough to sample each edge and leave margin for phase, metastability and I/O skew. Hold MOSI straddling the sampling edge, and leave CS stable before the first edge and after the last edge. The standalone stimulus exercises 40 to 80 ns half periods with a 10 ns simulation clock and selected offsets of 1 to 8 ns. Treat these values as digital tests, not guaranteed external minima. For future integration, start with at least four system clocks of high and low time and allow comparable CS guard intervals, then derive actual constraints from the selected board and timing measurements.
+
+I2C likewise needs separated SDA and SCL transitions and adequate low/high intervals for the independent synchronizers and the ACK turnaround. Allow pull-up rise time and bus capacitance in the board budget. Unit slave trials use 31 to 80 ns quarter intervals, with digital pull-ups, and exercise different phases. The I2C master samples synchronized SDA during SCL high. Drive and sample margins need verification with the actual bus.
+
+UART uses one center sample after start qualification. RX trials include exact minimum/default/intermediate/maximum divider and representative +/-3 ns from the default 160 ns bit period in separate phase cases. These are sampled operating points rather than a universal tolerance threshold.
+
+Configuration inputs must meet the system clock setup and hold contract. Asynchronous reset deassertion needs recovery and removal analysis. A future FPGA wrapper should synchronize release and review clock startup. SPI master MISO is sampled directly and requires source-synchronous setup and hold against the internal edge schedule if retained. Its receive byte is unused at bridge level. No board clock, device-wide CDC analysis, pad constraints, or timing closure has been established.

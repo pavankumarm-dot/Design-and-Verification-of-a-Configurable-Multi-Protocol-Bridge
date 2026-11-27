@@ -1,0 +1,3 @@
+Test config_register
+UNIT_RESULT tb_config_register checks=251 failures=0
+EXIT_CODE=0

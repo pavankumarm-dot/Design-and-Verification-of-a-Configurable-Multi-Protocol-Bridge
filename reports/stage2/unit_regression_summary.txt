@@ -1,0 +1,14 @@
+PASS: eight protocol/storage/register units and the configuration-lock integration test.
+uart_tx PASS checks=173
+uart_rx PASS checks=12
+spi_master PASS checks=262
+spi_slave PASS checks=8
+i2c_master PASS checks=149
+i2c_slave PASS checks=27
+fifo PASS checks=2607
+config_register PASS checks=251
+config_lock PASS checks=48
+Total checks: 3537
+Injected FIFO failure: 2608 checks, one failure, XSim exit 0, runner FAIL and exit 1.
+The initial UART TX checker counted one fewer edge per bit and then checked done half a clock early. Corrected the test independently of RTL.
+An intermediate SPI rx_active wiring omission was corrected before the final unit and legacy runs.

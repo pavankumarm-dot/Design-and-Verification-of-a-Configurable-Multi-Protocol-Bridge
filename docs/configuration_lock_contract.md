@@ -1,0 +1,9 @@
+# Configuration write arbitration
+
+Addresses 0 through 5 are locked if the selected receiver is active, the selected RX valid pulse is present, the FIFO is nonempty, the controller is outside IDLE, or the selected sink reports busy. The existing register decode suppresses the write and MODE flush and reports cfg_rej. The controller records sticky STATUS bit 4. CTRL clear and explicit flush, status readback, and invalid-mode semantics retain their original decode.
+
+UART active includes a synchronized low RXD at idle and the non-idle receive states. SPI active is synchronized active-low CS. I2C active includes a locally detected START and every non-idle state through STOP, including ignored transfers. This intentionally holds the lock through the end of a selected I2C transaction even when its address does not match. Inactive input protocols do not participate. An invalid mode has no selected receiver or sink for lock arbitration.
+
+At the rising edge accepting a configuration write, the locally visible activity takes priority. An asynchronous START, RXD fall, or CS assertion that has yet to reach the second synchronizer stage may lose that arbitration. The host must establish a quiet interval on the selected input, keep protocol starts off the pins until the write commits, and observe FIFO and controller drain before reconfiguration. For nominal digital timing, allow at least three system clocks after a final externally driven release or STOP and account for any protocol frame still completing. The host must retry rejected writes. STATUS busy continues to describe the outgoing controller; it does not report all lock causes.
+
+The test exercises active selected UART, SPI and I2C, RX valid, pending and full FIFO, START and WAIT, idle upon observed completion, reset recovery, unrelated activity and invalid modes. See the retained before and after pin-level logs.
