@@ -66,7 +66,11 @@ module tb_bridge_integrated;
         else occupancy[fifo_count]=1;
         if(fifo_count>maximum_occupancy) maximum_occupancy=fifo_count;
     end
+`ifdef STAGE4C_UNIFIED
+    initial #2000000000 $fatal(1,"global unified watchdog");
+`else
     initial #400000000 $fatal(1,"global integration watchdog");
+`endif
     `include "bridge_models.svh"
     `include "bridge_monitors.svh"
     `include "bridge_scenarios.svh"

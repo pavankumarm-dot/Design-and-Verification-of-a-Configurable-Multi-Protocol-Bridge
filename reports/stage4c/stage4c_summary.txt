@@ -1,0 +1,34 @@
+Stage 4C status: BLOCKED
+
+Start and finish
+Branch vivado-migration at bbe491a4a707c98923ac51ff59bfbf9bb4c5ddea, equal to its local origin tracking ref. The starting tree was clean. main and origin/main remain at 00fda40e2ed46513d2e6a24807742ac4578cd5f4. No commits or pushes occurred. All twelve original sources, eleven modular RTL sources, Stage 0-4B report trees, 29 original structural databases and 1,418 retained Stage 4B artifact rows passed integrity verification. See starting_state.txt, source_integrity.txt and final_git_status.txt.
+
+Tools and native accounting
+Vivado and XSim 2026.1 64-bit SW Build 6511674, XCRG 2026.1. Licensed HTML and text reporting succeeded using the installed entitlement. Probe, production and re-reported legacy logs show license enforcement did not reject these reports. Their output does not identify an entitlement tier.
+
+The legacy UART TX anomaly appears in HTML and text for a single original database and is reproducible without merging. A merge of independent executions of one snapshot changes scope via _mcopy. A hierarchy probe loses an input path from its merged inventory even with identical source. The internal causes of the legacy attribution and FIFO mixed hierarchy denominator changes remain open. Single-run reporting independently gives false positives for shared-line statements and false negatives for witnessed directional toggles. See coverage_accounting_audit.txt and coverage_anomaly_reproduction.csv.
+
+Continuous production diagnostics
+One unchanged production hierarchy ran all sixteen integrated cases, with enhanced assertion binding throughout. Baseline qualification failed at native attribution. These counts are raw XCRG instance displays summed once over the eleven production RTL instances and are available for diagnosis only.
+
+Metric               Covered  Total  Uncovered  Raw native %
+Statement                447    453          6       98.68
+Branch                   183    191          8       95.81
+Condition                162    164          2       98.78
+Directional toggle       762   1122        360       67.91
+
+The branch denominator differs from Stage 4B's source projection because the native module and explicit-instance layers report different branch counts. The probe demonstrated this difference with one instance. Stage 4B's 778/1122 toggles came from its 16-snapshot native source projection. A number of items in these report scopes have equal denominators by count. A stable comparable identity and trusted hit set were not established, so the difference is not measured improvement or regression.
+
+The diagnostic toggle reader reconciled 1,122 separate direction entries. SPI master had 66 reported gaps, bridge_top and UART RX each 58, and UART TX 54. Three 16-bit counters tied for the largest individual contribution with 32 directions each. The separately traced UART RX counter witnessed eight flagged-missing directions across bits 0 through 3. The inventory has 286 source-classified legal directions, two error-path directions, 32 unused readback directions, 16 constant directions, eight reserved directions, eight directions outside the valid state or arithmetic bounds, and eight witnessed reporting discrepancies. Attribution on many legal directions remains unresolved. These are source and simulation findings; formal proof was not performed.
+
+Zero targeted iterations ran because the accounting gate blocked closure. Thirty-two exact exclusion review candidates are recorded. No exclusions were applied. The 69.91% hypothetical figure is arithmetic on unqualified raw counts, unapproved and unusable for sign-off. No qualified unified baseline, final raw coverage set, closure improvement or engineering target acceptance exists. Separate expression and FSM metrics remain unavailable.
+
+Functional diagnostics
+All sixteen continuous integrated scenarios passed, with 36,518 checks and 3,472 deliveries, including 1,536 exhaustive and 1,000 randomized conversions. All 28 enhanced rule identifiers activated with zero unexpected assertion failures. Of 3,479 completion obligations, 3,474 completed and five were cancelled by reset. There were zero expired, unresolved or unexpectedly failed obligations and zero unexpected scoreboard errors.
+
+The nine unit benches, original legacy seeds, legacy negative control, standalone closures, synthetic checker controls and the mandatory functional bin totals are retained as historical evidence. The required post-closure full regression did not run. The 108 legacy and 1,731 integrated bins were not remeasured. Zero new independent behavioral checks were added; the cumulative count remains 40,128. No new RTL defect was reproduced. The accounting defects concern simulator instrumentation/reporting attribution. Existing limitations remain in the design issue register.
+
+Reproduction and runtime
+From the repository root, run scripts/run_stage4c_coverage_probes.ps1 and scripts/run_unified_coverage.cmd. The continuous candidate used 13 minutes 8 seconds of elapsed simulation time and 6,153,220 bytes for the initial retained run directory including its native reports and waveform database. Its 91,335-byte xsim.CCInfo has SHA-256 21060A9CC3143649E036A514EEE5062E73C86D9DCFD96A4489DA1AC5F258514B. Artifact locations, checksums, scope and commands are in artifact_manifest.csv. See docs/unified_coverage_reporting_workflow.md.
+
+Sign-off deferred. The exact statement attribution and false-negative directional toggle evidence need resolution before targeted closure. Stage 5 readiness was not established, and synthesis was not run.

@@ -17,3 +17,5 @@ Stage 3 adds independent integrated pin-level verification. See [test plan](docs
 Stage 4: PARTIAL — functional and assertion verification passed; structural coverage reporting deferred due to license restriction. Synthesis preparation is conditionally approved. Complete verification sign-off remains open. See [coverage deferral](docs/structural_coverage_limitation.md) and [sign-off](docs/verification_signoff.md).
 
 Stage 4B recovered all 29 preserved structural coverage reports with licensed XCRG. Verification remains **PARTIAL** pending a defensible complete RTL coverage union and gap closure. See [Stage 4B evidence](docs/stage4b_structural_coverage_recovery.md).
+
+Stage 4C reproduced native coverage accounting limitations with licensed XCRG. Full structural verification sign-off is **BLOCKED**. See the [Stage 4C audit](docs/stage4c_unified_structural_coverage.md) and [sign-off](docs/stage4c_verification_signoff.md).

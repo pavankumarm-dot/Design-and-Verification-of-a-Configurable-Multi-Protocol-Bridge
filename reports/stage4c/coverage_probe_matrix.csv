@@ -1,0 +1,9 @@
+Experiment,Run,StimulusOrScope,Validation,Outcome
+A,low,One elaboration and one execution,Checked two sampled outputs with false guard,Native branch 3/4 and toggle 0/2; statement summary 4/4 credits an unexecuted assignment
+B,low high all,One snapshot with pristine CCInfo restored before each execution,Independent branch coverage and continuous transition control,Low branch 3/4; high 4/4; continuous all 4/4 and 1/2 toggle
+C,merged,Native merge of low and high from the same snapshot,Compare hierarchy and instance identity,FAIL: tb_probe_mcopy1 and tb_probe.dut_mcopy1
+D,repeat,Report unchanged low database twice,Native module text SHA-256 agrees,PASS: F41B8D9AF2A1A506CD6B992732804943B364B68452183980E32BCABE62BBD418
+E,double,Two production probe instances with complementary select pins,Check both output paths and named native HTML sections,PASS: both tb_probe.dut and tb_probe.other have separate instance sections
+F,mixed,Merge low with differently nested high,Compare native inventory to both inputs,FAIL: only tb_alternate.inner.dut is retained for coverage_probe
+G,low,Compare source module and instance layers,Compare native reports and branch item counts,Module 6/8 versus instance 3/4 with one DUT instance
+H,split,Repeat low with guarded assignment on its own line,Check equivalent behavior and statement attribution,PASS: separate assignment reports zero executions and statements 3/4

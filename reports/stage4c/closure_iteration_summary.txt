@@ -1,0 +1,1 @@
+No closure iteration was started. The unified candidate completed and generated licensed native reports, but the production attribution contradiction precludes a qualified baseline. A fresh traced smoke run witnessed UART RX counter transitions that its own native report omitted. Adding stimulus before resolving this accounting failure would not provide valid closure evidence.

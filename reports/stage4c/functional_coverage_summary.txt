@@ -1,0 +1,3 @@
+Historical mandatory integrated functional inventory: 1,731 bins.
+Historical legacy functional inventory: all 108 bins.
+Stage 4C preserved the two inventories and did not independently reproduce them as a final suite. Integrated directed cases exercise pin-level behavior and log transactions and scoreboards. Scenario completion alone is insufficient evidence for every mandatory Stage 3 bin.

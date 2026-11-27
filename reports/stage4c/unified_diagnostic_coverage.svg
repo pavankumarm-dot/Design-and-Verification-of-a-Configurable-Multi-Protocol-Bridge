@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" role="img" aria-labelledby="title detail">
+<title id="title">Unified DUT native coverage diagnostic</title>
+<desc id="detail">Raw XCRG instance counts with known attribution errors, unsuitable for sign-off</desc>
+<rect width="820" height="330" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif" fill="#152a3a">
+<text x="30" y="39" font-size="24" font-weight="bold">Unified DUT native coverage diagnostic</text>
+<text x="30" y="67" font-size="15">Raw XCRG counts, qualification blocked by attribution discrepancies</text>
+<text x="30" y="112" font-size="16">Statement</text>
+<rect x="180" y="96" width="440" height="22" rx="4" fill="#dce6ec"/>
+<rect x="180" y="96" width="434.17" height="22" rx="4" fill="#a04a19"/>
+<text x="638" y="112" font-size="15">447/453 (98.68%)</text>
+<text x="30" y="159" font-size="16">Branch</text>
+<rect x="180" y="143" width="440" height="22" rx="4" fill="#dce6ec"/>
+<rect x="180" y="143" width="421.57" height="22" rx="4" fill="#246d86"/>
+<text x="638" y="159" font-size="15">183/191 (95.81%)</text>
+<text x="30" y="206" font-size="16">Condition</text>
+<rect x="180" y="190" width="440" height="22" rx="4" fill="#dce6ec"/>
+<rect x="180" y="190" width="434.63" height="22" rx="4" fill="#246d86"/>
+<text x="638" y="206" font-size="15">162/164 (98.78%)</text>
+<text x="30" y="253" font-size="16">Directional toggle</text>
+<rect x="180" y="237" width="440" height="22" rx="4" fill="#dce6ec"/>
+<rect x="180" y="237" width="298.82" height="22" rx="4" fill="#a04a19"/>
+<text x="638" y="253" font-size="15">762/1122 (67.91%)</text>
+<text x="30" y="307" font-size="14">Scope: 11 production instances in one continuous integrated simulation</text></g></svg>

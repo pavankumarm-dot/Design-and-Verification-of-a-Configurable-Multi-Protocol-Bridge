@@ -1,0 +1,9 @@
+Strategy decision
+
+Approach A uses one elaborated sbct snapshot, one sequential simulation and one native report. It is the selected functional and diagnostic coverage path. Scenario boundaries reset the DUT through the public reset port and reset scoreboard and per-scenario diagnostic state. Clock and simulator coverage remain active across cases. The enhanced checkers run continuously across scenarios and account for reset cancellations.
+
+Approach B is rejected. Clean independent executions of one snapshot produce native _mcopy instances when merged. Mixing two paths for identical, unparameterized RTL drops an input path from the native inventory. Neither output preserves the production hierarchy required for a valid union.
+
+The Approach A qualification gate for exact statement coverage is blocked by native same-line attribution. A controlled probe reports 4/4 with an unexecuted guarded assignment and 3/4 when only its source line is changed. The same contradiction was found in a native production-instance report. Native diagnostic totals can be retained with explicit scope and warnings. Exact statement identities and covered sets cannot be certified from the available output. Coverage closure and full sign-off require a validated method exposing individual statement execution while preserving the production source identity.
+
+The diagnostic run completed, and the 1122 native directional entries reconcile after range expansion. UART RX counter bit 0 nevertheless has both transitions directly witnessed in a traced production run whose native report assigns neither. This independently blocks qualifying directional toggle coverage for closure. See anomaly C4C-A10.

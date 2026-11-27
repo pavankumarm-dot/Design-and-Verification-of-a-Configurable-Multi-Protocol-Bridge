@@ -1,0 +1,58 @@
+## vivado-migration...origin/vivado-migration
+ M README.md
+ M docs/design_issue_register.md
+ M docs/regression_workflow.md
+ M verification/vivado/integration/common/bridge_scenarios.svh
+ M verification/vivado/integration/tb_bridge_integrated.sv
+?? docs/coverage_reachability_analysis.md
+?? docs/stage4c_unified_structural_coverage.md
+?? docs/stage4c_verification_signoff.md
+?? docs/toggle_coverage_analysis.md
+?? docs/unified_coverage_reporting_workflow.md
+?? docs/unified_structural_coverage_architecture.md
+?? reports/stage4c/artifact_manifest.csv
+?? reports/stage4c/assertion_activation_summary.txt
+?? reports/stage4c/closure_iteration_results.csv
+?? reports/stage4c/closure_iteration_summary.txt
+?? reports/stage4c/coverage_accounting_audit.txt
+?? reports/stage4c/coverage_anomaly_reproduction.csv
+?? reports/stage4c/coverage_probe_matrix.csv
+?? reports/stage4c/coverage_probe_results.txt
+?? reports/stage4c/coverage_runner_negative_controls.txt
+?? reports/stage4c/coverage_strategy_decision.txt
+?? reports/stage4c/diagnostic_smoke_coverage.csv
+?? reports/stage4c/diagnostic_smoke_module_counts.csv
+?? reports/stage4c/diagnostic_smoke_toggle_gaps.csv
+?? reports/stage4c/exclusion_justification.txt
+?? reports/stage4c/final_coverage_summary.txt
+?? reports/stage4c/final_git_status.txt
+?? reports/stage4c/final_regression_summary.txt
+?? reports/stage4c/functional_coverage_summary.txt
+?? reports/stage4c/proposed_coverage_exclusions.csv
+?? reports/stage4c/provisional_adjusted_coverage.csv
+?? reports/stage4c/reachability_classification.csv
+?? reports/stage4c/regression_verdict.json
+?? reports/stage4c/scenario_mapping.csv
+?? reports/stage4c/source_integrity.txt
+?? reports/stage4c/stage4c_summary.txt
+?? reports/stage4c/starting_state.txt
+?? reports/stage4c/targeted_closure_test_plan.txt
+?? reports/stage4c/toggle_gap_by_module.csv
+?? reports/stage4c/toggle_gap_by_signal.csv
+?? reports/stage4c/toggle_item_inventory.csv
+?? reports/stage4c/uncovered_items.csv
+?? reports/stage4c/unified_diagnostic_coverage.csv
+?? reports/stage4c/unified_diagnostic_coverage.svg
+?? reports/stage4c/unified_diagnostic_module_counts.csv
+?? reports/stage4c/unified_rule_activation.csv
+?? reports/stage4c/unified_scenario_results.csv
+?? reports/stage4c/verification_signoff.txt
+?? scripts/check_unified_coverage.py
+?? scripts/check_unified_scenario_log.ps1
+?? scripts/read_unified_toggle_items.py
+?? scripts/run_stage4c_coverage_probes.ps1
+?? scripts/run_unified_coverage.cmd
+?? scripts/run_unified_coverage.ps1
+?? scripts/test_unified_coverage_checker.py
+?? scripts/test_unified_scenario_log.ps1
+?? verification/vivado/coverage/tb_stage4c_accounting_probe.sv

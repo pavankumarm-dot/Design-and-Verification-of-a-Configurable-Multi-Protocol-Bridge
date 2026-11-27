@@ -1,0 +1,375 @@
+Id,Module,Instance,Metric,SourceLine,NativeMultiplicity,Detail,Evidence
+tb_bridge_integrated.dut.cpha[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,37,1,cpha[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.cpha[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,37,1,cpha[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.cpol[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,37,1,cpol[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.cpol[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,37,1,cpol[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.fifo_unf[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,62,1,fifo_unf[0] 0-to-1,bridge_controller.sv:37-39 gates pop on nonempty; fifo.sv:38 requires empty read for underflow
+tb_bridge_integrated.dut.fifo_unf[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,62,1,fifo_unf[0] 1-to-0,bridge_controller.sv:37-39 gates pop on nonempty; fifo.sv:38 requires empty read for underflow
+tb_bridge_integrated.dut.i2c_done[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,52,1,i2c_done[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.i2c_done[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,52,1,i2c_done[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.i2c_rx_active[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,42,1,i2c_rx_active[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.i2c_rx_active[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,42,1,i2c_rx_active[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.i2c_start[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,50,1,i2c_start[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.i2c_start[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,50,1,i2c_start[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.sink_busy[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,60,1,sink_busy[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.sink_busy[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,60,1,sink_busy[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.sink_done[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,60,1,sink_done[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.sink_done[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,60,1,sink_done[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.sink_start[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,60,1,sink_start[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.sink_start[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,60,1,sink_start[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.spi_done[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,52,1,spi_done[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.spi_done[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,52,1,spi_done[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.spi_m_rx[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[0] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[0] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[1]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[1] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[1]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[1] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[2]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[2] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[2]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[2] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[3]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[3] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[3]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[3] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[4]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[4] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[4]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[4] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[5]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[5] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[5]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[5] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[6]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[6] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[6]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[6] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[7]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[7] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_m_rx[7]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,54,1,spi_m_rx[7] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.spi_rx_active[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,42,1,spi_rx_active[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.spi_rx_active[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,42,1,spi_rx_active[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.spi_start[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,50,1,spi_start[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.spi_start[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,50,1,spi_start[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.src_valid[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,57,1,src_valid[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.src_valid[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,57,1,src_valid[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.status[12]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[12] 0-to-1,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.status[12]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[12] 1-to-0,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.status[13]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[13] 0-to-1,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.status[13]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[13] 1-to-0,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.status[14]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[14] 0-to-1,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.status[14]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[14] 1-to-0,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.status[15]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[15] 0-to-1,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.status[15]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,40,1,status[15] 1-to-0,bridge_controller.sv:43 sets status[15:12] to zero
+tb_bridge_integrated.dut.u_ctl:branch:18,bridge_controller,tb_bridge_integrated.dut.u_ctl,branch,74,1,default: state <= C_IDLE;   Branch 18 0T,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.u_ctl:line:74,bridge_controller,tb_bridge_integrated.dut.u_ctl,statement-group,74,1,default: state <= C_IDLE;,Native zero-execution line; per-statement attribution remains blocked
+tb_bridge_integrated.dut.u_fifo:condition:41:(!flush)__FALSE,fifo,tb_bridge_integrated.dut.u_fifo,condition,41,1,(!flush)__FALSE,Native condition outcome
+tb_bridge_integrated.dut.u_im.bit_idx[0]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,34,1,bit_idx[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.bit_idx[0]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,34,1,bit_idx[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.bit_idx[1]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,34,1,bit_idx[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.bit_idx[1]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,34,1,bit_idx[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.bit_idx[2]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,34,1,bit_idx[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.bit_idx[2]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,34,1,bit_idx[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[0]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[0]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[1]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[1]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[2]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[2]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[3]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[3]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[4]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[4]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[5]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[5]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[6]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[6]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[7]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.data_l[7]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,data_l[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.q[0]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,32,1,q[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.q[0]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,32,1,q[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.q[1]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,32,1,q[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.q[1]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,32,1,q[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sda_m[0]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,36,1,sda_m[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sda_m[0]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,36,1,sda_m[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sda_s[0]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,36,1,sda_s[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sda_s[0]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,36,1,sda_s[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[0]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[0]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[1]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[1]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[2]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[2]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[3]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[3]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[4]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[4]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[5]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[5]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[6]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[6]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[7]:0-to-1,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im.sh[7]:1-to-0,i2c_master,tb_bridge_integrated.dut.u_im,toggle,35,1,sh[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_im:branch:53,i2c_master,tb_bridge_integrated.dut.u_im,branch,120,1,default: state <= S_IDLE;   Branch 53 0T,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.u_im:line:120,i2c_master,tb_bridge_integrated.dut.u_im,statement-group,120,1,default: state <= S_IDLE;,Native zero-execution line; per-statement attribution remains blocked
+tb_bridge_integrated.dut.u_is.bit_cnt[0]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.bit_cnt[0]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.bit_cnt[1]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.bit_cnt[1]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.bit_cnt[2]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.bit_cnt[2]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.bit_cnt[3]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[3] 0-to-1,Frame logic advances only through counts 0 to 7 and reloads or holds at 7
+tb_bridge_integrated.dut.u_is.bit_cnt[3]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,38,1,bit_cnt[3] 1-to-0,Frame logic advances only through counts 0 to 7 and reloads or holds at 7
+tb_bridge_integrated.dut.u_is.scl_m[0]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,33,1,scl_m[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.scl_m[0]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,33,1,scl_m[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sda_m[0]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,35,1,sda_m[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sda_m[0]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,35,1,sda_m[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[0]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[0]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[1]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[1]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[2]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[2]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[3]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[3]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[4]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[4]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[5]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[5]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[6]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[6]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[7]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.sh[7]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,39,1,sh[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.stop_det[0]:0-to-1,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,44,1,stop_det[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_is.stop_det[0]:1-to-0,i2c_slave,tb_bridge_integrated.dut.u_is,toggle,44,1,stop_det[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_rt:branch:12,protocol_router,tb_bridge_integrated.dut.u_rt,branch,64,1,default: ;   Branch 12 0T,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.u_rt:branch:16,protocol_router,tb_bridge_integrated.dut.u_rt,branch,81,1,default:begin sink_busy = 1'b0;      sink_done = 1'b0;      sink_nack = 1'b0;     end   Branch 16 0T,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.u_rt:line:81,protocol_router,tb_bridge_integrated.dut.u_rt,statement-group,81,3,default:begin sink_busy = 1'b0;      sink_done = 1'b0;      sink_nack = 1'b0;     end,Native zero-execution line; per-statement attribution remains blocked
+tb_bridge_integrated.dut.u_sm.cnt[0]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[0]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[10]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[10] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[10]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[10] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[11]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[11] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[11]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[11] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[12]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[12] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[12]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[12] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[13]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[13] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[13]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[13] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[14]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[14] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[14]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[14] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[15]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[15] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[15]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[15] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[1]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[1]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[2]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[2]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[3]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[3]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[4]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[4]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[5]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[5]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[6]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[6]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[7]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[7]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[8]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[8] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[8]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[8] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[9]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[9] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cnt[9]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,29,1,cnt[9] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cpha_l[0]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,32,1,cpha_l[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.cpha_l[0]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,32,1,cpha_l[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.rx_sh[0]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[0] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[0]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[0] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[1]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[1] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[1]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[1] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[2]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[2] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[2]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[2] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[3]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[3] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[3]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[3] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[4]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[4] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[4]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[4] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[5]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[5] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[5]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[5] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[6]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[6] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[6]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[6] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[7]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[7] 0-to-1,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.rx_sh[7]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,rx_sh[7] 1-to-0,Bridge SPI readback is not consumed; the integrated peripheral drives MISO low
+tb_bridge_integrated.dut.u_sm.tx_sh[0]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[0]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[1]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[1]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[2]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[2]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[3]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[3]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[4]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[4]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[5]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[5]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[6]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[6]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[7]:0-to-1,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm.tx_sh[7]:1-to-0,spi_master,tb_bridge_integrated.dut.u_sm,toggle,31,1,tx_sh[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_sm:branch:2,spi_master,tb_bridge_integrated.dut.u_sm,branch,,1,MISSING DEFAULT   Branch 2 0,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.u_sm:branch:6,spi_master,tb_bridge_integrated.dut.u_sm,branch,73,1,if (cs_n) begin   Branch 6 0T 157694F,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.u_sm:condition:59:(sclk != cpol)__TRUE,spi_master,tb_bridge_integrated.dut.u_sm,condition,59,1,(sclk != cpol)__TRUE,Native condition outcome
+tb_bridge_integrated.dut.u_sm:line:75,spi_master,tb_bridge_integrated.dut.u_sm,statement-group,75,1,cs_n <= 1'b0;,Native zero-execution line; per-statement attribution remains blocked
+tb_bridge_integrated.dut.u_ss.bit_cnt[0]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.bit_cnt[0]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.bit_cnt[1]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.bit_cnt[1]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.bit_cnt[2]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.bit_cnt[2]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.bit_cnt[3]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[3] 0-to-1,Frame logic advances only through counts 0 to 7 and reloads or holds at 7
+tb_bridge_integrated.dut.u_ss.bit_cnt[3]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,30,1,bit_cnt[3] 1-to-0,Frame logic advances only through counts 0 to 7 and reloads or holds at 7
+tb_bridge_integrated.dut.u_ss.cs_s1[0]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,26,1,cs_s1[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.cs_s1[0]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,26,1,cs_s1[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.mosi_s1[0]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,28,1,mosi_s1[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.mosi_s1[0]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,28,1,mosi_s1[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.mosi_s2[0]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,28,1,mosi_s2[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.mosi_s2[0]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,28,1,mosi_s2[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[0]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[0]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[1]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[1]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[2]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[2]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[3]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[3]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[4]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[4]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[5]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[5]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[6]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[6]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[7]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.rx_sh[7]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,rx_sh[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.sclk_s1[0]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,24,1,sclk_s1[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.sclk_s1[0]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,24,1,sclk_s1[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_ss.tx_sh[0]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[0] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[0]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[0] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[1]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[1] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[1]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[1] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[2]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[2] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[2]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[2] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[3]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[3] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[3]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[3] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[4]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[4] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[4]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[4] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[5]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[5] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[5]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[5] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[6]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[6] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[6]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[6] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[7]:0-to-1,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[7] 0-to-1,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_ss.tx_sh[7]:1-to-0,spi_slave,tb_bridge_integrated.dut.u_ss,toggle,29,1,tx_sh[7] 1-to-0,bridge_top.sv:135 ties tx_data low; spi_slave.sv loads or zero-fills tx_sh
+tb_bridge_integrated.dut.u_urx.bit_idx[0]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,25,1,bit_idx[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.bit_idx[0]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,25,1,bit_idx[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.bit_idx[1]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,25,1,bit_idx[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.bit_idx[1]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,25,1,bit_idx[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.bit_idx[2]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,25,1,bit_idx[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.bit_idx[2]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,25,1,bit_idx[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[0]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[0] 0-to-1,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[0]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[0] 1-to-0,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[10]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[10] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[10]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[10] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[11]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[11] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[11]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[11] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[12]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[12] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[12]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[12] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[13]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[13] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[13]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[13] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[14]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[14] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[14]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[14] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[15]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[15] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[15]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[15] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[1]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[1] 0-to-1,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[1]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[1] 1-to-0,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[2]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[2] 0-to-1,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[2]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[2] 1-to-0,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[3]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[3] 0-to-1,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[3]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[3] 1-to-0,Read-only production trace witnesses this direction; traced native counter row reports zero
+tb_bridge_integrated.dut.u_urx.cnt[4]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[4]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[5]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[5]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[6]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[6]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[7]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[7]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[8]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[8] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[8]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[8] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[9]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[9] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.cnt[9]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,24,1,cnt[9] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.half_m1[15]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,31,1,half_m1[15] 0-to-1,Accepted baud divisors 4..65535 give (baud_div >> 1) - 1 in 1..32766
+tb_bridge_integrated.dut.u_urx.half_m1[15]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,31,1,half_m1[15] 1-to-0,Accepted baud divisors 4..65535 give (baud_div >> 1) - 1 in 1..32766
+tb_bridge_integrated.dut.u_urx.rx_m[0]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,22,1,rx_m[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.rx_m[0]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,22,1,rx_m[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[0]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[0]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[1]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[1]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[2]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[2]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[3]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[3]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[4]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[4]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[5]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[5]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[6]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[6]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[7]:0-to-1,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx.shreg[7]:1-to-0,uart_rx,tb_bridge_integrated.dut.u_urx,toggle,26,1,shreg[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_urx:branch:4,uart_rx,tb_bridge_integrated.dut.u_urx,branch,,1,MISSING DEFAULT   Branch 4 0,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.u_utx.bit_idx[0]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,22,1,bit_idx[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.bit_idx[0]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,22,1,bit_idx[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.bit_idx[1]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,22,1,bit_idx[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.bit_idx[1]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,22,1,bit_idx[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.bit_idx[2]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,22,1,bit_idx[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.bit_idx[2]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,22,1,bit_idx[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[0]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[0]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[10]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[10] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[10]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[10] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[11]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[11] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[11]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[11] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[12]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[12] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[12]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[12] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[13]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[13] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[13]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[13] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[14]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[14] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[14]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[14] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[15]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[15] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[15]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[15] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[1]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[1]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[2]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[2]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[3]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[3]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[4]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[4]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[5]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[5]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[6]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[6]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[7]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[7]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[8]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[8] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[8]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[8] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[9]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[9] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.cnt[9]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,21,1,cnt[9] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[0]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[0]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[1]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[1] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[1]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[1] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[2]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[2] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[2]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[2] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[3]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[3] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[3]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[3] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[4]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[4] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[4]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[4] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[5]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[5] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[5]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[5] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[6]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[6] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[6]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[6] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[7]:0-to-1,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[7] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx.shreg[7]:1-to-0,uart_tx,tb_bridge_integrated.dut.u_utx,toggle,23,1,shreg[7] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.u_utx:branch:2,uart_tx,tb_bridge_integrated.dut.u_utx,branch,,1,MISSING DEFAULT   Branch 2 0,Native instance branch ordinal; use within this report
+tb_bridge_integrated.dut.uart_done[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,52,1,uart_done[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.uart_done[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,52,1,uart_done[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.uart_rx_active[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,42,1,uart_rx_active[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.uart_rx_active[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,42,1,uart_rx_active[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.uart_rx_err[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,46,1,uart_rx_err[0] 0-to-1,A bad stop bit pulses frame_err; passing errors case checks the resulting sticky status
+tb_bridge_integrated.dut.uart_rx_err[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,46,1,uart_rx_err[0] 1-to-0,A bad stop bit pulses frame_err; passing errors case checks the resulting sticky status
+tb_bridge_integrated.dut.uart_start[0]:0-to-1,bridge_top,tb_bridge_integrated.dut,toggle,50,1,uart_start[0] 0-to-1,"Legal transfer, divider count, configuration, or input edge drives this RTL path"
+tb_bridge_integrated.dut.uart_start[0]:1-to-0,bridge_top,tb_bridge_integrated.dut,toggle,50,1,uart_start[0] 1-to-0,"Legal transfer, divider count, configuration, or input edge drives this RTL path"

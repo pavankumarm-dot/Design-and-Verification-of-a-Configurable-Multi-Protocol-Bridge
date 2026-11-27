@@ -1,0 +1,11 @@
+New instance checker: 11 passing tests, including one archived positive and rejection of missing/empty/malformed reports, missing module, copy instances, reference inclusion, duplicate instance sections, impossible counts and an invalid score.
+
+Unified scenario checker: one positive fixture and five rejected mutations for missing completion, missing scenario, scoreboard error, unexpected assertion failure and a timeout marker.
+
+Archived structural checker: one positive and ten rejected fixtures rerun, including exit-zero synthetic license rejection. Legacy, integrated and enhanced assertion log parser suites rerun with 17, 10 and 14 passing fixtures. The native probe demonstrated incompatible hierarchy/accounting behavior without changing the installed license.
+
+A verified before-and-after union, exact statement-item identity comparisons and exclusion application were not qualified, so the corresponding production negative-control cases remain open. The suite does not count synthetic controls toward independent behavioral results.
+
+The exact logs are under build/stage4c: instance-parser-tests.log, unified-scenario-parser-tests.log, historical-parser-tests.log, test_xsim_log_checker.log, test_integration_log_checker.log and test_assertion_log_checker.log.
+
+The unified report log gate independently rejected exit-zero license rejection and an unapproved -ccExclusionFile argument in synthetic fixtures.

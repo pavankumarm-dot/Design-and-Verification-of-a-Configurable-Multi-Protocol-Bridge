@@ -1,0 +1,5 @@
+Historical independent checks remain 40,128. Stage 4C added zero independent behavioral checks. Repeated production smoke and integrated diagnostics and all synthetic probes are excluded from the cumulative count.
+
+Stage 4B preserved the nine-unit result (3,537 checks), original integrated result (36,518 checks and 3,472 deliveries), legacy seeds 1 and 7 (133/133 each), the legacy negative control (134 detected violations), and the 48 enhanced cases. See reports/stage4b/final_regression_summary.txt.
+
+The required post-closure full suite did not run because exact statement accounting blocked closure. Stage 4C diagnostic runs are listed separately in regression_verdict.json and stage4c_summary.txt.

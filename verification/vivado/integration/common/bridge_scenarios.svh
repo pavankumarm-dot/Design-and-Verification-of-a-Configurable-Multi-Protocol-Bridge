@@ -394,16 +394,15 @@
         end
     endtask
 
-    initial begin
-        if($value$plusargs("CASE=%s",scenario)) begin end
-        if($value$plusargs("SEED=%d",seed)) begin end
+    task automatic run_integrated_scenario;
         rng=seed!=0?seed:1;
+        checks=0; failures=0; attempted=0; valid_ingress=0; accepted=0; dropped=0; rejected=0; flushed=0; aborted=0;
+        egress=0; delivered=0; nacked=0; unexpected=0; missing=0; capacity_nack=0; ingress_aborted=0; handoff_aborted=0;
+        occupancy=0; maximum_occupancy=0; simultaneous_full=0; simultaneous_partial=0;
+        timing_rx_id=0; timing_pop_id=0; timing_start_id=0; timing_done_id=0;
         for(int m=0;m<6;m++) begin
             value_seen[m]=0;mode_count[m]=0;
             min_latency[m]=0;max_latency[m]=0;sum_latency[m]=0;
-        end
-        if($test$plusargs("WAVES")) begin
-            $dumpfile("bridge.vcd");$dumpvars(0,tb_bridge_integrated);
         end
         reset_bridge();
         case(scenario)
@@ -432,5 +431,54 @@
         $display("ACCOUNT,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d",
                  attempted,valid_ingress,accepted,dropped,rejected,egress,delivered,nacked,flushed,aborted,unexpected,missing,capacity_nack,ingress_aborted,handoff_aborted);
         $display("INTEGRATION_RESULT %s seed=%0d checks=%0d failures=%0d delivered=%0d",scenario,seed,checks,failures,delivered);
+    endtask
+
+`ifdef STAGE4C_UNIFIED
+    task automatic unified_case(input string name,input int unsigned run_seed);
+        scenario=name;
+        seed=run_seed;
+        $display("UNIFIED_BEGIN,%s,%0d",scenario,seed);
+        fork : bounded_case
+            begin
+                run_integrated_scenario();
+                if(failures!=0) $fatal(1,"unified scenario failed: %s",scenario);
+            end
+            begin
+                #400000000;
+                $fatal(1,"unified scenario watchdog: %s",scenario);
+            end
+        join_any
+        disable bounded_case;
+    endtask
+
+    initial begin
+        unified_case("smoke",1);
+        unified_case("exhaustive",1);
+        unified_case("matrix",1);
+        unified_case("burst",1);
+        unified_case("fifo",1);
+        unified_case("modes",1);
+        unified_case("arbitration",1);
+        unified_case("errors",1);
+        unified_case("reset",1);
+        unified_case("maximum",1);
+        unified_case("random",1);
+        unified_case("random",7);
+        unified_case("random",42);
+        unified_case("random",123);
+        unified_case("random",2026);
+        unified_case("performance",1);
+        $display("UNIFIED_PASS");
         $finish;
     end
+`else
+    initial begin
+        if($value$plusargs("CASE=%s",scenario)) begin end
+        if($value$plusargs("SEED=%d",seed)) begin end
+        if($test$plusargs("WAVES")) begin
+            $dumpfile("bridge.vcd");$dumpvars(0,tb_bridge_integrated);
+        end
+        run_integrated_scenario();
+        $finish;
+    end
+`endif

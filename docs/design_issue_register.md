@@ -45,3 +45,7 @@ Stage 3 keeps all Stage 2 corrections in place and adds an independent integrati
 Stage 4 implements the configuration-aware verification deadline separately from original A6. It preserves original RTL and the legacy assertion source. Structural coverage remains open. The user accepted deferring XCRG reporting because the installed BASIC license requires PRO for that operation. All 29 native databases were preserved and verified. Synthesis preparation is conditionally approved. Complete verification sign-off remains open pending native reporting and item review. See [coverage deferral](structural_coverage_limitation.md). See [deadline derivation](configuration_aware_completion_checker.md) and [coverage methodology](rtl_code_coverage_methodology.md).
 
 Stage 4B update (2026-11-27). Enterprise-enabled XCRG reporting succeeded. Structural coverage remains open because instance duplication, inconsistent legacy counts and changing mixed-hierarchy denominators prevent defensible all-baseline aggregation. See the [recovery results](structural_coverage_results.md).
+
+## H. XCRG structural coverage attribution
+
+Stage 4C reproduced native shared-line statement attribution and unstable hierarchy accounting during native merges. The production RTL remains preserved. See the [coverage audit](../reports/stage4c/coverage_accounting_audit.txt).

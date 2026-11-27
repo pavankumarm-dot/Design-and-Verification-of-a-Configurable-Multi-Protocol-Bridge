@@ -43,3 +43,7 @@ Stage 4 commands from PowerShell:
 Select a seed array with -Seeds and a tool wall-clock limit with -TimeoutSeconds. Runs use fresh build/stage4 directories and local simulation Tcl. -ReportCoverage additionally requires a usable report and fails on the installed BASIC license even when instrumentation and functional checks pass.
 
 Stage 4B licensed report recovery and targeted reruns are documented in the [structural coverage reporting workflow](structural_coverage_reporting_workflow.md).
+
+## Stage 4C structural diagnostics
+
+See the [unified coverage reporting workflow](unified_coverage_reporting_workflow.md) to reproduce the licensed XCRG probes and the single-hierarchy diagnostic simulation.

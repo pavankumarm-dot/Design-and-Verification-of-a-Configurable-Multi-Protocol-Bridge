@@ -1,0 +1,5 @@
+"Metric","Covered","Total","Uncovered","Percent","Scope","Use"
+"branch","183","191","8","95.8115","11 production DUT instances","Raw native diagnostic; qualification blocked"
+"condition","162","164","2","98.7805","11 production DUT instances","Raw native diagnostic; qualification blocked"
+"statement","447","453","6","98.6755","11 production DUT instances","Raw native diagnostic; qualification blocked"
+"toggle","762","1122","360","67.9144","11 production DUT instances","Raw native diagnostic; qualification blocked"

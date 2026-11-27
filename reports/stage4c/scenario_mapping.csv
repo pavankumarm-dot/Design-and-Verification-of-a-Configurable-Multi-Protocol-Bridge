@@ -1,0 +1,17 @@
+Scenario,Seeds,Disposition,Behavior
+smoke,1,Reused,Six pin-level routes with two payloads each
+exhaustive,1,Reused,256 payloads per route for 1536 deliveries
+matrix,1,Reused,Four SPI formats and address and divider combinations
+burst,1,Reused,Seven burst lengths across six routes
+fifo,1,Reused,Capacity and overflow plus concurrent handoff boundaries
+modes,1,Reused,Valid and invalid mode transitions
+arbitration,1,Reused,Configuration lock boundary behavior
+errors,1,Reused,UART false start and framing; SPI partial frames; I2C NACK and sticky status
+reset,1,Reused,Ingress and egress interruption and recovery
+maximum,1,Reused,Maximum-divider completion across all six routes
+random,"1;7;42;123;2026",Reused,200 conversions per seed
+performance,1,Reused,Latency and lossless throughput checks
+Stage 4 UART and SPI closure,1,Historical standalone retained,Pin error and recovery overlap with integrated cases; standalone nonzero SPI MISO reply is outside bridge contract
+Stage 4B flush handoff,1,Historical standalone retained,Unified adaptation deferred at accounting gate; existing four-check evidence preserved
+Legacy seeds and negative control,"1;7",Historical independent evidence,Separate class-based regression and negative control
+Nine Stage 2 benches,1,Historical independent evidence,Separate unit coverage with standalone-only behaviors

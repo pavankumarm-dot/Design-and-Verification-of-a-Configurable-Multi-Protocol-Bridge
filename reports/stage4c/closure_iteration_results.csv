@@ -1,0 +1,2 @@
+Iteration,Status,NewIndependentChecks,CoverageImprovement,Evidence
+0,Baseline diagnostic only; attribution failed,0,Unavailable,coverage_accounting_audit.txt

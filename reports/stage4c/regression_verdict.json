@@ -1,0 +1,41 @@
+﻿{
+    "stage":  "4C",
+    "status":  "BLOCKED",
+    "reason":  "Native individual statement and directional toggle attribution contradicted controlled observations",
+    "branch":  "vivado-migration",
+    "head":  "bbe491a4a707c98923ac51ff59bfbf9bb4c5ddea",
+    "tool":  "Vivado/XSim 2026.1 SW Build 6511674; XCRG 2026.1",
+    "nativeReporting":  "PASS",
+    "originalSources":  12,
+    "modularSources":  11,
+    "preservedDatabases":  29,
+    "stage4bManifestRows":  1418,
+    "unified":  {
+                    "status":  "PASS functional diagnostic",
+                    "cases":  16,
+                    "checks":  36518,
+                    "deliveries":  3472,
+                    "enhancedRulesActivated":  28,
+                    "completion":  {
+                                       "enabled":  21433888,
+                                       "created":  3479,
+                                       "completed":  3474,
+                                       "cancelled":  5,
+                                       "expired":  0,
+                                       "outstanding":  0,
+                                       "failures":  0,
+                                       "expected":  ""
+                                   },
+                    "artifact":  "build/stage4c/unified-4b1df021a59f42c99fbbb1753c7c1811"
+                },
+    "nativeDiagnosticTotals":  "unified_diagnostic_coverage.csv",
+    "qualifiedBaseline":  false,
+    "qualifiedFinal":  false,
+    "closureIterations":  0,
+    "exclusionsApplied":  0,
+    "finalRegression":  "NOT RUN",
+    "historicalFunctionalBinsRemeasured":  false,
+    "newIndependentBehavioralChecks":  0,
+    "cumulativeIndependentBehavioralChecks":  40128,
+    "stage5Started":  false
+}

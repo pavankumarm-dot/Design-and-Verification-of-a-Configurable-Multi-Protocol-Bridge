@@ -1,0 +1,29 @@
+Requirement | Result | Evidence | Status | Remaining limitation or action
+SRC-01 Original root source | All 12 SHA-256 values agree | source_integrity.txt | PASS | Preserve original baseline
+SRC-02 Modular RTL source | All 11 SHA-256 values agree | source_integrity.txt | PASS | Preserve production RTL
+SRC-03 Historical reports | Stage 0 through 4B preserved | starting_state.txt and source_integrity.txt | PASS | Retain historical PARTIAL verdicts
+SRC-04 Original and retained files | 29 original database files and 1418 Stage 4B artifact files verified | source_integrity.txt | PASS | Preserve independent database evidence
+TOOL-01 Licensed native reporting | Fresh HTML and text reports generated with XCRG 2026.1 | coverage_probe_results.txt and build/stage4c/production-smoke/report.log | PASS | Keep the installed entitlement available
+ACCT-01 Native arithmetic | Legacy UART TX overcount reproduced and strict parser rejected it | coverage_anomaly_reproduction.csv | PASS | Keep legacy native file totals out of unified results
+ACCT-02 Integration accounting | Guarded assignment falsely credited when sharing its if line | coverage_accounting_audit.txt | BLOCKED | Establish independently validated statement item attribution
+ACCT-03 Parser integrity | 11 native parser tests and scenario/report smoke fixtures passed | coverage_runner_negative_controls.txt | PARTIAL | Resolve native statement identity and qualify full comparison
+SCOPE-01 DUT hierarchy | Exactly one tb_bridge_integrated.dut and 11 production RTL sources in the unified diagnostic and smoke | diagnostic_smoke_module_counts.csv | PASS | Repeat in a qualified unified baseline
+SCOPE-02 Production filtering | Explicit named paths exclude checkers and testbench models | diagnostic_smoke_module_counts.csv | PASS | Maintain instance-only aggregation
+SCOPE-03 Same-snapshot merge | _mcopy generated after independent executions with pristine starting databases | coverage_probe_matrix.csv | BLOCKED | Use continuous single-run reporting
+IDENT-01 Coverage identities | Native reports expose toggle directions and branch and condition details, while statement rows share execution counts | coverage_accounting_audit.txt | BLOCKED | Require attribution per statement
+DEN-01 Stable denominators | Directional smoke items reconcile to 1122; source and instance branch denominators differ by layer | unified_diagnostic_coverage.csv | PARTIAL | Compare qualified baseline and final on one instrumentation identity
+MET-01 Statement target 95% | Unified diagnostic 447/453 raw native | unified_diagnostic_coverage.csv | BLOCKED | Resolve shared-line attribution
+MET-02 Branch target 90% | Unified diagnostic 183/191 raw native | unified_diagnostic_coverage.csv | PARTIAL | Qualified full suite and closure comparison pending
+MET-03 Condition target 90% | Unified diagnostic 162/164 raw native | unified_diagnostic_coverage.csv | PARTIAL | Qualified full suite and closure comparison pending
+MET-04 Directional toggle target 90% | Unified diagnostic 762/1122, with independently witnessed omitted transitions | unified_diagnostic_coverage.csv and coverage_anomaly_reproduction.csv | BLOCKED | Repair or independently validate directional attribution
+MET-05 Expression and FSM | Separate report measurements unavailable | coverage_probe_results.txt | N/A | No claim for separate metrics
+GAP-01 Reachability | Source leads and diagnostic smoke toggle gaps recorded | diagnostic_smoke_toggle_gaps.csv and targeted_closure_test_plan.txt | PARTIAL | Classify qualified remaining items direction by direction
+GAP-02 Reachable closure | Zero new closure iterations and checks | targeted_closure_test_plan.txt | BLOCKED | Proceed after accounting gate
+EXCL-01 Exclusions | Zero applied and zero adjusted percentages | exclusion_justification.txt | PASS | Exact candidate review remains pending
+FUNC-01 Integrated mandatory bins | Historical 1731 bins retained | functional_coverage_summary.txt | PARTIAL | Re-measure mandatory bins in required final rerun
+FUNC-02 Legacy functional bins | Historical 108 bins retained | functional_coverage_summary.txt | PARTIAL | Re-run legacy seeds and negative control
+ASSERT-01 Activation | All 28 rules activated in unified diagnostic; zero unexpected failures | assertion_activation_summary.txt | PASS | Complete required post-closure enhanced regression
+ASSERT-02 Completion accounting | Unified diagnostic 3479 created, 3474 completed and five cancelled; zero unresolved | assertion_activation_summary.txt | PASS | Preserve tracker validation in final regression
+NEG-01 Negative controls | Scope, malformed reports, missing completion, errors, synthetic timeout and license rejection controls passed | coverage_runner_negative_controls.txt | PARTIAL | Qualify real baseline versus closure comparison
+REG-01 Final regression | Post-closure suite is pending | final_regression_summary.txt | BLOCKED | Rerun after qualified closure
+LIMIT-01 Remaining design limitations | Original protocol limitations and verification boundaries retained | docs/design_issue_register.md | PARTIAL | Complete verification review before Stage 5 decision

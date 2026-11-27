@@ -1,0 +1,5 @@
+"Metric","Covered","Total","Uncovered","Percent","Use"
+"branch","164","191","27","85.8639","Diagnostic single smoke; raw native instance counts"
+"condition","149","164","15","90.8537","Diagnostic single smoke; raw native instance counts"
+"statement","430","453","23","94.9227","Diagnostic single smoke; raw native instance counts"
+"toggle","178","1122","944","15.8645","Diagnostic single smoke; raw native instance counts"

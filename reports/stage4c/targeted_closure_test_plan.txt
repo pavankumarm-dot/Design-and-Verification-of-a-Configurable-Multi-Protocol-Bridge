@@ -1,0 +1,9 @@
+Engineering gate
+
+Targeted closure iterations performed: 0. The native statement attribution control and the current production reproduction block exact structural sign-off. Closure results, baseline-to-final newly covered counts and any qualified adjusted percentages require a validated baseline.
+
+The existing config_register stimulus already writes 65535, 16 and other legal divider values. Gaps in divider derivatives must be classified from the unified instance detail before new tests are justified. Use a legal complementary write/read-back and pin-transfer scenario for still-reachable bits. SPI slave MISO and its transmit shift path are driven by the production constant 0x00. Nonzero standalone SPI reply evidence remains separate. A bridge SPI input MISO test, if required by the agreed design contract, would need independent pin stimulus and readback-path scope review. Status and FIFO gaps require tests only when the missing direction is legal and the exact item is identified.
+
+The Stage 4B flush-handoff and original standalone targeted tests remain preserved in their historical locations. No new production stimulus or independent behavioral checks were added.
+
+Current diagnostic priorities: both directions of u_urx.cnt[0:3] are already independently witnessed and need attribution repair, with no repeat stimulus needed to prove their reachability. For the reported fifo (!flush)__FALSE condition, the Stage 4B flush-handoff pin sequence is the adaptation candidate if the same-cycle memory guard is reached. SPI master alignment details u_sm branch 6 and (sclk != cpol)__TRUE require a standalone simultaneous legal start/polarity test if their full bridge paths remain constrained by configuration locking and controller dispatch. Preserve it separately if supported only at the engine ports.

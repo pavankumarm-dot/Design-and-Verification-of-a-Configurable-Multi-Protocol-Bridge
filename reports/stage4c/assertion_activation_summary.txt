@@ -1,0 +1,5 @@
+Historical enhanced aggregate: all 28 rule identifiers meaningfully activated. Stage 4B tracked 3,892 obligations including the separate fixed-deadline reproduction, 3,884 completed and eight cancelled. Zero expired, pending or unexpectedly failed.
+
+Fresh Stage 4C produced a smoke run with 12 created and 12 completed obligations and no expired, pending or failed obligations. See build/stage4c/production-smoke/simulate.log.
+
+The continuous integrated run activated all 28 rules. There were 3,479 obligations, 3,474 completed and five reset cancellations. Expired, outstanding and unexpected failure counts were zero. See unified_rule_activation.csv and the unified simulation log.

@@ -1,0 +1,11 @@
+Id,Scope,BeforeOrExpected,Observed,Result,Evidence
+C4C-A01,Single legacy seed 1 UART TX file statement,Covered <= 285,"4294966994/285; 587 uncovered; 70.5263%",Native HTML and text invalid,Stage 4B individual_database_results.csv legacy-seed-1 report/codeCoverageReport/file7.txt and file7.html
+C4C-A02,Single legacy seed 1 scope views,One UART TX production instance,"File: 4294966994/285; module: 201/285; instance: 285/285",Native scope summaries disagree,Stage 4B legacy-seed-1 report/codeCoverageReport/mod7.html
+C4C-A03,Stage 4B FIFO mixed hierarchy,16/16 branch and 148/148 toggle,"12/12 branch and 7/36 toggle",Noncomparable denominators,reports/stage4b/module_coverage_before_after.csv
+C4C-A04,Stage 4B I2C master mixed hierarchy,94/95 statement,24/95 statement,Covered items decrease,reports/stage4b/module_coverage_before_after.csv
+C4C-A05,Controlled same snapshot merge,One tb_probe.dut,tb_probe.dut plus tb_probe.dut_mcopy1,Native merge changes instance identity,build/stage4c/probe-controlled/report-merged/codeCoverageReport/modules.html
+C4C-A06,Controlled hierarchy change,tb_probe.dut plus tb_alternate.inner.dut,Only tb_alternate.inner.dut appears,Native mixed report drops an input path,build/stage4c/probe-controlled/report-mixed/codeCoverageReport/modules.html
+C4C-A07,Controlled low statement,"3/4, guarded assignment never runs","4/4 on shared line; 3/4 when assignment is on its own line",Native statement identity insufficient,build/stage4c/probe-controlled/report-low and build/stage4c/probe-split/report
+C4C-A08,Historical integrated smoke controller statements,Guarded assignments at lines 59-61 cannot execute,"Shared lines credit two statements; branch reports 0T 6687F",Same attribution in modular production RTL,Stage 4B integrated-smoke-1 report/codeCoverageReport/mod5.html
+C4C-A09,Controlled low branch scope,Single DUT instance,"Instance 3/4; module 6/8",Native scope denominators differ,build/stage4c/probe-controlled/report-low/codeCoverageReport/mod2.html
+C4C-A10,Fresh production UART RX counter bit 0,0 and 1 observed in both transition directions,0/2 directional hits attributed,Native toggle false negative,build/stage4c/production-toggle-reproduction/simulate.log and native/codeCoverageReport/mod6.html

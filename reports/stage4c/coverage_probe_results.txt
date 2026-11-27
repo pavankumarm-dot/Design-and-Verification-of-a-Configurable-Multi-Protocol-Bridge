@@ -1,0 +1,14 @@
+Controlled XSim/XCRG coverage experiments
+
+Vivado/XSim 2026.1 (64-bit), SW Build 6511674. XCRG 2026.1 generated native HTML and text using the installed reporting entitlement. No reporting license rejection was observed for successful probe reports. Tool output does not print the tier string on these paths.
+
+Probe code uses an independently checked combinational truth value sampled into a register, a ternary assignment to a separate observed register and a shared-line guarded nonblocking assignment. Each check uses the pin-level model rather than the report values. The all run lets previous make one known 0-to-1 transition and end at one. The low and high runs do not independently make that transition. The high case starts previous at X and reaches one, which is distinct from a known zero-to-one transition. Variant double inverts the select pin for the second DUT and checks both observed outputs. Variant alternate uses identical RTL and port stimulus behind a different parent path.
+
+Reproduce from the repository root with:
+  powershell -NoProfile -ExecutionPolicy Bypass -File scripts/run_stage4c_coverage_probes.ps1
+
+Each invocation creates a new directory under build/stage4c. The executed reproducible run is build/stage4c/probes-b4b12f3b79034c71b822537d50c7fd2e. Its per-tool .cmd and .log files preserve exact arguments and diagnostics. build/stage4c/probe-controlled and build/stage4c/probe-split hold the earlier manual reproductions referenced in the anomaly CSV.
+
+The early exploratory xsim -cov_db_name runs demonstrated that this invocation switch did not relocate the structural CCInfo from its elaboration-selected path. Reusing the same structural file without restoring its pristine contents accumulated counts across processes. The controlled runner saves the pristine elaboration database, restores it before each scenario and archives every per-execution database before the next invocation. Functional coverage warnings in the synthetic simulation are retained; the probes define no covergroups.
+
+The two-instance and cross-path results cannot be interpreted from file totals alone. Named HTML instance detail and module tables are required. The negative merge result persists with the same snapshot, byte-identical HDL, the same coverage options, the same elaborated parameters and the same source path. The split-line control independently reproduced the statement attribution issue with a single snapshot and single simulation. See coverage_probe_matrix.csv and coverage_accounting_audit.txt.
