@@ -15,4 +15,3 @@
 | Performance | One isolated sample per minimum, default and intermediate configuration per route, one maximum sample per route, then 32-frame lossless bursts and separate controlled overload windows. |
 
 Configuration tests cover each requested setting in the applicable routes. They do not form a Cartesian product. Maximum runs do not reuse the legacy fixed completion deadline. Physical metastability, electrical limits, multi-byte transactions, repeated START, clock stretching and multi-drop SPI are outside these simulation claims.
-

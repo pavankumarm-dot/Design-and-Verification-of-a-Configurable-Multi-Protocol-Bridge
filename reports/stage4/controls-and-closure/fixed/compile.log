@@ -1,0 +1,35 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/uart_tx.sv" into library work
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/uart_rx.sv" into library work
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/spi_master.sv" into library work
+INFO: [VRFC 10-311] analyzing module spi_master
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/spi_slave.sv" into library work
+INFO: [VRFC 10-311] analyzing module spi_slave
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/i2c_master.sv" into library work
+INFO: [VRFC 10-311] analyzing module i2c_master
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/i2c_slave.sv" into library work
+INFO: [VRFC 10-311] analyzing module i2c_slave
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/fifo.sv" into library work
+INFO: [VRFC 10-311] analyzing module fifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/config_register.sv" into library work
+INFO: [VRFC 10-311] analyzing module config_register
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/protocol_router.sv" into library work
+INFO: [VRFC 10-311] analyzing module protocol_router
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/bridge_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/rtl/bridge_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/integration/tb_bridge_integrated.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_bridge_integrated
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/bridge_completion_checker.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_completion_checker
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/bridge_invariant_checker.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_invariant_checker
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/bridge_assertions_vivado.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_native_assertions
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/assertions.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_sva
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/legacy_deadline_probe.sv" into library work
+INFO: [VRFC 10-311] analyzing module stage4_legacy_evidence
+EXIT_CODE=0

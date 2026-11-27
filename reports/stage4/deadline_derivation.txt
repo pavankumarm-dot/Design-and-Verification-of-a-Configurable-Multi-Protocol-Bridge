@@ -1,0 +1,8 @@
+Sample origin E0 = posedge sampling controller START / sink_start.
+Engine terminal NBA E(N); controller samples engine done E(N+1); checker samples xfer_done E(N+2).
+UART N=10D; SPI N=18D+A (A=1 only when SCLK differs from CPOL at E0); I2C N=80D with address ACK and 44D with address NACK.
+I2C I/O durations: START-to-STOP 77D or 41D. Full source/transmit end-to-end timing is excluded from the assertion deadline.
+At D=4: UART 42; SPI 74/75; I2C ACK-path 322, address NACK 178.
+At defaults UART D=16: 162; SPI D=8: 146/147; I2C D=8: 642 or 354.
+At D=65535: UART 655352; SPI 1179632/1179633; I2C 5242802 or 2883542.
+Deadline is inclusive. Beyond the deadline an absent completion is missing and a present completion is late. Reset cancels outstanding work.

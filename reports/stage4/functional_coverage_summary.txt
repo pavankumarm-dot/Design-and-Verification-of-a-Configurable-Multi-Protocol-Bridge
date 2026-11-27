@@ -1,0 +1,5 @@
+Legacy covergroups: six, 108/108 bins on both original and enhanced normal seeds.
+Stage 3 scenario coverage: 1731/1731 mandatory bins; all committed functional markers match the enhanced rerun.
+Enhanced checker: all 28 rules activated over 20 DUT runs; no unexpected failures or outstanding deadlines.
+Raw native structural inputs: 28 baseline files plus one closure file. All numerical structural reporting is blocked by xcrg license.
+Targeted UART/SPI closure: 69 additional behavioral checks. Synthetic controls: 16 expected violations, kept separate.

@@ -1,0 +1,5 @@
+Committed baseline verified using the six existing requested workflows before Stage 4 checker changes.
+Unit: 9 benches and 3537 checks. Integrated: 16 scenarios, 36518 checks, 3472 deliveries, including 1536 exhaustive and 1000 random.
+Legacy seeds 1 and 7: 133/133; all 12 properties exercised and all 108 original bins. NEG_CTRL 134/134.
+Parsers: 17/17 legacy and 10/10 integrated.
+Build directories: build/stage2/unit-0c61dbefe1434ddbbef51eddda330601; build/stage1/run-b9e600d4537f448ab63c99f92e2345b5; build/stage3/run-4afed1dcdab54fd2b13cd10e6b57dd06

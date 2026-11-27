@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_dynamic_sva.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_dynamic_sva
+ERROR: [VRFC 10-2951] 'delay_cycles' is not a constant [P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_dynamic_sva.sv:6]
+ERROR: [VRFC 10-8530] module 'tb_dynamic_sva' is ignored due to previous errors [P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_dynamic_sva.sv:2]
+EXIT_CODE=0

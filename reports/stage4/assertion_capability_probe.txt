@@ -1,0 +1,6 @@
+Bound positive probe executed two assertion actions, no failures, and one immediate assert pass.
+Tested concurrent implication, disable iff, past, stable, rose, fell, onehot, onehot0, isunknown, bind and action blocks.
+Local property variable capture executed with LOCAL_PASSES=1.
+Dynamic ##delay_cycles rejected at compile by VRFC 10-2951 because the delay was not constant.
+xelab accepted report_assertion_pass. Evidence is explicit counters and native failure messages; no native assertion coverage was measured.
+Concurrent cover emitted XSIM 43-4127 and its action count was zero.

@@ -1,0 +1,32 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 09:54:02 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/integrated/xsim_script.tcl
+# xsim {integrated} -testplusarg CASE=arbitration -testplusarg SEED=1 -wdb {arbitration-1.wdb} -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+ARBITRATION,uart_start_data_stop
+ARBITRATION,spi_select_active_final_edge
+ARBITRATION,i2c_start_address_ack_data_stop
+ARBITRATION,first_safe_idle_after_completion
+ARBITRATION,external_start_minus_3ns_accepted
+MODE_RESULT,0,3,3,10292,19753,49618,0000000000001000000000200000000000000000000000000008000000000000
+MODE_RESULT,1,1,1,4952,4952,4952,0000000000000000000000200000000000000000000000000000000000000000
+MODE_RESULT,2,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,3,1,1,10152,10152,10152,0000000000000000000000200000000000000000000000000000000000000000
+MODE_RESULT,4,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,5,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+OCCUPANCY,003,1
+ACCOUNT,5,5,5,0,0,5,5,0,0,0,0,0,0,0,0
+INTEGRATION_RESULT arbitration seed=1 checks=165 failures=0 delivered=5
+$finish called at time : 66062 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/integration/common/bridge_scenarios.svh" Line 435
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 09:54:04 2026...
+EXIT_CODE=0

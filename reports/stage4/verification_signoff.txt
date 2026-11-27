@@ -1,0 +1,17 @@
+Stage 4 pre-synthesis verification sign-off: PARTIAL pending licensed native structural reporting.
+
+Requirement | RTL modules | Unit evidence | Integrated evidence | Enhanced rule evidence | Coverage | Fault evidence | Assumptions
+ROUTE-0 UART->SPI | uart_rx/router/spi_master | UART RX, SPI master | exhaustive, matrix, bursts, max | R_ROUTE, owner D, R_SPI_ALIGN/EDGES | route byte bitmap complete | route, SPI align controls | documented sampled pins
+ROUTE-1 SPI->UART | spi_slave/router/uart_tx | SPI slave, UART TX | exhaustive, matrix, bursts, max | R_ROUTE, owner D, R_UART_START | route byte bitmap complete | multiple-start, UART RX controls | oversampling limits
+ROUTE-2 UART->I2C | uart_rx/router/i2c_master | UART RX, I2C master | exhaustive, matrix, max, address/data NACK | D, R_I2C_SIGNAL/NACK | route byte bitmap complete | I2C address-NACK control | open drain pull-ups and write-only
+ROUTE-3 I2C->UART | i2c_slave/router/uart_tx | I2C slave, UART TX | exhaustive, capacity NACK, max | R_I2C_GATE/NACK, D, R_UART_START | route byte bitmap complete | route, wrong-owner controls | non-stretched external SCL
+ROUTE-4 SPI->I2C | spi_slave/router/i2c_master | SPI slave, I2C master | exhaustive, matrix, bursts, max | R_SPI_RX, D, R_I2C_SIGNAL | route byte bitmap complete | I2C and duplicate controls | fixed SPI bridge reply
+ROUTE-5 I2C->SPI | i2c_slave/router/spi_master | I2C slave, SPI master | exhaustive, FIFO stress, max | R_SPI_ALIGN/EDGES, D | route byte bitmap complete | SPI alignment and deadline controls | legal word periods
+FIFO-1 depth and ordering | fifo, controller | queue-based unit | exact partial/full coincidences and flush | range, flags, update, pointers | 0..8 occupancy and both coincidences hit | range, flags, occupancy | uninitialized invalid memory excluded from known checks
+CFG-1 arbitration | config_register, bridge_top | register and lock benches | ingress/egress windows, safe idle, invalid mode | lock/decode/preservation, CTRL, STATUS | acceptance/rejection and mode transitions | rejected write mutation | synchronized host quiet window
+ERR-1 sticky/reset | controller and engines | unit reset and error cases | resets, concurrent clear, failure recovery | R_RESET, R_STICKY, D cancelled | scenario bins hit | sticky clear, unknown, invalid UART outcomes | reset cancellation and recovery
+PROTO-1 pin format | UART/SPI/I2C endpoints | independent pin benches | phase, widths, ACK; 1536 values | rule and native subset | scenario bins hit | protocol safety controls plus independent models | no electrical/CDC proof
+
+Native per-item structural data: generated databases; reporter rejects BASIC. No numerical or adjusted coverage sign-off.
+Outside scope: UART parity, I2C read or repeated start or multi-byte master transfers or stretching, programmable bridge SPI reply, retry, hardware timeout, physical timing, metastability and board validation.
+Stage 5 preparation may reuse the functional evidence after approval. Coverage gaps must be reviewed using entitled native reporting.

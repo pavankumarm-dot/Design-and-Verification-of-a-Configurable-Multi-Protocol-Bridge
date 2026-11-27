@@ -1,0 +1,46 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 10:48:54 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/stage4/xsim_script.tcl
+# xsim {stage4} -testplusarg CASE=maximum -testplusarg SEED=1 -testplusarg DEADLINE_TRACE -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+
+Time: 6426155 ns Started: 6226155 ns Scope: /tb_bridge_integrated/dut/legacy_deadline_probe File: P:/INTERNSHIP_PROJECT/assertions.sv Line:101
+SOURCE_TIMING,1,282,6553782
+TRANSACTION,maximum,1,1,0,a0,a0,0,0,18022173,11796300,18022455,65535,65535,8,66
+INTERNAL_TIMING,1,6226135,6226145,6226155,18022475
+DEADLINE_SAMPLE,0,1179632,1179632
+MAXIMUM,0,1835012,18022173
+SOURCE_TIMING,2,18022682,18023882
+
+Time: 18223755 ns Started: 18023755 ns Scope: /tb_bridge_integrated/dut/legacy_deadline_probe File: P:/INTERNSHIP_PROJECT/assertions.sv Line:101
+TRANSACTION,maximum,1,2,1,a1,a1,0,0,6554573,6553500,24577255,65535,8,8,66
+INTERNAL_TIMING,2,18023735,18023745,18023755,24577275
+DEADLINE_SAMPLE,1,655352,655352
+MAXIMUM,1,655502,6554573
+
+Time: 31003355 ns Started: 30803355 ns Scope: /tb_bridge_integrated/dut/legacy_deadline_probe File: P:/INTERNSHIP_PROJECT/assertions.sv Line:101
+SOURCE_TIMING,3,24577482,31130982
+TRANSACTION,maximum,1,3,2,a2,a2,0,0,57998523,50461950,82576005,65535,8,65535,66
+INTERNAL_TIMING,3,30803335,30803345,30803355,83231375
+DEADLINE_SAMPLE,2,5242802,5242802
+MAXIMUM,2,5898182,57998523
+SOURCE_TIMING,4,83231582,83236262
+
+Time: 83435775 ns Started: 83235775 ns Scope: /tb_bridge_integrated/dut/legacy_deadline_probe File: P:/INTERNSHIP_PROJECT/assertions.sv Line:101
+TRANSACTION,maximum,1,4,3,a3,a3,0,0,6557693,6553500,89789275,65535,8,8,66
+INTERNAL_TIMING,4,83235755,83235765,83235775,89789295
+DEADLINE_SAMPLE,3,655352,655352
+MAXIMUM,3,655850,6557693
+SOURCE_TIMING,5,89789502,89790702
+
+Time: 89990575 ns Started: 89790575 ns Scope: /tb_bridge_integrated/dut/legacy_deadline_probe File: P:/INTERNSHIP_PROJECT/assertions.sv Line:101
+EXIT_CODE=TIMEOUT

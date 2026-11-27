@@ -13,3 +13,5 @@ The original scope includes single-byte I2C writes, no clock stretching, fixed S
 Stage 2 applies targeted configuration locking and SPI reset changes to the modular RTL. See [design improvements](docs/stage2_design_improvements.md), [unit verification](docs/stage2_unit_verification.md), and the [measured results](reports/stage2/stage2_summary.txt).
 
 Stage 3 adds independent integrated pin-level verification. See [test plan](docs/integrated_test_plan.md), [measured results](reports/stage3/stage3_summary.txt), and [performance](docs/bridge_performance_analysis.md).
+
+Stage 4: PARTIAL — functional and assertion verification passed; structural coverage reporting deferred due to license restriction. Synthesis preparation is conditionally approved. Complete verification sign-off remains open. See [coverage deferral](docs/structural_coverage_limitation.md) and [sign-off](docs/verification_signoff.md).

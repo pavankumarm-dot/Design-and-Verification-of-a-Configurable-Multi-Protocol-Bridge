@@ -1,0 +1,5 @@
+"Metric","BaselineDbCount","ClosureDbCount","BaselinePct","FinalPct","NewItems","RawDenominator","AdjustedDenominator","Status"
+"statement","28","1",,,,,,"Unavailable: native reporting blocked"
+"branch","28","1",,,,,,"Unavailable: native reporting blocked"
+"condition","28","1",,,,,,"Unavailable: native reporting blocked"
+"toggle","28","1",,,,,,"Unavailable: native reporting blocked"

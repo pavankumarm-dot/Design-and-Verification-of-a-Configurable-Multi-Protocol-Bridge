@@ -1,0 +1,56 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 11:39:06 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/stage4/xsim_script.tcl
+# xsim {stage4} -testplusarg CASE=exhaustive -testplusarg SEED=1 -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+MODE_RESULT,0,256,256,3011,3019,771838,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,1,256,256,2671,2679,684798,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,2,256,256,7891,7899,2021118,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,3,256,256,5791,5799,1483518,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,4,256,256,7391,7399,1893118,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+MODE_RESULT,5,256,256,5631,5639,1442558,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+OCCUPANCY,003,1
+ACCOUNT,1536,1536,1536,0,0,1536,1536,0,0,0,0,0,0,0,0
+INTEGRATION_RESULT exhaustive seed=1 checks=12891 failures=0 delivered=1536
+DEADLINE_REPORT enabled=842653 created=1536 completed=1536 cancelled=0 expired=0 outstanding=0 failures=0
+RULE_REPORT,R_RESET,842653,6,0
+RULE_REPORT,R_ROUTE,842653,1536,0
+RULE_REPORT,R_FIFO_RANGE,842653,842653,0
+RULE_REPORT,R_FIFO_FLAGS,842653,842653,0
+RULE_REPORT,R_FIFO_EMPTY_POP,842653,1536,0
+RULE_REPORT,R_FIFO_EVENTS,842653,3078,0
+RULE_REPORT,R_FIFO_UPDATE,842653,842652,0
+RULE_REPORT,R_FIFO_POINTERS,842653,842652,0
+RULE_REPORT,R_LOCK,842653,833060,0
+RULE_REPORT,R_CONFIG_STABLE,842653,0,0
+RULE_REPORT,R_CONFIG_DECODE,842653,36,0
+RULE_REPORT,R_CTRL,842653,36,0
+RULE_REPORT,R_STATUS,842653,841061,0
+RULE_REPORT,R_STATE,842653,842653,0
+RULE_REPORT,R_STICKY,842653,842652,0
+RULE_REPORT,R_UART_IDLE,842653,760733,0
+RULE_REPORT,R_UART_START,842653,512,0
+RULE_REPORT,R_UART_RX,842653,512,0
+RULE_REPORT,R_SPI_ALIGN,842653,1024,0
+RULE_REPORT,R_SPI_EDGES,842653,512,0
+RULE_REPORT,R_SPI_RX,842653,0,0
+RULE_REPORT,R_I2C_SIGNAL,842653,1024,0
+RULE_REPORT,R_I2C_GATE,842653,547105,0
+RULE_REPORT,R_I2C_NACK,842653,0,0
+RULE_REPORT,R_KNOWN,842653,842653,0
+RULE_REPORT,R_NATIVE_ONEHOT,842653,1536,0
+RULE_REPORT,R_NATIVE_INVALID,842653,0,0
+RULE_REPORT,R_NATIVE_UART,842653,512,0
+$finish called at time : 8426592 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/integration/common/bridge_scenarios.svh" Line 435
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 11:39:12 2026...
+EXIT_CODE=0

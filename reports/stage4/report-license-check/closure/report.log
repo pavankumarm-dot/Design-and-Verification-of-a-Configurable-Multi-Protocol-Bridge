@@ -1,0 +1,6 @@
+
+ERROR: The Vivado Simulator license tier, BASIC, does not meet the requirement to run xcrg (code coverage report generator tool.) Please upgrade to a PRO license. See the Vivado Licensing page for tier details and how to get the right license.
+
+Could not obtain the necessary license for Simulator.
+
+EXIT_CODE=0

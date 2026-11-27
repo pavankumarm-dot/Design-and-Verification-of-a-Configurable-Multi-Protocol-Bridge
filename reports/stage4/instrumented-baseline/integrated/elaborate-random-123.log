@@ -1,0 +1,25 @@
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: P:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe work.tb_bridge_integrated -s cov_random_123 -cc_type sbct 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.config_register
+Compiling module work.fifo_default
+Compiling module work.protocol_router
+Compiling module work.bridge_controller
+Compiling module work.uart_rx
+Compiling module work.uart_tx
+Compiling module work.spi_slave
+Compiling module work.spi_master
+Compiling module work.i2c_master
+Compiling module work.i2c_slave
+Compiling module work.bridge_top
+Compiling module work.tb_bridge_integrated
+Built simulation snapshot cov_random_123
+EXIT_CODE=0

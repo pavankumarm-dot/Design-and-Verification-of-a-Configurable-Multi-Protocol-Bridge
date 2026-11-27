@@ -1,0 +1,22 @@
+Original production SVA and covergroups ran alongside the enhanced bound checker in normal legacy runs.
+legacy/seed-1 PASS
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=228736  canary cover=0  negative-control failures=0 (sink_start events=134)
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+DEADLINE_REPORT enabled=228727 created=134 completed=133 cancelled=1 expired=0 outstanding=0 failures=0
+legacy/seed-7 PASS
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=224206  canary cover=0  negative-control failures=0 (sink_start events=134)
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+DEADLINE_REPORT enabled=224197 created=134 completed=133 cancelled=1 expired=0 outstanding=0 failures=0
+legacy/negative-control PASS
+all groups  (108 bins)  : 100.00 %
+clocks (plain code)=228736  canary cover=0  negative-control failures=134 (sink_start events=134)
+total assertion failures = 0
+vacuous assertions = 0 (each counts against the verdict)
+TEST PASSED: 133 transactions, 0 scoreboard problems, 0 assertion failures
+DEADLINE_REPORT enabled=228727 created=134 completed=133 cancelled=1 expired=0 outstanding=0 failures=0

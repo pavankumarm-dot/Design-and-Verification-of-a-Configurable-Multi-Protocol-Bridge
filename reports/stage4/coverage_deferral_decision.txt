@@ -1,0 +1,6 @@
+﻿Stage 4: PARTIAL — functional and assertion verification passed; structural coverage reporting deferred due to license restriction.
+Synthesis preparation: conditionally approved, with the structural coverage limitation explicitly documented.
+The user accepted the reporting deferral during Stage 4 closeout. Complete verification sign-off and the structural coverage issue remain open.
+Verified 29 native databases (28 baseline and one closure), 1462678 bytes total. Per-file sizes and SHA-256 hashes match the original Stage 4 inventory. All remain ignored under build/stage4.
+XCRG requires PRO on this installation. Cross-version and cross-installation compatibility are unverified. Structural percentages and uncovered counts remain unavailable.
+No regression rerun, license change, staging, commit, push, FPGA part selection, Stage 5 execution or synthesis occurred.

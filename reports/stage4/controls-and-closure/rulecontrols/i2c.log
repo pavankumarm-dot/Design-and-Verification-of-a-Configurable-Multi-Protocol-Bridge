@@ -1,0 +1,45 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 11:28:19 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/stage4/xsim_script.tcl
+# xsim {stage4} -testplusarg TRIAL=i2c -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+ASSERT_FAIL R_I2C_NACK time=35000
+CONTROL_END i2c
+RULE_REPORT,R_RESET,1,3,0
+RULE_REPORT,R_ROUTE,1,0,0
+RULE_REPORT,R_FIFO_RANGE,1,1,0
+RULE_REPORT,R_FIFO_FLAGS,1,1,0
+RULE_REPORT,R_FIFO_EMPTY_POP,1,0,0
+RULE_REPORT,R_FIFO_EVENTS,1,0,0
+RULE_REPORT,R_FIFO_UPDATE,1,0,0
+RULE_REPORT,R_FIFO_POINTERS,1,0,0
+RULE_REPORT,R_LOCK,1,0,0
+RULE_REPORT,R_CONFIG_STABLE,1,0,0
+RULE_REPORT,R_CONFIG_DECODE,1,0,0
+RULE_REPORT,R_CTRL,1,0,0
+RULE_REPORT,R_STATUS,1,0,0
+RULE_REPORT,R_STATE,1,1,0
+RULE_REPORT,R_STICKY,1,0,0
+RULE_REPORT,R_UART_IDLE,1,1,0
+RULE_REPORT,R_UART_START,1,0,0
+RULE_REPORT,R_UART_RX,1,0,0
+RULE_REPORT,R_SPI_ALIGN,1,0,0
+RULE_REPORT,R_SPI_EDGES,1,0,0
+RULE_REPORT,R_SPI_RX,1,0,0
+RULE_REPORT,R_I2C_SIGNAL,1,0,0
+RULE_REPORT,R_I2C_GATE,1,1,0
+RULE_REPORT,R_I2C_NACK,1,1,1
+RULE_REPORT,R_KNOWN,1,1,0
+$finish called at time : 40 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_invariant_checker.sv" Line 59
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 11:28:20 2026...
+EXIT_CODE=0

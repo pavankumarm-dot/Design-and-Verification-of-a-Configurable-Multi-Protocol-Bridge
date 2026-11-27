@@ -1,0 +1,50 @@
+Enhanced integrated checked the complete original Stage 3 matrix with matching detailed functional scenario markers.
+16 scenarios, 36518 functional checks, 3472 deliveries.
+integrated/smoke-1 PASS
+INTEGRATION_RESULT smoke seed=1 checks=185 failures=0 delivered=12
+DEADLINE_REPORT enabled=6687 created=12 completed=12 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/exhaustive-1 PASS
+INTEGRATION_RESULT exhaustive seed=1 checks=12891 failures=0 delivered=1536
+DEADLINE_REPORT enabled=842653 created=1536 completed=1536 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/matrix-1 PASS
+INTEGRATION_RESULT matrix seed=1 checks=989 failures=0 delivered=48
+DEADLINE_REPORT enabled=27876 created=48 completed=48 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/burst-1 PASS
+INTEGRATION_RESULT burst seed=1 checks=3295 failures=0 delivered=432
+DEADLINE_REPORT enabled=230232 created=432 completed=432 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/fifo-1 PASS
+INTEGRATION_RESULT fifo seed=1 checks=1284 failures=0 delivered=134
+DEADLINE_REPORT enabled=4189912 created=134 completed=134 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/modes-1 PASS
+INTEGRATION_RESULT modes seed=1 checks=1977 failures=0 delivered=73
+DEADLINE_REPORT enabled=47964 created=73 completed=73 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/arbitration-1 PASS
+INTEGRATION_RESULT arbitration seed=1 checks=165 failures=0 delivered=5
+DEADLINE_REPORT enabled=6600 created=5 completed=5 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/errors-1 PASS
+INTEGRATION_RESULT errors seed=1 checks=202 failures=0 delivered=5
+DEADLINE_REPORT enabled=5410 created=7 completed=7 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/reset-1 PASS
+INTEGRATION_RESULT reset seed=1 checks=308 failures=0 delivered=11
+DEADLINE_REPORT enabled=5312 created=16 completed=11 cancelled=5 expired=0 outstanding=0 failures=0
+integrated/maximum-1 PASS
+INTEGRATION_RESULT maximum seed=1 checks=141 failures=0 delivered=6
+DEADLINE_REPORT enabled=15401929 created=6 completed=6 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/random-1 PASS
+INTEGRATION_RESULT random seed=1 checks=2653 failures=0 delivered=200
+DEADLINE_REPORT enabled=107202 created=200 completed=200 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/random-7 PASS
+INTEGRATION_RESULT random seed=7 checks=2656 failures=0 delivered=200
+DEADLINE_REPORT enabled=111551 created=200 completed=200 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/random-42 PASS
+INTEGRATION_RESULT random seed=42 checks=2531 failures=0 delivered=200
+DEADLINE_REPORT enabled=93100 created=200 completed=200 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/random-123 PASS
+INTEGRATION_RESULT random seed=123 checks=2700 failures=0 delivered=200
+DEADLINE_REPORT enabled=126586 created=200 completed=200 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/random-2026 PASS
+INTEGRATION_RESULT random seed=2026 checks=2676 failures=0 delivered=200
+DEADLINE_REPORT enabled=120683 created=200 completed=200 cancelled=0 expired=0 outstanding=0 failures=0
+integrated/performance-1 PASS
+INTEGRATION_RESULT performance seed=1 checks=1865 failures=0 delivered=210
+DEADLINE_REPORT enabled=110178 created=210 completed=210 cancelled=0 expired=0 outstanding=0 failures=0

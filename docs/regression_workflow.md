@@ -31,3 +31,13 @@ For project-creation automation, check for PROJECT_PATH and the requested PROJEC
 For Stage 2 use run_xsim.cmd -Configuration Modular. The negative control expects one deliberate diagnostic per reported sink start and continues to enforce zero production failures. The Stage 1 equivalence command applies to commit f0a048c. Use scripts/check_original_sources.ps1 for source protection on Stage 2. See [unit workflow](stage2_unit_verification.md).
 
 Stage 3 uses .\scripts\run_integration_tests.cmd -Tests all. Select a subset or seed array directly from PowerShell, for example & .\scripts\run_integration_tests.ps1 -Tests random -Seeds 42. Use -Tests maximum for long completion tests and -Waves for representative short captures. Logs, waveform artifacts and verdict.json are isolated under build/stage3. See [Stage 3 verification](stage3_integrated_verification.md).
+
+Stage 4 commands from PowerShell:
+
+    .\scripts\run_full_verification.cmd -Suite smoke
+    & .\scripts\run_full_verification.ps1 -Suite integrated,legacy,controls,rulecontrols,fixed,closure -Coverage
+    & .\scripts\run_full_verification.ps1 -Suite integrated,legacy,unit -Checker Original -Coverage
+    .\scripts\run_full_verification.cmd -Suite closure -Coverage -ReportCoverage
+    .\scripts\test_assertion_log_checker.ps1
+
+Select a seed array with -Seeds and a tool wall-clock limit with -TimeoutSeconds. Runs use fresh build/stage4 directories and local simulation Tcl. -ReportCoverage additionally requires a usable report and fails on the installed BASIC license even when instrumentation and functional checks pass.

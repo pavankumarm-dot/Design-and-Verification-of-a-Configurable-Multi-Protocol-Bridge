@@ -1,0 +1,9 @@
+# Enhanced assertion architecture
+
+Explicit runner source selection adds three verification-only files. bridge_completion_checker tracks one transaction per bridge and captures route, deadline, optional alignment, and prior origin. bridge_invariant_checker compares sampled outputs against prior-state predictions for FIFO count/pointers, configuration, sticky errors, controller state, and protocol controls. bridge_assertions_vivado binds both to bridge_top and adds three concurrent SVA properties. Binding was exercised in the executable capability probe.
+
+The invariant library separates reset, router/controller, FIFO, configuration, sticky, UART, SPI, I2C, and known-state rules. The original inventory maps all twelve requirements. Pin-level start/stop, received payload, open drain and phase-dependent protocol checks continue in the independent Stage 2 and Stage 3 monitors. Storage words are inspected only by valid FIFO consumers. The bound I2C model assumes pulled-up, unstretched SCL and observes SDA at the DUT pin.
+
+The maximum and integrated selections use the enhanced checker on the committed integrated bench. The legacy selection optionally adds the enhanced bind alongside the unchanged original module. The fixed selection separately binds the unmodified original checker into the long-duration scenario and reports that checker's actual A6 failure counter. No two modules share a name.
+
+The enhanced configuration-lock selection uses a generated local testbench with an added drain after the 48 original checks. The inherited unit intentionally ends at full FIFO, so attaching mandatory completion accounting to the unaltered stop point correctly reports an outstanding obligation. No committed unit code changes. The enhanced integrated selection uses the Stage 3 elaboration option -debug typical; the burst replay reproduced the original pseudo-random bitmaps with that option.

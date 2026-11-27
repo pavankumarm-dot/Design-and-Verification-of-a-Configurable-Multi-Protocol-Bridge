@@ -1,0 +1,301 @@
+Stage 4: PARTIAL — functional and assertion verification passed; structural coverage reporting deferred due to license restriction.
+Blocking condition: installed Vivado Simulator BASIC license rejects xcrg native coverage reports. The launcher returns exit 0 after emitting the license error. The Stage 4 report gate correctly returns a nonzero verdict.
+Working branch: vivado-migration, starting and final HEAD 445141a9a43569723fac3c46be0d733d40951543. main and origin/main remain 00fda40e2ed46513d2e6a24807742ac4578cd5f4.
+Vivado XSim 2026.1 (64-bit), SW Build 6511674.
+Integrity: 12/12 original root source hashes and 11/11 modular RTL hashes match. Historical Stage 0-3 report trees unchanged. Original assertions.sv unchanged. Three requested EOF-only cleanups applied.
+Original regression: Stage 2 nine benches and 3537 checks; Stage 3 16 scenarios and 36518 checks with 3472 deliveries, 1536 exhaustive and 1000 random; legacy seeds 1 and 7 at 133/133, 12 exercised production assertions, 108/108 bins, NEG_CTRL 134/134. Legacy parser 17/17 and integrated parser 10/10.
+Enhanced regression: same Stage 3 scenario records, 16 scenarios, 36518 checks and 3472 deliveries. Both enhanced legacy seeds and original negative control passed. All 1731 Stage 3 bins preserved. The enhanced-only drained lock unit passed its original 48 checks.
+Enhanced assertions: 25 procedural rules, 3 native concurrent properties, and one procedural deadline tracker. All 28 rule IDs saw meaningful suite-wide activation. Across 20 enhanced DUT runs: 3891 created, 3883 completed, eight reset-cancelled, zero expired, zero unresolved and zero unexpected failures.
+Deadlines: UART 10D+2; SPI 18D+A+2; accepted I2C address 80D+2; I2C address NACK 44D+2. All six maximum routes matched exact observation windows.
+Isolated legal maximum UART->SPI: original A6 failed once at clock 20000, independent decoder delivered a0, enhanced deadline matched 1179632 clocks. Synthetic controls: 18/18, including 16 exactly identified injected faults and two positive tests.
+Capability probes: bind, native implication, sampled-value operators, local property capture and action blocks executed. Cover action ignored; runtime variable cycle delay rejected.
+Structural instrumentation: 28 original-suite native databases plus one independent closure database with 69 passing UART RX/SPI slave checks. Metrics requested s,b,c,t. Item counts, raw/adjusted percentages, native merge and item-level closure not established. No exclusions applied.
+Automation: 14/14 new parser fixtures; actual missing report correctly rejected despite xcrg exit code zero.
+New RTL defects: none reproduced. Preserved development evidence includes an assertion-log ID regex problem, snapshot coverage naming/reuse, an intentionally undrained historical unit, early host timeout, and an incidental burst bitmap mismatch under differing XSim elaboration options. Matching -debug typical reproduced the historical bitmaps.
+Synthesis preparation: conditionally approved, with the structural coverage limitation explicitly documented. Complete verification sign-off remains open. The manifest verifies all 29 native databases against their prior sizes and SHA-256 hashes. No synthesis, implementation, timing closure, pin assignment, permanent target selection, or Stage 5 work performed.
+No commit, push or staging performed.
+
+Final Git-visible files:
+## vivado-migration...origin/vivado-migration
+ M README.md
+ M docs/design_issue_register.md
+ M docs/integrated_test_plan.md
+ M docs/regression_workflow.md
+ M scripts/check_integration_log.ps1
+ M scripts/run_integration_tests.cmd
+?? docs/assertion_activation_and_vacuity.md
+?? docs/assertion_inventory.md
+?? docs/assertion_negative_controls.md
+?? docs/configuration_aware_completion_checker.md
+?? docs/coverage_gap_analysis.md
+?? docs/enhanced_assertion_architecture.md
+?? docs/rtl_code_coverage_methodology.md
+?? docs/stage4_advanced_verification.md
+?? docs/structural_coverage_limitation.md
+?? docs/verification_signoff.md
+?? reports/stage4/assertion_activation_results.csv
+?? reports/stage4/assertion_activation_summary.txt
+?? reports/stage4/assertion_capability_probe.txt
+?? reports/stage4/assertion_inventory.csv
+?? reports/stage4/assertion_negative_control_results.csv
+?? reports/stage4/assertion_negative_control_summary.txt
+?? reports/stage4/baseline/integrated-verdict.json
+?? reports/stage4/baseline/integrated_parser.txt
+?? reports/stage4/baseline/legacy-verdict.json
+?? reports/stage4/baseline/legacy_parser.txt
+?? reports/stage4/baseline/starting/integrated/arbitration-1.log
+?? reports/stage4/baseline/starting/integrated/burst-1.log
+?? reports/stage4/baseline/starting/integrated/compile.log
+?? reports/stage4/baseline/starting/integrated/elaborate.log
+?? reports/stage4/baseline/starting/integrated/errors-1.log
+?? reports/stage4/baseline/starting/integrated/exhaustive-1.log
+?? reports/stage4/baseline/starting/integrated/fifo-1.log
+?? reports/stage4/baseline/starting/integrated/manifest.log
+?? reports/stage4/baseline/starting/integrated/matrix-1.log
+?? reports/stage4/baseline/starting/integrated/maximum-1.log
+?? reports/stage4/baseline/starting/integrated/modes-1.log
+?? reports/stage4/baseline/starting/integrated/performance-1.log
+?? reports/stage4/baseline/starting/integrated/random-1.log
+?? reports/stage4/baseline/starting/integrated/random-123.log
+?? reports/stage4/baseline/starting/integrated/random-2026.log
+?? reports/stage4/baseline/starting/integrated/random-42.log
+?? reports/stage4/baseline/starting/integrated/random-7.log
+?? reports/stage4/baseline/starting/integrated/reset-1.log
+?? reports/stage4/baseline/starting/integrated/smoke-1.log
+?? reports/stage4/baseline/starting/legacy/negative-control.log
+?? reports/stage4/baseline/starting/legacy/rtl-compile.log
+?? reports/stage4/baseline/starting/legacy/rtl-elaborate.log
+?? reports/stage4/baseline/starting/legacy/rtl-manifest.log
+?? reports/stage4/baseline/starting/legacy/seed-1.log
+?? reports/stage4/baseline/starting/legacy/seed-7.log
+?? reports/stage4/baseline/starting/legacy/tb-compile.log
+?? reports/stage4/baseline/starting/legacy/tb-elaborate.log
+?? reports/stage4/baseline/starting/unit/config_lock/compile.log
+?? reports/stage4/baseline/starting/unit/config_lock/elaborate.log
+?? reports/stage4/baseline/starting/unit/config_lock/simulate.log
+?? reports/stage4/baseline/starting/unit/config_register/compile.log
+?? reports/stage4/baseline/starting/unit/config_register/elaborate.log
+?? reports/stage4/baseline/starting/unit/config_register/simulate.log
+?? reports/stage4/baseline/starting/unit/fifo/compile.log
+?? reports/stage4/baseline/starting/unit/fifo/elaborate.log
+?? reports/stage4/baseline/starting/unit/fifo/simulate.log
+?? reports/stage4/baseline/starting/unit/i2c_master/compile.log
+?? reports/stage4/baseline/starting/unit/i2c_master/elaborate.log
+?? reports/stage4/baseline/starting/unit/i2c_master/simulate.log
+?? reports/stage4/baseline/starting/unit/i2c_slave/compile.log
+?? reports/stage4/baseline/starting/unit/i2c_slave/elaborate.log
+?? reports/stage4/baseline/starting/unit/i2c_slave/simulate.log
+?? reports/stage4/baseline/starting/unit/rtl-manifest.log
+?? reports/stage4/baseline/starting/unit/spi_master/compile.log
+?? reports/stage4/baseline/starting/unit/spi_master/elaborate.log
+?? reports/stage4/baseline/starting/unit/spi_master/simulate.log
+?? reports/stage4/baseline/starting/unit/spi_slave/compile.log
+?? reports/stage4/baseline/starting/unit/spi_slave/elaborate.log
+?? reports/stage4/baseline/starting/unit/spi_slave/simulate.log
+?? reports/stage4/baseline/starting/unit/uart_rx/compile.log
+?? reports/stage4/baseline/starting/unit/uart_rx/elaborate.log
+?? reports/stage4/baseline/starting/unit/uart_rx/simulate.log
+?? reports/stage4/baseline/starting/unit/uart_tx/compile.log
+?? reports/stage4/baseline/starting/unit/uart_tx/elaborate.log
+?? reports/stage4/baseline/starting/unit/uart_tx/simulate.log
+?? reports/stage4/baseline/unit-verdict.json
+?? reports/stage4/baseline_code_coverage.csv
+?? reports/stage4/baseline_code_coverage_summary.txt
+?? reports/stage4/baseline_regression_summary.txt
+?? reports/stage4/code_coverage_capability_probe.txt
+?? reports/stage4/controls-and-closure/closure/closure.log
+?? reports/stage4/controls-and-closure/closure/compile.log
+?? reports/stage4/controls-and-closure/closure/elaborate-closure.log
+?? reports/stage4/controls-and-closure/controls/compile.log
+?? reports/stage4/controls-and-closure/controls/duplicate.log
+?? reports/stage4/controls-and-closure/controls/elaborate.log
+?? reports/stage4/controls-and-closure/controls/late.log
+?? reports/stage4/controls-and-closure/controls/missing.log
+?? reports/stage4/controls-and-closure/controls/overlap.log
+?? reports/stage4/controls-and-closure/controls/positive.log
+?? reports/stage4/controls-and-closure/controls/wrong.log
+?? reports/stage4/controls-and-closure/fixed/compile.log
+?? reports/stage4/controls-and-closure/fixed/elaborate-maximum-1.log
+?? reports/stage4/controls-and-closure/fixed/maximum-1.log
+?? reports/stage4/controls-and-closure/manifest.log
+?? reports/stage4/controls-and-closure/rulecontrols/compile.log
+?? reports/stage4/controls-and-closure/rulecontrols/elaborate.log
+?? reports/stage4/controls-and-closure/rulecontrols/flags.log
+?? reports/stage4/controls-and-closure/rulecontrols/i2c.log
+?? reports/stage4/controls-and-closure/rulecontrols/multiple.log
+?? reports/stage4/controls-and-closure/rulecontrols/mutation.log
+?? reports/stage4/controls-and-closure/rulecontrols/occupancy.log
+?? reports/stage4/controls-and-closure/rulecontrols/positive.log
+?? reports/stage4/controls-and-closure/rulecontrols/range.log
+?? reports/stage4/controls-and-closure/rulecontrols/route.log
+?? reports/stage4/controls-and-closure/rulecontrols/spi.log
+?? reports/stage4/controls-and-closure/rulecontrols/sticky.log
+?? reports/stage4/controls-and-closure/rulecontrols/uart.log
+?? reports/stage4/controls-and-closure/rulecontrols/unknown.log
+?? reports/stage4/controls-and-closure/verdict.json
+?? reports/stage4/coverage_before_after.csv
+?? reports/stage4/coverage_closure_summary.txt
+?? reports/stage4/coverage_database_manifest.csv
+?? reports/stage4/coverage_deferral_decision.txt
+?? reports/stage4/coverage_exclusions.csv
+?? reports/stage4/coverage_gap_analysis.csv
+?? reports/stage4/deadline_checker_results.csv
+?? reports/stage4/deadline_checker_summary.txt
+?? reports/stage4/deadline_derivation.txt
+?? reports/stage4/development-diagnostics/README.txt
+?? reports/stage4/development-diagnostics/aborted-six-mode-fixed-probe.log
+?? reports/stage4/development-diagnostics/burst-matched-debug.log
+?? reports/stage4/development-diagnostics/burst-without-debug-typical.log
+?? reports/stage4/development-diagnostics/initial-activation-parser.log
+?? reports/stage4/development-diagnostics/shared-snapshot-verdict.json
+?? reports/stage4/development-diagnostics/unresolved-unit.log
+?? reports/stage4/enhanced-lock/compile.log
+?? reports/stage4/enhanced-lock/config_lock.log
+?? reports/stage4/enhanced-lock/elaborate.log
+?? reports/stage4/enhanced-lock/verdict.json
+?? reports/stage4/enhanced/integrated/arbitration-1.log
+?? reports/stage4/enhanced/integrated/burst-1.log
+?? reports/stage4/enhanced/integrated/compile.log
+?? reports/stage4/enhanced/integrated/elaborate.log
+?? reports/stage4/enhanced/integrated/errors-1.log
+?? reports/stage4/enhanced/integrated/exhaustive-1.log
+?? reports/stage4/enhanced/integrated/fifo-1.log
+?? reports/stage4/enhanced/integrated/matrix-1.log
+?? reports/stage4/enhanced/integrated/maximum-1.log
+?? reports/stage4/enhanced/integrated/modes-1.log
+?? reports/stage4/enhanced/integrated/performance-1.log
+?? reports/stage4/enhanced/integrated/random-1.log
+?? reports/stage4/enhanced/integrated/random-123.log
+?? reports/stage4/enhanced/integrated/random-2026.log
+?? reports/stage4/enhanced/integrated/random-42.log
+?? reports/stage4/enhanced/integrated/random-7.log
+?? reports/stage4/enhanced/integrated/reset-1.log
+?? reports/stage4/enhanced/integrated/smoke-1.log
+?? reports/stage4/enhanced/legacy/compile.log
+?? reports/stage4/enhanced/legacy/elaborate.log
+?? reports/stage4/enhanced/legacy/negative-control.log
+?? reports/stage4/enhanced/legacy/seed-1.log
+?? reports/stage4/enhanced/legacy/seed-7.log
+?? reports/stage4/enhanced/manifest.log
+?? reports/stage4/enhanced/verdict.json
+?? reports/stage4/enhanced_integrated_regression_summary.txt
+?? reports/stage4/enhanced_legacy_regression_summary.txt
+?? reports/stage4/final_code_coverage.csv
+?? reports/stage4/final_code_coverage_summary.txt
+?? reports/stage4/functional_coverage_summary.txt
+?? reports/stage4/instrumented-baseline/config_lock/compile.log
+?? reports/stage4/instrumented-baseline/config_lock/config_lock.log
+?? reports/stage4/instrumented-baseline/config_lock/elaborate-config_lock.log
+?? reports/stage4/instrumented-baseline/config_register/compile.log
+?? reports/stage4/instrumented-baseline/config_register/config_register.log
+?? reports/stage4/instrumented-baseline/config_register/elaborate-config_register.log
+?? reports/stage4/instrumented-baseline/fifo/compile.log
+?? reports/stage4/instrumented-baseline/fifo/elaborate-fifo.log
+?? reports/stage4/instrumented-baseline/fifo/fifo.log
+?? reports/stage4/instrumented-baseline/i2c_master/compile.log
+?? reports/stage4/instrumented-baseline/i2c_master/elaborate-i2c_master.log
+?? reports/stage4/instrumented-baseline/i2c_master/i2c_master.log
+?? reports/stage4/instrumented-baseline/i2c_slave/compile.log
+?? reports/stage4/instrumented-baseline/i2c_slave/elaborate-i2c_slave.log
+?? reports/stage4/instrumented-baseline/i2c_slave/i2c_slave.log
+?? reports/stage4/instrumented-baseline/integrated/arbitration-1.log
+?? reports/stage4/instrumented-baseline/integrated/burst-1.log
+?? reports/stage4/instrumented-baseline/integrated/compile.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-arbitration-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-burst-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-errors-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-exhaustive-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-fifo-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-matrix-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-maximum-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-modes-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-performance-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-random-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-random-123.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-random-2026.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-random-42.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-random-7.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-reset-1.log
+?? reports/stage4/instrumented-baseline/integrated/elaborate-smoke-1.log
+?? reports/stage4/instrumented-baseline/integrated/errors-1.log
+?? reports/stage4/instrumented-baseline/integrated/exhaustive-1.log
+?? reports/stage4/instrumented-baseline/integrated/fifo-1.log
+?? reports/stage4/instrumented-baseline/integrated/matrix-1.log
+?? reports/stage4/instrumented-baseline/integrated/maximum-1.log
+?? reports/stage4/instrumented-baseline/integrated/modes-1.log
+?? reports/stage4/instrumented-baseline/integrated/performance-1.log
+?? reports/stage4/instrumented-baseline/integrated/random-1.log
+?? reports/stage4/instrumented-baseline/integrated/random-123.log
+?? reports/stage4/instrumented-baseline/integrated/random-2026.log
+?? reports/stage4/instrumented-baseline/integrated/random-42.log
+?? reports/stage4/instrumented-baseline/integrated/random-7.log
+?? reports/stage4/instrumented-baseline/integrated/reset-1.log
+?? reports/stage4/instrumented-baseline/integrated/smoke-1.log
+?? reports/stage4/instrumented-baseline/legacy/compile.log
+?? reports/stage4/instrumented-baseline/legacy/elaborate-negative-control.log
+?? reports/stage4/instrumented-baseline/legacy/elaborate-seed-1.log
+?? reports/stage4/instrumented-baseline/legacy/elaborate-seed-7.log
+?? reports/stage4/instrumented-baseline/legacy/negative-control.log
+?? reports/stage4/instrumented-baseline/legacy/seed-1.log
+?? reports/stage4/instrumented-baseline/legacy/seed-7.log
+?? reports/stage4/instrumented-baseline/manifest.log
+?? reports/stage4/instrumented-baseline/spi_master/compile.log
+?? reports/stage4/instrumented-baseline/spi_master/elaborate-spi_master.log
+?? reports/stage4/instrumented-baseline/spi_master/spi_master.log
+?? reports/stage4/instrumented-baseline/spi_slave/compile.log
+?? reports/stage4/instrumented-baseline/spi_slave/elaborate-spi_slave.log
+?? reports/stage4/instrumented-baseline/spi_slave/spi_slave.log
+?? reports/stage4/instrumented-baseline/uart_rx/compile.log
+?? reports/stage4/instrumented-baseline/uart_rx/elaborate-uart_rx.log
+?? reports/stage4/instrumented-baseline/uart_rx/uart_rx.log
+?? reports/stage4/instrumented-baseline/uart_tx/compile.log
+?? reports/stage4/instrumented-baseline/uart_tx/elaborate-uart_tx.log
+?? reports/stage4/instrumented-baseline/uart_tx/uart_tx.log
+?? reports/stage4/instrumented-baseline/verdict.json
+?? reports/stage4/module_coverage_breakdown.csv
+?? reports/stage4/probes/compile.log
+?? reports/stage4/probes/coverage.log
+?? reports/stage4/probes/dynamic/compile.log
+?? reports/stage4/probes/elaborate.log
+?? reports/stage4/probes/local/compile.log
+?? reports/stage4/probes/local/elaborate.log
+?? reports/stage4/probes/local/simulate.log
+?? reports/stage4/probes/simulate.log
+?? reports/stage4/regression_verdict.json
+?? reports/stage4/report-license-check/closure/closure.log
+?? reports/stage4/report-license-check/closure/compile.log
+?? reports/stage4/report-license-check/closure/elaborate-closure.log
+?? reports/stage4/report-license-check/closure/report.log
+?? reports/stage4/report-license-check/manifest.log
+?? reports/stage4/report-license-check/verdict.json
+?? reports/stage4/runner_negative_control_summary.txt
+?? reports/stage4/source_integrity.txt
+?? reports/stage4/stage4_summary.txt
+?? reports/stage4/starting_state.txt
+?? reports/stage4/verification_signoff.txt
+?? reports/stage4/xcrg-help.txt
+?? reports/stage4/xelab-help.txt
+?? reports/stage4/xsim-help.txt
+?? scripts/check_assertion_log.ps1
+?? scripts/run_full_verification.cmd
+?? scripts/run_full_verification.ps1
+?? scripts/test_assertion_log_checker.ps1
+?? verification/vivado/assertions/bridge_assertions_vivado.sv
+?? verification/vivado/assertions/bridge_completion_checker.sv
+?? verification/vivado/assertions/bridge_invariant_checker.sv
+?? verification/vivado/assertions/legacy_deadline_probe.sv
+?? verification/vivado/assertions/tb_completion_checker.sv
+?? verification/vivado/assertions/tb_dynamic_sva.sv
+?? verification/vivado/assertions/tb_invariant_checker.sv
+?? verification/vivado/assertions/tb_local_sva.sv
+?? verification/vivado/assertions/tb_stage4_closure.sv
+?? verification/vivado/assertions/tb_stage4_probe.sv
+
+Tracked diff summary:
+ README.md                         |  2 ++
+ docs/design_issue_register.md     |  2 ++
+ docs/integrated_test_plan.md      |  1 -
+ docs/regression_workflow.md       | 10 ++++++++++
+ scripts/check_integration_log.ps1 |  1 -
+ scripts/run_integration_tests.cmd |  1 -
+ 6 files changed, 14 insertions(+), 3 deletions(-)

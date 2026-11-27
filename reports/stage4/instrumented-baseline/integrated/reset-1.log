@@ -1,0 +1,27 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 11:28:20 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/cov_reset_1/xsim_script.tcl
+# xsim {cov_reset_1} -testplusarg CASE=reset -testplusarg SEED=1 -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+MODE_RESULT,0,11,8,3013,3013,33143,00000000000c0000000000de0000000000000000000000000000000000000000
+MODE_RESULT,1,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,2,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,3,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,4,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+MODE_RESULT,5,0,0,0,0,0,0000000000000000000000000000000000000000000000000000000000000000
+OCCUPANCY,1ff,8
+ACCOUNT,33,30,29,0,0,11,11,0,0,18,0,0,0,3,1
+INTEGRATION_RESULT reset seed=1 checks=308 failures=0 delivered=11
+$finish called at time : 53732 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/integration/common/bridge_scenarios.svh" Line 435
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 11:28:22 2026...
+EXIT_CODE=0

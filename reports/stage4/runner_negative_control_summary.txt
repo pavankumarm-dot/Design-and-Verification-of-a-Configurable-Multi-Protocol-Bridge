@@ -1,0 +1,14 @@
+PASS valid completion accounting
+PASS specific expected negative control
+PASS rejected unexpected failure
+PASS rejected missing expected failure
+PASS rejected wrong property
+PASS rejected missing terminal marker
+PASS rejected unresolved obligation
+PASS rejected inconsistent counters
+PASS rejected timeout
+PASS rejected partial activation records
+PASS rejected missing coverage database
+PASS rejected empty coverage database
+PASS rejected missing native report
+PASS rejected malformed native report

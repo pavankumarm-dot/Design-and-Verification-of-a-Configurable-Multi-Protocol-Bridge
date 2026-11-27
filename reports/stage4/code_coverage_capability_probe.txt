@@ -1,0 +1,10 @@
+Installed xelab advertises -cc_type sbct for statement, branch, condition, toggle.
+A branch/condition/toggle probe compiled, elaborated and simulated. Nonempty native file: build/stage4/probe/xsim.codeCov/probe/xsim.CCInfo (2391 bytes).
+xcrg advertised text/HTML and merge options, then rejected the BASIC license, requires PRO, and returned zero.
+No standalone expression or FSM metric was advertised. Report integrity, exclusions, merging and instrumented item identities cannot be validated on this installation.
+
+ERROR: The Vivado Simulator license tier, BASIC, does not meet the requirement to run xcrg (code coverage report generator tool.) Please upgrade to a PRO license. See the Vivado Licensing page for tier details and how to get the right license.
+
+Could not obtain the necessary license for Simulator.
+
+EXIT_CODE=0

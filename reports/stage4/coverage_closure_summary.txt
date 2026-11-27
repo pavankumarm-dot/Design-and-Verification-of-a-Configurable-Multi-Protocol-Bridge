@@ -1,0 +1,5 @@
+Targeted UART RX and SPI slave closure: 69 passing external-stimulus checks.
+UNIT_RESULT tb_stage4_closure checks=69 failures=0
+EXIT_CODE=0
+Native structural file: P:\INTERNSHIP_PROJECT\build\stage4\run-52eadbcdb1cf4549ae0f51adf7387dc3\closure\xsim.codeCov\cov_closure\xsim.CCInfo, 13173 bytes.
+Measured before/after item deltas are unavailable. No exclusion was applied.

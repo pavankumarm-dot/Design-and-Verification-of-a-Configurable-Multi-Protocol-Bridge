@@ -1,0 +1,45 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 11:28:10 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/stage4/xsim_script.tcl
+# xsim {stage4} -testplusarg TRIAL=sticky -autoloadwcfg -tclbatch {run_simulation.tcl} -onerror quit
+Time resolution is 1 ps
+source run_simulation.tcl
+## run all
+ASSERT_FAIL R_STICKY time=45000
+CONTROL_END sticky
+RULE_REPORT,R_RESET,2,3,0
+RULE_REPORT,R_ROUTE,2,0,0
+RULE_REPORT,R_FIFO_RANGE,2,2,0
+RULE_REPORT,R_FIFO_FLAGS,2,2,0
+RULE_REPORT,R_FIFO_EMPTY_POP,2,0,0
+RULE_REPORT,R_FIFO_EVENTS,2,0,0
+RULE_REPORT,R_FIFO_UPDATE,2,1,0
+RULE_REPORT,R_FIFO_POINTERS,2,1,0
+RULE_REPORT,R_LOCK,2,1,0
+RULE_REPORT,R_CONFIG_STABLE,2,0,0
+RULE_REPORT,R_CONFIG_DECODE,2,1,0
+RULE_REPORT,R_CTRL,2,1,0
+RULE_REPORT,R_STATUS,2,0,0
+RULE_REPORT,R_STATE,2,2,0
+RULE_REPORT,R_STICKY,2,1,1
+RULE_REPORT,R_UART_IDLE,2,2,0
+RULE_REPORT,R_UART_START,2,0,0
+RULE_REPORT,R_UART_RX,2,0,0
+RULE_REPORT,R_SPI_ALIGN,2,0,0
+RULE_REPORT,R_SPI_EDGES,2,0,0
+RULE_REPORT,R_SPI_RX,2,0,0
+RULE_REPORT,R_I2C_SIGNAL,2,0,0
+RULE_REPORT,R_I2C_GATE,2,2,0
+RULE_REPORT,R_I2C_NACK,2,0,0
+RULE_REPORT,R_KNOWN,2,2,0
+$finish called at time : 50 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_invariant_checker.sv" Line 59
+## exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 11:28:12 2026...
+EXIT_CODE=0

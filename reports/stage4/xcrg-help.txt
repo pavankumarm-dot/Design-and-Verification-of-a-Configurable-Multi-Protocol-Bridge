@@ -1,0 +1,52 @@
+
+****** Vivado Simulator v2026.1
+  **** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+  **** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Xcrg executable - Functional Coverage, Code Coverage Report Generator
+ Usage : xcrg [options]
+  (All Options can be used with double dash '--' or single dash '-')
+
+  Functional and  Code Coverage Options
+  **************************************
+    -ccExclusionFile <arg>     : Specify the name of the file where code coverage exclusion specification is mentioned. 
+    -cov_db_dir <arg>          : Path where the Coverage database directory is present. Default is ./
+    -cov_db_name <arg>         : Name of the Coverage database. If unspecified all databases present in <cov_db_dir_argvalue> will be used
+    -file <arg>                : Specify file with location[s] of Functional/Code Coverage Databases to be restored.
+    -h                         : Print help message and exit
+    -help                      : Print help message and exit
+    -log <arg>                 : Specify name of file where log will be saved. Default is xcrg.log
+    -merge_db_name <arg>       : Name with which the Merged Coverage database will be saved. The merged functional coverage database will be saved under <merge_dir_argvalue>/xsim.covdb/<merge_db_name_argvalue>. Merged Code coverage database will be saved under <merge_dir_argvalue>/xsim.codeCov/<merge_db_name_argvalue>. Default is xcrg_mergedDB
+    -merge_dir <arg>           : Directory where the Merged Coverage database will be saved. The merged functional coverage database will be saved under <merge_dir_argvalue>/xsim.covdb/<merge_db_name_argvalue>. Merged Code coverage database will be saved under <merge_dir_argvalue>/xsim.codeCov/<merge_db_name_argvalue>. Default is ./
+    -nolog                     : Supress log File generation
+    -report_dir <arg>          : Directory where the Coverage report has to be saved. Default is ./xsim_coverage_report
+    -report_format <arg>       : Specify desired format of Coverage report. Supported format for Functional/Code Coverage report is html | text | all (default : html).
+    -version                   : Print the version of XCRG and exit
+
+
+  Other Code Coverage Options
+  ***************************
+    -cc_fullfile               : Show the entire file in the code coverage report. By default this is OFF for Files with more than 50000 lines and only the File's module contents are shown
+    -cc_instancescount <arg>   : Specify the maximum number of instances that will be shown in code coverage report. Default is 100
+
+
+ Example Usage - Functional Coverage: 
+     xcrg -file /path/to/covdblist
+     xcrg -file /path/to/covdblist -cov_db_name work.top
+     xcrg -cov_db_dir /path/to/covdb
+     xcrg -cov_db_dir ./covdb -report_dir rep1 -report_format html
+     xcrg -cov_db_dir ./covdb -cov_db_name work.top -report_dir rep1 -report_format html
+     xcrg -cov_db_dir m1 -cov_db_name a1 -cov_db_dir m2 -cov_db_name a2
+     xcrg -merge_db_name mcovdb1 -report_dir rep1
+     xcrg -report_format html -nolog
+     xcrg -report_format html -log xcrgOutput.log
+
+ Example Usage - Code Coverage: 
+     xcrg -cov_db_name mydb1 -cov_db_dir ./ 
+     xcrg -report_dir myreport1 -cov_db_name work.testbench -cov_db_dir ./xsim.codeCov/
+     xcrg -report_dir myreport1 -cov_db_name work.IP1 -cc_fullfile -cc_instancescount 200
+     xcrg -cov_db_dir mydir1 -cov_db_name mydb1 -cov_db_dir mydir1 -cov_db_name mydb2 -report_dir mergereport1
+     xcrg -cov_db_dir mydir1 -cov_db_name mydb1 -cov_db_name mydb2 -cov_db_name mydb3
+     xcrg -cov_db_dir mydir1 -cov_db_name mydb1 -cov_db_name mydb2 -merge_dir mergedir1 -merge_db_name mergedb1
+     xcrg -cov_db_name DB1 -cov_db_dir ./cRun1 -report_dir ./cReport1 -ccExclusionFile exclusion.txt
+

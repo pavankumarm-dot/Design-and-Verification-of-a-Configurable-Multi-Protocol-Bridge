@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/bridge_completion_checker.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_completion_checker
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_completion_checker.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_completion_checker
+EXIT_CODE=0

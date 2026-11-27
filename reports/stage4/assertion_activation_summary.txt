@@ -1,0 +1,38 @@
+25 procedural invariant IDs and 3 concurrent native SVA IDs plus the procedural completion tracker.
+Across 20 enhanced DUT runs: all 28 rule IDs activated. Zero failures, zero unresolved obligations and no suite-wide vacuous ID.
+Completion: created=3891 completed=3883 reset-cancelled=8 outstanding=0.
+Individual scenario zero-hit records remain available. Synthetic activity is not counted here.
+
+Property             Hits Failures
+--------             ---- --------
+R_RESET               199        0
+R_ROUTE             18693        0
+R_FIFO_RANGE     22278069        0
+R_FIFO_FLAGS     22278069        0
+R_FIFO_EMPTY_POP     3892        0
+R_FIFO_EVENTS        8827        0
+R_FIFO_UPDATE    22278031        0
+R_FIFO_POINTERS  22278031        0
+R_LOCK           22197709        0
+R_CONFIG_STABLE        65        0
+R_CONFIG_DECODE      6411        0
+R_CTRL               6411        0
+R_STATUS         20370454        0
+R_STATE          22278069        0
+R_STICKY         22278031        0
+R_UART_IDLE      17902056        0
+R_UART_START         1298        0
+R_UART_RX            1387        0
+R_SPI_ALIGN          2608        0
+R_SPI_EDGES          1301        0
+R_SPI_RX                7        0
+R_I2C_SIGNAL         2570        0
+R_I2C_GATE       17693517        0
+R_I2C_NACK           1576        0
+R_KNOWN          22278069        0
+R_NATIVE_ONEHOT      3891        0
+R_NATIVE_INVALID    14802        0
+R_NATIVE_UART        1298        0
+
+
+

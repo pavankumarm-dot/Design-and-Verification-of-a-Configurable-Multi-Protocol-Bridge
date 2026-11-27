@@ -1,0 +1,19 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Nov 27 09:55:19 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/probe/xsim_script.tcl
+# xsim {probe} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+IMMEDIATE_PASS
+PROBE_ASSERT passes=2 rejects=0 cover=0
+$finish called at time : 50 ns : File "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_stage4_probe.sv" Line 29
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 09:55:21 2026...
+EXIT_CODE=0

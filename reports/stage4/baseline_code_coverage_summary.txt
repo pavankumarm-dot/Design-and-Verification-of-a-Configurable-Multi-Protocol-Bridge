@@ -1,0 +1,3 @@
+28 separately elaborated native databases: 16 integrated, three legacy, nine unit.
+DUT-only item counts and native merge blocked by BASIC-versus-PRO xcrg gate.
+Unit and full bridge hierarchies remain separate. No percentages averaged.

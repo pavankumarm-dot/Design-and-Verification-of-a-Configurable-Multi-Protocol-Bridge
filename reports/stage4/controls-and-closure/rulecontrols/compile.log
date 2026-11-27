@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/bridge_invariant_checker.sv" into library work
+INFO: [VRFC 10-311] analyzing module bridge_invariant_checker
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "P:/INTERNSHIP_PROJECT/verification/vivado/assertions/tb_invariant_checker.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_invariant_checker
+EXIT_CODE=0

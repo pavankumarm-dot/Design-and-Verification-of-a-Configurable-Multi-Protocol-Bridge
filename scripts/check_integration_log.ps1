@@ -40,4 +40,3 @@ function Read-IntegrationVerdict {
     if($total -ne $a.delivered){throw 'Mode totals disagree with scoreboard'}
     [ordered]@{status='PASS';scenario=$Scenario;seed=$Seed;checks=[int]$row['checks'].Value;account=$a}
 }
-

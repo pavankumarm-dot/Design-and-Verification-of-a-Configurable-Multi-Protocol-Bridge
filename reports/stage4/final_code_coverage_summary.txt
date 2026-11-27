@@ -1,0 +1,3 @@
+Final dataset: the 28 original-suite databases plus one independently instrumented closure database. No compatible union is verified.
+No raw or exclusion-adjusted denominator is available. Statement, branch, condition, and toggle instrumentation used.
+No item-level or module-level percentages are claimed.

@@ -1,0 +1,24 @@
+The original checker failed precisely at 20000 on a legal maximum-divider SPI sink.
+Time: 6426155 ns Started: 6226155 ns Scope: /tb_bridge_integrated/dut/legacy_deadline_probe File: P:/INTERNSHIP_PROJECT/assertions.sv Line:101
+DEADLINE_SAMPLE,0,1179632,1179632
+INTEGRATION_RESULT maximum seed=1 checks=31 failures=0 delivered=1
+DEADLINE_REPORT enabled=1802245 created=1 completed=1 cancelled=0 expired=0 outstanding=0 failures=0
+LEGACY_FIXED_FAILURES=1
+The synthetic positive harness verified early/exact completion, SPI alignment, I2C address NACK and reset cancellation.
+CONTROL_END positive
+DEADLINE_REPORT enabled=2454 created=8 completed=7 cancelled=1 expired=0 outstanding=0 failures=0
+
+Six maximum-divider observations matched their exact bounds:
+
+Scenario Mode ObservedCycles DeadlineCycles Verdict
+-------- ---- -------------- -------------- -------
+maximum     0        1179632        1179632 PASS   
+maximum     1         655352         655352 PASS   
+maximum     2        5242802        5242802 PASS   
+maximum     3         655352         655352 PASS   
+maximum     4        5242802        5242802 PASS   
+maximum     5        1179632        1179632 PASS   
+
+
+
+DEADLINE_REPORT enabled=5312 created=16 completed=11 cancelled=5 expired=0 outstanding=0 failures=0

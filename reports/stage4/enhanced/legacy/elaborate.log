@@ -1,0 +1,36 @@
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: P:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe work.tb_top -s stage4 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3645] port 'rx_active' remains unconnected for this instance [P:/INTERNSHIP_PROJECT/testbench.sv:49]
+Completed static elaboration
+WARNING: [XSIM 43-4127] File "P:\INTERNSHIP_PROJECT/assertions.sv" Line 75 : The "System Verilog Cover" is not supported yet for simulation. The statement will be ignored.
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.$unit_uart_tx_sv_2249861191
+WARNING: [XSIM 43-3373] "P:\INTERNSHIP_PROJECT/test.sv" Line 9. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+Compiling package std.std
+Compiling module work.cb
+Compiling module work.bridge_if_default
+Compiling module work.config_register
+Compiling module work.fifo_default
+Compiling module work.protocol_router
+Compiling module work.bridge_controller
+Compiling module work.uart_rx
+Compiling module work.uart_tx
+Compiling module work.spi_slave
+Compiling module work.spi_master
+Compiling module work.i2c_master
+Compiling module work.i2c_slave
+Compiling module work.bridge_completion_checker
+Compiling module work.bridge_invariant_checker
+Compiling module work.bridge_native_assertions
+Compiling module work.bridge_top
+Compiling module work.bridge_sva
+Compiling module work.tb_top
+Built simulation snapshot stage4
+EXIT_CODE=0
