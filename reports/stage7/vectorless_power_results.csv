@@ -1,0 +1,6 @@
+FrequencyMHz,TimingVerdict,Total On-Chip Power (W),Dynamic (W),Device Static (W),Clocks,Slice Logic,Signals,I/O,LUT as Distributed RAM,Confidence Level
+100.0,PASS,0.080,0.010,0.070,0.002,0.001,0.001,0.006,<0.001,Low
+125.0,PASS,0.082,0.012,0.070,0.002,0.001,0.002,0.007,<0.001,Low
+140.0,PASS,0.084,0.014,0.070,0.002,0.002,0.002,0.008,<0.001,Low
+145.0,PASS,0.084,0.014,0.070,0.002,0.002,0.002,0.008,<0.001,Low
+150.0,PASS,0.085,0.015,0.070,0.002,0.002,0.002,0.008,<0.001,Low

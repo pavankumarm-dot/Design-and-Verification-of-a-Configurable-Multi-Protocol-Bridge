@@ -1,0 +1,23 @@
+Corner,PhasePs,Scope,TimePs,Check,Classification
+min,0,/tb_stage6br_timing/dut/u_is/sda_p_reg/TChk162_2526,2341275,removal,downstream reset assertion-edge diagnostic
+min,0,/tb_stage6br_timing/dut/u_is/scl_m_reg/TChk162_9650,2341278,removal,downstream reset assertion-edge diagnostic
+min,0,/tb_stage6br_timing/dut/u_is/scl_s_reg/TChk162_9650,2341278,removal,downstream reset assertion-edge diagnostic
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,2534492,hold,external UART input at first synchronizer stage
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,2714501,hold,external UART input at first synchronizer stage
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,2894510,hold,external UART input at first synchronizer stage
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,3074519,hold,external UART input at first synchronizer stage
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,3254528,hold,external UART input at first synchronizer stage
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,3614546,hold,external UART input at first synchronizer stage
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,3794555,hold,external UART input at first synchronizer stage
+min,0,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,3974564,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_is/sda_p_reg/TChk162_2526,2341275,removal,downstream reset assertion-edge diagnostic
+min,3334,/tb_stage6br_timing/dut/u_is/scl_m_reg/TChk162_9650,2341278,removal,downstream reset assertion-edge diagnostic
+min,3334,/tb_stage6br_timing/dut/u_is/scl_s_reg/TChk162_9650,2341278,removal,downstream reset assertion-edge diagnostic
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,2534492,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,2714501,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,2894510,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,3074519,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,3254528,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,3614546,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk168_9656,3794555,hold,external UART input at first synchronizer stage
+min,3334,/tb_stage6br_timing/dut/u_urx/rx_m_reg/TChk170_9658,3974564,hold,external UART input at first synchronizer stage

@@ -1,0 +1,17 @@
+PASS missing reference checkpoint
+PASS incorrect checkpoint hash
+PASS incorrect part
+PASS incorrect clock period
+PASS conflicting clock
+PASS missing timing report
+PASS malformed timing report
+PASS negative setup exposed despite successful Vivado completion marker
+PASS missing performance transaction
+PASS invalid throughput arithmetic
+PASS missing power report
+PASS invalid activity file
+PASS failed activity annotation
+PASS incorrect activity hierarchy
+PASS missing completion marker
+PASS simulation timeout overrides a success marker
+PASS actual XSim Tcl run rejected by the process timeout

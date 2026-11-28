@@ -59,3 +59,7 @@ Stage 5 passed synthesized functional verification. External delays, physical I/
 Routed SDF exposed I2C slave removal violations at one external release phase. Physical deployment requires a reset-release budget, board constraints and external timing. Stage 4 structural coverage remains OPEN. See [reset analysis](reset_and_external_timing_contract.md).
 
 Stage 6B-R adds a shared reset synchronizer and tests its routed distribution. Board deployment findings, external timing, physical CDC validation and qualified structural coverage remain open. [Stage 6B-R review](stage6br_reset_signoff.md)
+
+## K. Stage 7 physical qualification boundaries
+
+The virtual 100 MHz reference and the experimental 150 MHz timing-closed point retain the external timing, physical CDC and reset pulse-width limitations. The 150 MHz min-delay SDF smoke observed downstream reset assertion-edge diagnostics and UART first-stage hold diagnostics on asynchronous edges. NSTD-1, UCIO-1 and CFGBVS-1 remain open. The power estimates use tool thermal and I/O assumptions. Physical Fmax and electrical power require board evidence. Qualified structural coverage remains blocked, and the preserved historical structural results apply to the pre-hardening revision. [Stage 7 sign-off](stage7_performance_signoff.md)

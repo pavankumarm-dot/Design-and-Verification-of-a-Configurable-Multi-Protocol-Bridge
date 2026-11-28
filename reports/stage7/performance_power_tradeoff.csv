@@ -1,0 +1,6 @@
+FrequencyMHz,WNS,WHS,RecoveryNs,RemovalNs,LUTs,FFs,UARTToSPI8ByteProfile,PayloadBytesPerSecond,MeanPinLatencyNs,VectorlessDynamicW,VectorlessTotalW,VectorlessConfidence
+100.0,3.118,0.122,4.965,0.768,344,298,"fixed divider 16/8/8, seed 1",559988.8,3014.85,0.010,0.080,Low
+125.0,1.35,0.087,1.88,0.752,344,298,,,,0.012,0.082,Low
+140.0,0.609,0.122,1.621,0.709,343,298,,,,0.014,0.084,Low
+145.0,0.807,0.122,1.68,0.788,343,298,"fixed divider 16/8/8, seed 1",811522.072,2079.16625,0.014,0.084,Low
+150.0,0.403,0.108,1.144,0.779,343,298,"fixed divider 16/8/8, seed 1",839471.179,2009.53375,0.015,0.085,Low

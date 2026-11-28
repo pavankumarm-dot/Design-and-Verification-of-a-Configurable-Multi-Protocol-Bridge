@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="294" viewBox="0 0 825 294">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="15" y="24" font-size="18" font-weight="bold">Fixed frequency versus RemovalNs</text>
+<text x="15" y="45" font-size="13">Frequency (MHz) and slack (ns). Green passes the internal gate. Red fails.</text>
+<path d="M235.0 52V289" stroke="#94a3b8"/>
+<text x="15" y="70" font-size="12">100.0</text>
+<rect x="235.0" y="57" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="70" font-size="12">0.768</text>
+<text x="15" y="95" font-size="12">110.0</text>
+<rect x="235.0" y="82" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="95" font-size="12">0.768</text>
+<text x="15" y="120" font-size="12">120.0</text>
+<rect x="235.0" y="107" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="120" font-size="12">0.768</text>
+<text x="15" y="145" font-size="12">130.0</text>
+<rect x="235.0" y="132" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="145" font-size="12">0.768</text>
+<text x="15" y="170" font-size="12">140.0</text>
+<rect x="235.0" y="157" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="170" font-size="12">0.768</text>
+<text x="15" y="195" font-size="12">145.0</text>
+<rect x="235.0" y="182" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="195" font-size="12">0.768</text>
+<text x="15" y="220" font-size="12">146.0</text>
+<rect x="235.0" y="207" width="460.0" height="17" fill="#dc2626"/>
+<text x="704" y="220" font-size="12">0.768</text>
+<text x="15" y="245" font-size="12">150.0</text>
+<rect x="235.0" y="232" width="460.0" height="17" fill="#dc2626"/>
+<text x="704" y="245" font-size="12">0.768</text>
+<text x="15" y="270" font-size="12">160.0</text>
+<rect x="235.0" y="257" width="460.0" height="17" fill="#dc2626"/>
+<text x="704" y="270" font-size="12">0.768</text>
+</svg>

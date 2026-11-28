@@ -1,0 +1,1 @@
+Match percentages are Vivado design-net counts, and the remaining nets use probabilistic computation. The reports expose the confidence ratings. Routed zero-delay simulation cannot capture delay-induced glitches. I/O electrical constraints and thermal conditions are unqualified. All numbers are estimated.

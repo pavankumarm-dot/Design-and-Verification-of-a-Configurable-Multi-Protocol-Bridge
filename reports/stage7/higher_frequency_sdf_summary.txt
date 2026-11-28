@@ -1,0 +1,2 @@
+150 MHz candidate, 6.667 ns simulation period. Four successful SDF backannotations and active reset/UART-to-SPI recovery smokes passed with checks enabled and no unknown public state.
+Recorded 22 diagnostics at the min-corner timing model, classified by reset edge and scope. External UART synchronizer exposure and downstream assertion-edge diagnostics remain physical limitations. This is a targeted timing simulation at two initial release phases and both delay selections.

@@ -1,0 +1,2 @@
+296 downstream reset endpoints. Two external asynchronous reset endpoints.
+Worst downstream recovery +4.965 ns and removal +0.768 ns. Prior first-stage and assertion-edge diagnostics remain open physical and simulation qualifications.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="219" viewBox="0 0 825 219">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="15" y="24" font-size="18" font-weight="bold">PayloadKBps by route</text>
+<text x="15" y="45" font-size="13">100 MHz reference, 32-byte lossless burst</text>
+<path d="M235.0 52V214" stroke="#94a3b8"/>
+<text x="15" y="70" font-size="12">UART to SPI</text>
+<rect x="235.0" y="57" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="70" font-size="12">607.188</text>
+<text x="15" y="95" font-size="12">SPI to UART</text>
+<rect x="235.0" y="82" width="410.4" height="17" fill="#2563eb"/>
+<text x="704" y="95" font-size="12">541.712</text>
+<text x="15" y="120" font-size="12">UART to I2C</text>
+<rect x="235.0" y="107" width="92.5" height="17" fill="#2563eb"/>
+<text x="704" y="120" font-size="12">122.071</text>
+<text x="15" y="145" font-size="12">I2C to UART</text>
+<rect x="235.0" y="132" width="128.8" height="17" fill="#2563eb"/>
+<text x="704" y="145" font-size="12">169.967</text>
+<text x="15" y="170" font-size="12">SPI to I2C</text>
+<rect x="235.0" y="157" width="102.8" height="17" fill="#2563eb"/>
+<text x="704" y="170" font-size="12">135.673</text>
+<text x="15" y="195" font-size="12">I2C to SPI</text>
+<rect x="235.0" y="182" width="128.9" height="17" fill="#2563eb"/>
+<text x="704" y="195" font-size="12">170.111</text>
+</svg>

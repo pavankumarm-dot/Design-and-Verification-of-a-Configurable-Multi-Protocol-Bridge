@@ -1,0 +1,5 @@
+Instance,Module,LUTs,LogicLUTs,LUTRAMs,SRLs,FFs,RAMB36,RAMB18,DSPs,PercentTotalLUTs,PercentTotalFFs,Carry4
+bridge_top,(top),344,338,6,0,298,0,0,0,100.0,100.0,42
+(bridge_top),(top),0,0,0,0,0,0,0,0,0.0,0.0,
+u_cfg,config_register,133,133,0,0,60,0,0,0,38.663,20.134,8
+u_im,i2c_master,51,51,0,0,47,0,0,0,14.826,15.772,10

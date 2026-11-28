@@ -1,0 +1,1 @@
+Keep 100 MHz as the official operating point. It has +3.118 ns setup and +4.965 ns downstream recovery margin and the complete 13-case functional comparison. The 150 MHz candidate has narrower margins and a reduced characterization scope. Board DRC, external timing, CDC validation, reset pulse-width qualification and physical deployment evidence remain open.

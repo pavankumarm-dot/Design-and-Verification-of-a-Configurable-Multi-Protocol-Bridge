@@ -1,0 +1,942 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Sat Nov 28 15:46:20 2026
+| Command      : report_timing -from [get_cells -hierarchical -filter {NAME == "u_reset/release_pipe_reg[1]"}] -to u_utx/tx_reg/PRE -delay_type max -max_paths 15 -input_pins -path_type full_clock_expanded -file reset_recovery.rpt
+| Design       : bridge_top
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             4.965ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_im/bit_idx_reg[2]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.530ns  (logic 0.718ns (15.848%)  route 3.812ns (84.152%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.108ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.211ns = ( 14.211 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.964     9.171    u_im/FSM_sequential_state_reg[2]_1
+    SLICE_X14Y11         FDCE                                         f  u_im/bit_idx_reg[2]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.447    14.211    u_im/clk_IBUF_BUFG
+    SLICE_X14Y11         FDCE                                         r  u_im/bit_idx_reg[2]/C
+                         clock pessimism              0.322    14.533    <hidden>
+                         clock uncertainty           -0.035    14.498    <hidden>
+    SLICE_X14Y11         FDCE (Recov_fdce_C_CLR)     -0.361    14.137    u_im/bit_idx_reg[2]
+  -------------------------------------------------------------------
+                         required time                         14.137    <hidden>
+                         arrival time                          -9.171    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  4.965    <hidden>
+
+Slack (MET) :             4.967ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_im/scl_o_reg/PRE
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.530ns  (logic 0.718ns (15.848%)  route 3.812ns (84.152%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.108ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.211ns = ( 14.211 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.964     9.171    u_im/FSM_sequential_state_reg[2]_1
+    SLICE_X15Y11         FDPE                                         f  u_im/scl_o_reg/PRE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.447    14.211    u_im/clk_IBUF_BUFG
+    SLICE_X15Y11         FDPE                                         r  u_im/scl_o_reg/C
+                         clock pessimism              0.322    14.533    <hidden>
+                         clock uncertainty           -0.035    14.498    <hidden>
+    SLICE_X15Y11         FDPE (Recov_fdpe_C_PRE)     -0.359    14.139    u_im/scl_o_reg
+  -------------------------------------------------------------------
+                         required time                         14.139    <hidden>
+                         arrival time                          -9.171    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  4.967    <hidden>
+
+Slack (MET) :             5.007ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_im/bit_idx_reg[0]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.530ns  (logic 0.718ns (15.848%)  route 3.812ns (84.152%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.108ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.211ns = ( 14.211 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.964     9.171    u_im/FSM_sequential_state_reg[2]_1
+    SLICE_X14Y11         FDCE                                         f  u_im/bit_idx_reg[0]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.447    14.211    u_im/clk_IBUF_BUFG
+    SLICE_X14Y11         FDCE                                         r  u_im/bit_idx_reg[0]/C
+                         clock pessimism              0.322    14.533    <hidden>
+                         clock uncertainty           -0.035    14.498    <hidden>
+    SLICE_X14Y11         FDCE (Recov_fdce_C_CLR)     -0.319    14.179    u_im/bit_idx_reg[0]
+  -------------------------------------------------------------------
+                         required time                         14.179    <hidden>
+                         arrival time                          -9.171    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.007    <hidden>
+
+Slack (MET) :             5.007ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_im/bit_idx_reg[1]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.530ns  (logic 0.718ns (15.848%)  route 3.812ns (84.152%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.108ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.211ns = ( 14.211 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.964     9.171    u_im/FSM_sequential_state_reg[2]_1
+    SLICE_X14Y11         FDCE                                         f  u_im/bit_idx_reg[1]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.447    14.211    u_im/clk_IBUF_BUFG
+    SLICE_X14Y11         FDCE                                         r  u_im/bit_idx_reg[1]/C
+                         clock pessimism              0.322    14.533    <hidden>
+                         clock uncertainty           -0.035    14.498    <hidden>
+    SLICE_X14Y11         FDCE (Recov_fdce_C_CLR)     -0.319    14.179    u_im/bit_idx_reg[1]
+  -------------------------------------------------------------------
+                         required time                         14.179    <hidden>
+                         arrival time                          -9.171    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.007    <hidden>
+
+Slack (MET) :             5.117ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_is/bit_cnt_reg[3]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.338ns  (logic 0.718ns (16.550%)  route 3.620ns (83.450%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.104ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.215ns = ( 14.215 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.772     8.979    u_is/sh_reg[7]_0
+    SLICE_X13Y1          FDCE                                         f  u_is/bit_cnt_reg[3]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.451    14.215    u_is/clk_IBUF_BUFG
+    SLICE_X13Y1          FDCE                                         r  u_is/bit_cnt_reg[3]/C
+                         clock pessimism              0.322    14.537    <hidden>
+                         clock uncertainty           -0.035    14.502    <hidden>
+    SLICE_X13Y1          FDCE (Recov_fdce_C_CLR)     -0.405    14.097    u_is/bit_cnt_reg[3]
+  -------------------------------------------------------------------
+                         required time                         14.097    <hidden>
+                         arrival time                          -8.979    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.117    <hidden>
+
+Slack (MET) :             5.154ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_im/cnt_reg[13]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.385ns  (logic 0.718ns (16.375%)  route 3.667ns (83.625%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.107ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.212ns = ( 14.212 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.818     9.026    u_im/FSM_sequential_state_reg[2]_1
+    SLICE_X14Y10         FDCE                                         f  u_im/cnt_reg[13]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.448    14.212    u_im/clk_IBUF_BUFG
+    SLICE_X14Y10         FDCE                                         r  u_im/cnt_reg[13]/C
+                         clock pessimism              0.322    14.534    <hidden>
+                         clock uncertainty           -0.035    14.499    <hidden>
+    SLICE_X14Y10         FDCE (Recov_fdce_C_CLR)     -0.319    14.180    u_im/cnt_reg[13]
+  -------------------------------------------------------------------
+                         required time                         14.180    <hidden>
+                         arrival time                          -9.026    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.154    <hidden>
+
+Slack (MET) :             5.188ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_im/q_reg[1]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.264ns  (logic 0.718ns (16.840%)  route 3.546ns (83.160%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.108ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.211ns = ( 14.211 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.697     8.905    u_im/FSM_sequential_state_reg[2]_1
+    SLICE_X13Y11         FDCE                                         f  u_im/q_reg[1]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.447    14.211    u_im/clk_IBUF_BUFG
+    SLICE_X13Y11         FDCE                                         r  u_im/q_reg[1]/C
+                         clock pessimism              0.322    14.533    <hidden>
+                         clock uncertainty           -0.035    14.498    <hidden>
+    SLICE_X13Y11         FDCE (Recov_fdce_C_CLR)     -0.405    14.093    u_im/q_reg[1]
+  -------------------------------------------------------------------
+                         required time                         14.093    <hidden>
+                         arrival time                          -8.905    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.188    <hidden>
+
+Slack (MET) :             5.197ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_urx/rx_data_reg[0]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.344ns  (logic 0.718ns (16.529%)  route 3.626ns (83.471%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.105ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.214ns = ( 14.214 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.777     8.985    u_urx/FSM_sequential_state_reg[1]_0
+    SLICE_X14Y3          FDCE                                         f  u_urx/rx_data_reg[0]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.450    14.214    u_urx/clk_IBUF_BUFG
+    SLICE_X14Y3          FDCE                                         r  u_urx/rx_data_reg[0]/C
+                         clock pessimism              0.322    14.536    <hidden>
+                         clock uncertainty           -0.035    14.501    <hidden>
+    SLICE_X14Y3          FDCE (Recov_fdce_C_CLR)     -0.319    14.182    u_urx/rx_data_reg[0]
+  -------------------------------------------------------------------
+                         required time                         14.182    <hidden>
+                         arrival time                          -8.985    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.197    <hidden>
+
+Slack (MET) :             5.197ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_urx/rx_data_reg[1]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.344ns  (logic 0.718ns (16.529%)  route 3.626ns (83.471%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.105ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.214ns = ( 14.214 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.777     8.985    u_urx/FSM_sequential_state_reg[1]_0
+    SLICE_X14Y3          FDCE                                         f  u_urx/rx_data_reg[1]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.450    14.214    u_urx/clk_IBUF_BUFG
+    SLICE_X14Y3          FDCE                                         r  u_urx/rx_data_reg[1]/C
+                         clock pessimism              0.322    14.536    <hidden>
+                         clock uncertainty           -0.035    14.501    <hidden>
+    SLICE_X14Y3          FDCE (Recov_fdce_C_CLR)     -0.319    14.182    u_urx/rx_data_reg[1]
+  -------------------------------------------------------------------
+                         required time                         14.182    <hidden>
+                         arrival time                          -8.985    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.197    <hidden>
+
+Slack (MET) :             5.197ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_urx/rx_data_reg[4]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.344ns  (logic 0.718ns (16.529%)  route 3.626ns (83.471%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.105ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.214ns = ( 14.214 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.777     8.985    u_urx/FSM_sequential_state_reg[1]_0
+    SLICE_X14Y3          FDCE                                         f  u_urx/rx_data_reg[4]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.450    14.214    u_urx/clk_IBUF_BUFG
+    SLICE_X14Y3          FDCE                                         r  u_urx/rx_data_reg[4]/C
+                         clock pessimism              0.322    14.536    <hidden>
+                         clock uncertainty           -0.035    14.501    <hidden>
+    SLICE_X14Y3          FDCE (Recov_fdce_C_CLR)     -0.319    14.182    u_urx/rx_data_reg[4]
+  -------------------------------------------------------------------
+                         required time                         14.182    <hidden>
+                         arrival time                          -8.985    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.197    <hidden>
+
+Slack (MET) :             5.197ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_urx/rx_data_reg[5]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.344ns  (logic 0.718ns (16.529%)  route 3.626ns (83.471%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.105ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.214ns = ( 14.214 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.777     8.985    u_urx/FSM_sequential_state_reg[1]_0
+    SLICE_X14Y3          FDCE                                         f  u_urx/rx_data_reg[5]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.450    14.214    u_urx/clk_IBUF_BUFG
+    SLICE_X14Y3          FDCE                                         r  u_urx/rx_data_reg[5]/C
+                         clock pessimism              0.322    14.536    <hidden>
+                         clock uncertainty           -0.035    14.501    <hidden>
+    SLICE_X14Y3          FDCE (Recov_fdce_C_CLR)     -0.319    14.182    u_urx/rx_data_reg[5]
+  -------------------------------------------------------------------
+                         required time                         14.182    <hidden>
+                         arrival time                          -8.985    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.197    <hidden>
+
+Slack (MET) :             5.203ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_is/state_reg[1]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.338ns  (logic 0.718ns (16.550%)  route 3.620ns (83.450%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.104ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.215ns = ( 14.215 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.772     8.979    u_is/sh_reg[7]_0
+    SLICE_X12Y1          FDCE                                         f  u_is/state_reg[1]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.451    14.215    u_is/clk_IBUF_BUFG
+    SLICE_X12Y1          FDCE                                         r  u_is/state_reg[1]/C
+                         clock pessimism              0.322    14.537    <hidden>
+                         clock uncertainty           -0.035    14.502    <hidden>
+    SLICE_X12Y1          FDCE (Recov_fdce_C_CLR)     -0.319    14.183    u_is/state_reg[1]
+  -------------------------------------------------------------------
+                         required time                         14.183    <hidden>
+                         arrival time                          -8.979    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.203    <hidden>
+
+Slack (MET) :             5.203ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_is/state_reg[2]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.338ns  (logic 0.718ns (16.550%)  route 3.620ns (83.450%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.104ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.215ns = ( 14.215 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.772     8.979    u_is/sh_reg[7]_0
+    SLICE_X12Y1          FDCE                                         f  u_is/state_reg[2]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.451    14.215    u_is/clk_IBUF_BUFG
+    SLICE_X12Y1          FDCE                                         r  u_is/state_reg[2]/C
+                         clock pessimism              0.322    14.537    <hidden>
+                         clock uncertainty           -0.035    14.502    <hidden>
+    SLICE_X12Y1          FDCE (Recov_fdce_C_CLR)     -0.319    14.183    u_is/state_reg[2]
+  -------------------------------------------------------------------
+                         required time                         14.183    <hidden>
+                         arrival time                          -8.979    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.203    <hidden>
+
+Slack (MET) :             5.232ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_im/FSM_sequential_state_reg[2]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.264ns  (logic 0.718ns (16.840%)  route 3.546ns (83.160%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.108ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.211ns = ( 14.211 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.697     8.905    u_im/FSM_sequential_state_reg[2]_1
+    SLICE_X12Y11         FDCE                                         f  u_im/FSM_sequential_state_reg[2]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.447    14.211    u_im/clk_IBUF_BUFG
+    SLICE_X12Y11         FDCE                                         r  u_im/FSM_sequential_state_reg[2]/C
+                         clock pessimism              0.322    14.533    <hidden>
+                         clock uncertainty           -0.035    14.498    <hidden>
+    SLICE_X12Y11         FDCE (Recov_fdce_C_CLR)     -0.361    14.137    u_im/FSM_sequential_state_reg[2]
+  -------------------------------------------------------------------
+                         required time                         14.137    <hidden>
+                         arrival time                          -8.905    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.232    <hidden>
+
+Slack (MET) :             5.258ns  (required time - arrival time)
+  Source:                 u_reset/release_pipe_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_is/bit_cnt_reg[0]/CLR
+                            (recovery check against rising-edge clock bridge_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (bridge_clk rise@10.000ns - bridge_clk rise@0.000ns)
+  Data Path Delay:        4.197ns  (logic 0.718ns (17.106%)  route 3.479ns (82.894%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.104ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.215ns = ( 14.215 - 10.000 ) 
+    Source Clock Delay      (SCD):    4.641ns
+    Clock Pessimism Removal (CPR):    0.322ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock bridge_clk rise edge)
+                                                      0.000     0.000 r  <hidden>
+    M18                                               0.000     0.000 r  clk
+                         net (fo=0)                   0.000     0.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.938     0.938 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.972     2.910    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.006 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.635     4.641    u_reset/clk_IBUF_BUFG
+    SLICE_X5Y4           FDCE                                         r  u_reset/release_pipe_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X5Y4           FDCE (Prop_fdce_C_Q)         0.419     5.060 r  u_reset/release_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.849     5.909    u_ctl/out[0]
+    SLICE_X5Y4                                                        r  u_ctl/rd_ptr[3]_i_3/I0
+    SLICE_X5Y4           LUT1 (Prop_lut1_I0_O)        0.299     6.208 f  u_ctl/rd_ptr[3]_i_3/O
+                         net (fo=296, routed)         2.631     8.838    u_is/sh_reg[7]_0
+    SLICE_X13Y2          FDCE                                         f  u_is/bit_cnt_reg[0]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock bridge_clk rise edge)
+                                                     10.000    10.000 r  <hidden>
+    M18                                               0.000    10.000 r  clk
+                         net (fo=0)                   0.000    10.000    clk
+    M18                                                               r  clk_IBUF_inst/I
+    M18                  IBUF (Prop_ibuf_I_O)         0.805    10.805 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.868    12.673    clk_IBUF
+    BUFGCTRL_X0Y0                                                     r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    12.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=310, routed)         1.451    14.215    u_is/clk_IBUF_BUFG
+    SLICE_X13Y2          FDCE                                         r  u_is/bit_cnt_reg[0]/C
+                         clock pessimism              0.322    14.537    <hidden>
+                         clock uncertainty           -0.035    14.502    <hidden>
+    SLICE_X13Y2          FDCE (Recov_fdce_C_CLR)     -0.405    14.097    u_is/bit_cnt_reg[0]
+  -------------------------------------------------------------------
+                         required time                         14.097    <hidden>
+                         arrival time                          -8.838    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  5.258    <hidden>

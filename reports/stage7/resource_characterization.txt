@@ -1,0 +1,2 @@
+344 LUTs including 338 logic and six memory LUTs, 298 flip-flops, 134 occupied slices, six memory LUT positions across two SLICEM sites, 12 occupied 5LUT/6LUT BELs, 42 CARRY4, zero BRAM/DSP, one BUFG and 54 bonded IOBs.
+Reset hardening added two LUTs and two FFs versus Stage 6. Routed native hierarchy exposes only configuration registers and I2C master as attributable child rows. Remaining resources cannot be reliably partitioned.

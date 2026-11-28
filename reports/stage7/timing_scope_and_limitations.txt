@@ -1,0 +1,1 @@
+Virtual internal bridge_clk timing with Vivado slow/fast device corners. Timing summary includes unconstrained inventory. External delays and physical I/O assignment remain open. The 20 worst setup and hold paths are samples, so their slack distribution is not a census.

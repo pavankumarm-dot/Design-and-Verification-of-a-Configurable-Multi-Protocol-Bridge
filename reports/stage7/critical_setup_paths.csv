@@ -1,0 +1,21 @@
+STARTPOINT_PIN,ENDPOINT_PIN,GROUP,STARTPOINT_CLOCK,ENDPOINT_CLOCK,STARTPOINT_CLOCK_EDGE,ENDPOINT_CLOCK_EDGE,CORNER,LOGIC_LEVELS,DATAPATH_LOGIC_DELAY,DATAPATH_NET_DELAY,ARRIVAL_TIME,REQUIRED_TIME,SKEW,UNCERTAINTY,SLACK,Rank,SourceSubsystem,DestinationSubsystem
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[0]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.664,11.178,14.296,-0.104,0.035,3.118,1,configuration registers,UART TX
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[4]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.664,11.178,14.296,-0.104,0.035,3.118,2,configuration registers,UART TX
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[5]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.664,11.178,14.296,-0.104,0.035,3.118,3,configuration registers,UART TX
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[6]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.664,11.178,14.296,-0.104,0.035,3.118,4,configuration registers,UART TX
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[7]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.664,11.178,14.296,-0.104,0.035,3.118,5,configuration registers,UART TX
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[1]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.623,11.137,14.297,-0.103,0.035,3.159,6,configuration registers,UART TX
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[2]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.623,11.137,14.297,-0.103,0.035,3.159,7,configuration registers,UART TX
+u_cfg/baud_div_reg[1]/C,u_utx/shreg_reg[3]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,9,2.874,3.623,11.137,14.297,-0.103,0.035,3.159,8,configuration registers,UART TX
+u_cfg/i2c_clk_div_reg[7]/C,u_im/sh_reg[0]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.573,3.720,10.932,14.296,-0.103,0.035,3.363,9,configuration registers,I2C master
+u_cfg/i2c_clk_div_reg[7]/C,u_im/sh_reg[5]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.573,3.720,10.932,14.296,-0.103,0.035,3.363,10,configuration registers,I2C master
+u_cfg/i2c_clk_div_reg[7]/C,u_im/sh_reg[6]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.573,3.720,10.932,14.296,-0.103,0.035,3.363,11,configuration registers,I2C master
+u_cfg/i2c_clk_div_reg[7]/C,u_im/sh_reg[7]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.573,3.720,10.932,14.296,-0.103,0.035,3.363,12,configuration registers,I2C master
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[0]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,13,configuration registers,UART RX
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[1]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,14,configuration registers,UART RX
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[2]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,15,configuration registers,UART RX
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[3]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,16,configuration registers,UART RX
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[4]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,17,configuration registers,UART RX
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[5]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,18,configuration registers,UART RX
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[6]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,19,configuration registers,UART RX
+u_cfg/baud_div_reg[1]/C,u_urx/shreg_reg[7]/CE,bridge_clk,bridge_clk,bridge_clk,0.000,10.000,Slow,7,2.562,3.472,10.674,14.088,-0.104,0.035,3.414,20,configuration registers,UART RX

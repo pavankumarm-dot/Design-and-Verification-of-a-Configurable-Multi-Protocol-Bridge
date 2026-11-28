@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="669" viewBox="0 0 825 669">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="15" y="24" font-size="18" font-weight="bold">UART to SPI lossless burst FIFO occupancy</text>
+<text x="15" y="45" font-size="13">FIFO entries at the first 24 accept/pop events, simulation time in ns</text>
+<path d="M235.0 52V664" stroke="#94a3b8"/>
+<text x="15" y="70" font-size="12">12015</text>
+<rect x="235.0" y="57" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="70" font-size="12">1</text>
+<text x="15" y="95" font-size="12">12025.0</text>
+<rect x="235.0" y="82" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="95" font-size="12">0</text>
+<text x="15" y="120" font-size="12">13615</text>
+<rect x="235.0" y="107" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="120" font-size="12">1</text>
+<text x="15" y="145" font-size="12">13625.0</text>
+<rect x="235.0" y="132" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="145" font-size="12">0</text>
+<text x="15" y="170" font-size="12">15215</text>
+<rect x="235.0" y="157" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="170" font-size="12">1</text>
+<text x="15" y="195" font-size="12">15225.0</text>
+<rect x="235.0" y="182" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="195" font-size="12">0</text>
+<text x="15" y="220" font-size="12">16815</text>
+<rect x="235.0" y="207" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="220" font-size="12">1</text>
+<text x="15" y="245" font-size="12">16825.0</text>
+<rect x="235.0" y="232" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="245" font-size="12">0</text>
+<text x="15" y="270" font-size="12">18415</text>
+<rect x="235.0" y="257" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="270" font-size="12">1</text>
+<text x="15" y="295" font-size="12">18425.0</text>
+<rect x="235.0" y="282" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="295" font-size="12">0</text>
+<text x="15" y="320" font-size="12">20025</text>
+<rect x="235.0" y="307" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="320" font-size="12">1</text>
+<text x="15" y="345" font-size="12">20035.0</text>
+<rect x="235.0" y="332" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="345" font-size="12">0</text>
+<text x="15" y="370" font-size="12">21625</text>
+<rect x="235.0" y="357" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="370" font-size="12">1</text>
+<text x="15" y="395" font-size="12">21635.0</text>
+<rect x="235.0" y="382" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="395" font-size="12">0</text>
+<text x="15" y="420" font-size="12">23225</text>
+<rect x="235.0" y="407" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="420" font-size="12">1</text>
+<text x="15" y="445" font-size="12">23235.0</text>
+<rect x="235.0" y="432" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="445" font-size="12">0</text>
+<text x="15" y="470" font-size="12">24825</text>
+<rect x="235.0" y="457" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="470" font-size="12">1</text>
+<text x="15" y="495" font-size="12">24835.0</text>
+<rect x="235.0" y="482" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="495" font-size="12">0</text>
+<text x="15" y="520" font-size="12">26425</text>
+<rect x="235.0" y="507" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="520" font-size="12">1</text>
+<text x="15" y="545" font-size="12">26435.0</text>
+<rect x="235.0" y="532" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="545" font-size="12">0</text>
+<text x="15" y="570" font-size="12">28025</text>
+<rect x="235.0" y="557" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="570" font-size="12">1</text>
+<text x="15" y="595" font-size="12">28035.0</text>
+<rect x="235.0" y="582" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="595" font-size="12">0</text>
+<text x="15" y="620" font-size="12">29625</text>
+<rect x="235.0" y="607" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="620" font-size="12">1</text>
+<text x="15" y="645" font-size="12">29635.0</text>
+<rect x="235.0" y="632" width="0.0" height="17" fill="#2563eb"/>
+<text x="704" y="645" font-size="12">0</text>
+</svg>

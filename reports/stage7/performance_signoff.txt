@@ -1,0 +1,31 @@
+Stage 7 PASS for virtual Artix-7 xc7a35tcpg236-1 characterization.
+Starting branch vivado-migration, committed and pushed Stage 6B-R at 02d36cc8453cfc75adf0ab21d4f61b023c61a873.
+Toolchain Vivado and XSim 2026.1 Build 6511674.
+7A PASS, 7B PASS, 7C PASS, 7D PASS, 7E PASS, 7F PASS, 7G PASS, 7H PASS, 7I PASS
+Original corrected routed reference validated at 100 MHz. 641/641 routable nets. 344 LUTs, 298 FFs.
+Reference setup +3.118 ns and hold +0.122 ns. TNS/THS 0. Worst recovery +4.965 ns and removal +0.768 ns.
+Worst setup is u_cfg/baud_div_reg[1]/C to UART TX shift register CE (Slow). Worst hold is reset synchronizer stage 0 clock pin to stage 1 D (Fast).
+Slack-derived estimate 145.31 MHz. Fixed-route pass at 145 MHz and fail at 146 MHz.
+Highest tested timing-closed frequency-specific implementation 150 MHz.
+Higher-frequency functional evidence tested at 100.0, 145.0, 150.0 MHz.
+100 MHz reference pin regression matched 2,853 decoded records across RTL, synthesized and routed designs.
+Rate and latency evidence uses independent drivers/decoders. 216 normal/maximum timing transactions plus controlled FIFO overload.
+Route | Default single latency (us) | 32-byte lossless burst (decimal kB/s)
+UART to SPI | 3.013 | 607.19
+SPI to UART | 2.673 | 541.71
+UART to I2C | 7.893 | 122.07
+I2C to UART | 5.793 | 169.97
+SPI to I2C | 7.393 | 135.67
+I2C to SPI | 5.633 | 170.11
+FIFO lossless 32-byte runs peaked at one entry. Controlled overload reached eight entries and preserved accepted ordering.
+100 MHz vectorless estimate 0.080 W, including 0.010 W dynamic. Confidence Low.
+10/10 activity workloads. Vivado matched 727/944 idle and 765/944 active nets. Clock and on-chip power estimates use specified Vivado thermal and activity assumptions.
+Energy per delivered byte is derived from aligned activity/throughput windows.
+Keep 100 MHz as the official operating point. See operating_point_recommendation.txt.
+Higher-clock pin smoke scope includes all six routes, two divider comparison modes, reset recovery, and 114 matching deliveries per design. Routed SDF scope is targeted UART-to-SPI only.
+The timing-netlist min case recorded three downstream reset assertion-edge diagnostics and eight UART first-stage input hold diagnostics per phase. See higher_frequency_sdf_diagnostics.csv for the native times.
+Seventeen negative controls rejected malformed, incomplete, conflicting and timed-out evidence. The live XSim timeout fixture exited on its own deadline because the sandbox disallowed process-tree cleanup.
+Final integrity rehashed production and root SystemVerilog, constraints, 29 coverage databases, retained Stage 4B/4C artifacts and Stage 5/6/6B-R checkpoints. Local and live GitHub branch heads matched.
+Open issues include structural coverage tool accounting, external timing, NSTD-1/UCIO-1/CFGBVS-1, interface CDC, reset pulse width, first-stage reset exposure, assertion-edge diagnostics, and physical testing.
+Ready for review of virtual characterization evidence. Physical qualification remains pending. Stage 8 was not started.
+See docs/stage7_characterization_workflow.md for exact reproduction commands and artifact_manifest.csv for evidence inventory.

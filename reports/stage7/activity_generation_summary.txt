@@ -1,0 +1,4 @@
+10/10 workload captures validated. XSim open_saif/log_saif/close_saif, followed by Vivado read_saif -strip_path tb_bridge_integrated/dut and report_power. Each window starts after reset at 1 us and ends at the validated workload completion.
+SAIF=close_saif log_saif open_saif
+VCD=stop_vcd checkpoint_vcd flush_vcd start_vcd log_vcd open_vcd current_vcd limit_vcd close_vcd
+Vivado VCD command present: read_vcd. SAIF was used for every power workload.

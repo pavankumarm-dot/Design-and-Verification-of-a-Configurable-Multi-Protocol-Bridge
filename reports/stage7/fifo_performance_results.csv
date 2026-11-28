@@ -1,0 +1,13 @@
+Route,Category,PeakOccupancy,Offered,Accepted,Delivered,Drops,CapacityNacks
+UART to SPI,lossless_burst,1,32,32,32,0,0
+UART to SPI,overload,8,24,18,18,6,0
+SPI to UART,lossless_burst,1,32,32,32,0,0
+SPI to UART,overload,8,24,18,18,6,0
+UART to I2C,lossless_burst,1,32,32,32,0,0
+UART to I2C,overload,8,24,18,18,6,0
+I2C to UART,lossless_burst,1,32,32,32,0,0
+I2C to UART,overload,8,24,18,18,0,6
+SPI to I2C,lossless_burst,1,32,32,32,0,0
+SPI to I2C,overload,8,24,18,18,6,0
+I2C to SPI,lossless_burst,1,32,32,32,0,0
+I2C to SPI,overload,8,24,18,18,0,6

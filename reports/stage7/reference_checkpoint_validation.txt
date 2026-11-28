@@ -1,0 +1,5 @@
+PASS. Original committed-manifest checkpoint build/stage6br/implementation-829632ab59d449c780289edf6150957a/bridge_top_routed.dcp
+Bytes 438681. SHA-256 95500e0f351c086fe9253040e9f8e4f529f45e08b714026e1403de4d4b6cc41d.
+Vivado validated xc7a35tcpg236-1, bridge_top, 55 bits and one 10 ns clock.
+641/641 fully routed. 344 LUTs, 298 FFs. Eight colocated synchronizer pairs.
+{'FrequencyMHz': 100.0, 'PeriodNs': 10.0, 'WNS': 3.118, 'WHS': 0.122, 'TNS': 0.0, 'THS': 0.0, 'SetupFailingEndpoints': 0, 'HoldFailingEndpoints': 0, 'RecoveryNs': 4.965, 'RemovalNs': 0.768, 'PulseSlackNs': 3.75, 'RoutedNets': 641, 'LUTs': 344, 'FFs': 298, 'RuntimeSeconds': 35.6257137, 'Verdict': 'PASS'}

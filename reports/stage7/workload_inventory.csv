@@ -1,0 +1,11 @@
+Workload,Name,FrequencyMHz,Seed,UART_SPI_I2CDividers,Accepted,Delivered,CaptureStartNs,CaptureEndNs,CaptureDurationNs,Method
+0,Idle,100,1,idle,0,0,1000,101300.0,100300.0,routed functional netlist XSim SAIF
+1,UART to SPI,100,1,16/8/8,32,32,1000,54162.0,53162.0,routed functional netlist XSim SAIF
+2,SPI to UART,100,1,16/8/8,32,32,1000,60532.0,59532.0,routed functional netlist XSim SAIF
+3,UART to I2C,100,1,80/8/8 on UART to I2C; 16/8/8 otherwise,32,32,1000,263602.0,262602.0,routed functional netlist XSim SAIF
+4,I2C to UART,100,1,16/8/8,32,32,1000,189732.0,188732.0,routed functional netlist XSim SAIF
+5,SPI to I2C,100,1,16/8/8,32,32,1000,237322.0,236322.0,routed functional netlist XSim SAIF
+6,I2C to SPI,100,1,16/8/8,32,32,1000,189572.0,188572.0,routed functional netlist XSim SAIF
+7,Mixed routes,100,1,80/8/8 on UART to I2C; 16/8/8 otherwise,48,48,1000,261068.0,260068.0,routed functional netlist XSim SAIF
+8,UART to SPI burst,100,1,16/8/8,8,8,1000,15738.0,14738.0,routed functional netlist XSim SAIF
+9,UART to SPI high activity,100,1,4/4/4,32,32,1000,26270.0,25270.0,routed functional netlist XSim SAIF

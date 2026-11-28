@@ -1,0 +1,10 @@
+Workload,Name,DeliveredBytesPerSecond,TotalNanojoulesPerByte,DynamicNanojoulesPerByte
+1,UART to SPI,601934,121.28,3.32
+2,SPI to UART,537526,133.95,3.72
+3,UART to I2C,121857,590.85,16.41
+4,I2C to UART,169553,424.65,11.8
+5,SPI to I2C,135408,531.72,14.77
+6,I2C to SPI,169696,424.29,11.79
+7,Mixed routes,184567,390.1,10.84
+8,UART to SPI burst,542814,134.48,3.68
+9,UART to SPI high activity,1266324,57.65,2.37

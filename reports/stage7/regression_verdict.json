@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "sections": {
+    "7A": "PASS",
+    "7B": "PASS",
+    "7C": "PASS",
+    "7D": "PASS",
+    "7E": "PASS",
+    "7F": "PASS",
+    "7G": "PASS",
+    "7H": "PASS",
+    "7I": "PASS"
+  },
+  "reference_mhz": 100,
+  "fixed_route_highest_pass_mhz": 145,
+  "fixed_route_lowest_fail_mhz": 146,
+  "highest_implementation_mhz": 150.0,
+  "matched_reference_records": 2853,
+  "activity_workloads": 10,
+  "higher_frequency_pin_scope": "reduced",
+  "higher_frequency_sdf_scope": "targeted",
+  "integrity": true,
+  "negative_controls": true
+}

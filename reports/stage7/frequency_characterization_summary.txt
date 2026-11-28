@@ -1,0 +1,6 @@
+Fixed-route pass/fail bracket 145 to 146 MHz.
+{'FrequencyMHz': 125.0, 'PeriodNs': 8.0, 'WNS': 1.35, 'WHS': 0.087, 'TNS': 0.0, 'THS': 0.0, 'SetupFailingEndpoints': 0, 'HoldFailingEndpoints': 0, 'RecoveryNs': 1.88, 'RemovalNs': 0.752, 'PulseSlackNs': 2.75, 'RoutedNets': 640, 'LUTs': 344, 'FFs': 298, 'RuntimeSeconds': 129.2256691, 'Verdict': 'PASS'}
+{'FrequencyMHz': 140.0, 'PeriodNs': 7.143, 'WNS': 0.609, 'WHS': 0.122, 'TNS': 0.0, 'THS': 0.0, 'SetupFailingEndpoints': 0, 'HoldFailingEndpoints': 0, 'RecoveryNs': 1.621, 'RemovalNs': 0.709, 'PulseSlackNs': 2.321, 'RoutedNets': 640, 'LUTs': 343, 'FFs': 298, 'RuntimeSeconds': 117.9132188, 'Verdict': 'PASS'}
+{'FrequencyMHz': 145.0, 'PeriodNs': 6.897, 'WNS': 0.807, 'WHS': 0.122, 'TNS': 0.0, 'THS': 0.0, 'SetupFailingEndpoints': 0, 'HoldFailingEndpoints': 0, 'RecoveryNs': 1.68, 'RemovalNs': 0.788, 'PulseSlackNs': 2.198, 'RoutedNets': 643, 'LUTs': 343, 'FFs': 298, 'RuntimeSeconds': 113.9534495, 'Verdict': 'PASS'}
+{'FrequencyMHz': 150.0, 'PeriodNs': 6.667, 'WNS': 0.403, 'WHS': 0.108, 'TNS': 0.0, 'THS': 0.0, 'SetupFailingEndpoints': 0, 'HoldFailingEndpoints': 0, 'RecoveryNs': 1.144, 'RemovalNs': 0.779, 'PulseSlackNs': 2.083, 'RoutedNets': 640, 'LUTs': 343, 'FFs': 298, 'RuntimeSeconds': 121.6457183, 'Verdict': 'PASS'}
+These are virtual internal timing results. Physical Fmax is unavailable.

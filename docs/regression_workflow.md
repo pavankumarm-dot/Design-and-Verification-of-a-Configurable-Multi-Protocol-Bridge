@@ -57,3 +57,7 @@ See the [Stage 5 workflow](synthesis_workflow.md) for the functional-bin gate, d
 See the [implementation workflow](implementation_workflow.md) for checkpoint validation, physical implementation, three-way functional comparison and the isolated timing probe.
 
 Run scripts/run_stage6br.cmd regression for the corrected modular revision. The resulting evidence and synthesis gate are under reports/stage6br. [Reset workflow](reset_hardening_workflow.md)
+
+## Stage 7 timing and performance regression
+
+Run `scripts/run_stage7.cmd regression` to repeat the corrected 100 MHz RTL, synthesized and routed pin comparisons. Stage 7 also has isolated protocol performance, higher-frequency functional, timing-netlist and negative-control entry points. [Stage 7 workflow](stage7_characterization_workflow.md)

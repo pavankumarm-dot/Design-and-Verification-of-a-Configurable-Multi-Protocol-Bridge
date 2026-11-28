@@ -1,0 +1,14 @@
+Resource,Used,Capacity,UtilizationPct
+Slice LUTs,344,20800,1.6538
+LUT as Logic,338,20800,1.625
+LUT as Memory,6,9600,0.0625
+Slice Registers,298,41600,0.7163
+Slice,134,8150,1.6442
+Block RAM Tile,0,50,0.0
+DSPs,0,90,0.0
+Bonded IOB,54,106,50.9434
+BUFGCTRL,1,32,3.125
+CARRY4,42,8150,0.5153
+SLICEM sites containing LUTRAM,2,2400,0.0833
+Occupied LUTRAM BELs (5LUT/6LUT),12,,
+Synchronizer registers,16,,

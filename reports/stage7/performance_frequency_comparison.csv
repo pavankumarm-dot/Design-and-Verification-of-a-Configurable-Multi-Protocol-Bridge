@@ -1,0 +1,73 @@
+FrequencyMHz,SimPeriodPs,Comparison,Route,Profile,Baud,SPI,I2C,Delivered,WindowPs,PayloadBytesPerSecond,MeanLatencyNs
+100.0,10000,fixed divider,UART to SPI,minimum single,4,4,4,1,1212000,825082.508,1153.1
+100.0,10000,fixed divider,UART to SPI,burst,16,8,8,8,14286000,559988.8,3014.85
+100.0,10000,fixed divider,SPI to UART,minimum single,4,4,4,1,2042000,489715.965,1983.1
+100.0,10000,fixed divider,SPI to UART,burst,16,8,8,8,15856000,504540.868,3184.85
+100.0,10000,fixed divider,UART to I2C,minimum single,4,4,4,1,3692000,270855.905,3593.1
+100.0,10000,fixed divider,UART to I2C,burst,80,8,8,8,70126000,114080.37,13974.85
+100.0,10000,fixed divider,I2C to UART,minimum single,4,4,4,1,5902000,169434.09,5633.1
+100.0,10000,fixed divider,I2C to UART,burst,16,8,8,8,47846000,167203.11,6829.85
+100.0,10000,fixed divider,SPI to I2C,minimum single,4,4,4,1,9432000,106022.053,9333.1
+100.0,10000,fixed divider,SPI to I2C,burst,16,8,8,8,63046000,126891.476,12494.85
+100.0,10000,fixed divider,I2C to SPI,minimum single,4,4,4,1,6012000,166333.999,5953.1
+100.0,10000,fixed divider,I2C to SPI,burst,16,8,8,8,47686000,167764.124,6669.85
+100.0,10000,adjusted divider,UART to SPI,minimum single,4,4,4,1,1212000,825082.508,1153.1
+100.0,10000,adjusted divider,UART to SPI,burst,16,8,8,8,14286000,559988.8,3014.85
+100.0,10000,adjusted divider,SPI to UART,minimum single,4,4,4,1,2042000,489715.965,1983.1
+100.0,10000,adjusted divider,SPI to UART,burst,16,8,8,8,15856000,504540.868,3184.85
+100.0,10000,adjusted divider,UART to I2C,minimum single,4,4,4,1,3692000,270855.905,3593.1
+100.0,10000,adjusted divider,UART to I2C,burst,80,8,8,8,70126000,114080.37,13974.85
+100.0,10000,adjusted divider,I2C to UART,minimum single,4,4,4,1,5902000,169434.09,5633.1
+100.0,10000,adjusted divider,I2C to UART,burst,16,8,8,8,47846000,167203.11,6829.85
+100.0,10000,adjusted divider,SPI to I2C,minimum single,4,4,4,1,9432000,106022.053,9333.1
+100.0,10000,adjusted divider,SPI to I2C,burst,16,8,8,8,63046000,126891.476,12494.85
+100.0,10000,adjusted divider,I2C to SPI,minimum single,4,4,4,1,6012000,166333.999,5953.1
+100.0,10000,adjusted divider,I2C to SPI,burst,16,8,8,8,47686000,167764.124,6669.85
+145.0,6897,fixed divider,UART to SPI,minimum single,4,4,4,1,836537,1195404.387,794.703
+145.0,6897,fixed divider,UART to SPI,burst,16,8,8,8,9858019,811522.072,2079.16625
+145.0,6897,fixed divider,SPI to UART,minimum single,4,4,4,1,1884764,530570.406,1843.047
+145.0,6897,fixed divider,SPI to UART,burst,16,8,8,8,15326404,521975.018,2670.9935
+145.0,6897,fixed divider,UART to I2C,minimum single,4,4,4,1,2546993,392619.846,2477.571
+145.0,6897,fixed divider,UART to I2C,burst,80,8,8,8,48370867,165388.807,9638.27825
+145.0,6897,fixed divider,I2C to UART,minimum single,4,4,4,1,5886485,169880.667,5491.56
+145.0,6897,fixed divider,I2C to UART,burst,16,8,8,8,47319481,169063.562,6317.8415
+145.0,6897,fixed divider,SPI to I2C,minimum single,4,4,4,1,8408975,118920.558,8340.021
+145.0,6897,fixed divider,SPI to I2C,burst,16,8,8,8,61023118,131097.857,10517.5595
+145.0,6897,fixed divider,I2C to SPI,minimum single,4,4,4,1,5886485,169880.667,5712.264
+145.0,6897,fixed divider,I2C to SPI,burst,16,8,8,8,47209129,169458.75,6207.4895
+145.0,6897,adjusted divider,UART to SPI,minimum single,6,6,6,1,1215872,822454.995,1174.038
+145.0,6897,adjusted divider,UART to SPI,burst,23,12,12,8,14189335,563803.73,3030.95225
+145.0,6897,adjusted divider,SPI to UART,minimum single,6,6,6,1,2022704,494387.711,1980.987
+145.0,6897,adjusted divider,SPI to UART,burst,23,12,12,8,15809194,506034.653,3153.7835
+145.0,6897,adjusted divider,UART to I2C,minimum single,6,6,6,1,3781556,264441.41,3698.34
+145.0,6897,adjusted divider,UART to I2C,burst,116,12,12,8,70317121,113770.301,14176.50425
+145.0,6897,adjusted divider,I2C to UART,minimum single,6,6,6,1,5886485,169880.667,5629.5
+145.0,6897,adjusted divider,I2C to UART,burst,23,12,12,8,47802271,167356.066,6800.6315
+145.0,6897,adjusted divider,SPI to I2C,minimum single,6,6,6,1,9512495,105124.891,9429.747
+145.0,6897,adjusted divider,SPI to I2C,burst,23,12,12,8,63230158,126521.904,12697.0115
+145.0,6897,adjusted divider,I2C to SPI,minimum single,6,6,6,1,6003734,166563.009,5960.556
+145.0,6897,adjusted divider,I2C to SPI,burst,23,12,12,8,47705713,167694.8,6704.0735
+150.0,6667,fixed divider,UART to SPI,minimum single,4,4,4,1,808707,1236541.788,768.138
+150.0,6667,fixed divider,UART to SPI,burst,16,8,8,8,9529809,839471.179,2009.53375
+150.0,6667,fixed divider,SPI to UART,minimum single,4,4,4,1,1875337,533237.493,1834.858
+150.0,6667,fixed divider,SPI to UART,burst,16,8,8,8,15289377,523239.109,2634.046625
+150.0,6667,fixed divider,UART to I2C,minimum single,4,4,4,1,2462123,406153.551,2394.886
+150.0,6667,fixed divider,UART to I2C,burst,80,8,8,8,46758337,171092.483,9316.56575
+150.0,6667,fixed divider,I2C to UART,minimum single,4,4,4,1,5885335,169913.862,5481.707
+150.0,6667,fixed divider,I2C to UART,burst,16,8,8,8,47282690,169195.111,6279.10425
+150.0,6667,fixed divider,SPI to I2C,minimum single,4,4,4,1,8328723,120066.426,8261.846
+150.0,6667,fixed divider,SPI to I2C,burst,16,8,8,8,60876163,131414.327,10370.378375
+150.0,6667,fixed divider,I2C to SPI,minimum single,4,4,4,1,5885335,169913.862,5695.051
+150.0,6667,fixed divider,I2C to SPI,burst,16,8,8,8,47176018,169577.687,6172.43225
+150.0,6667,adjusted divider,UART to SPI,minimum single,6,6,6,1,1175392,850779.995,1134.823
+150.0,6667,adjusted divider,UART to SPI,burst,24,12,12,8,14250045,561401.736,2996.24975
+150.0,6667,adjusted divider,SPI to UART,minimum single,6,6,6,1,2008677,497840.121,1968.198
+150.0,6667,adjusted divider,SPI to UART,burst,24,12,12,8,15822737,505601.528,3167.406625
+150.0,6667,adjusted divider,UART to I2C,minimum single,6,6,6,1,3655516,273559.191,3574.945
+150.0,6667,adjusted divider,UART to I2C,burst,120,12,12,8,70092837,114134.344,13956.79775
+150.0,6667,adjusted divider,I2C to UART,minimum single,6,6,6,1,5885335,169913.862,5615.047
+150.0,6667,adjusted divider,I2C to UART,burst,24,12,12,8,47816050,167307.839,6812.46425
+150.0,6667,adjusted divider,SPI to I2C,minimum single,6,6,6,1,9395443,106434.577,9315.232
+150.0,6667,adjusted divider,SPI to I2C,burst,24,12,12,8,63009603,126964.774,12477.150375
+150.0,6667,adjusted divider,I2C to SPI,minimum single,6,6,6,1,5972006,167447.923,5935.063
+150.0,6667,adjusted divider,I2C to SPI,burst,24,12,12,8,47656042,167869.585,6652.45625

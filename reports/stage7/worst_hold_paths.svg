@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="569" viewBox="0 0 825 569">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="15" y="24" font-size="18" font-weight="bold">Worst 20 hold paths</text>
+<text x="15" y="45" font-size="13">Slack (ns), path rank</text>
+<path d="M235.0 52V564" stroke="#94a3b8"/>
+<text x="15" y="70" font-size="12">1</text>
+<rect x="235.0" y="57" width="279.2" height="17" fill="#2563eb"/>
+<text x="704" y="70" font-size="12">0.122</text>
+<text x="15" y="95" font-size="12">2</text>
+<rect x="235.0" y="82" width="292.9" height="17" fill="#2563eb"/>
+<text x="704" y="95" font-size="12">0.128</text>
+<text x="15" y="120" font-size="12">3</text>
+<rect x="235.0" y="107" width="299.8" height="17" fill="#2563eb"/>
+<text x="704" y="120" font-size="12">0.131</text>
+<text x="15" y="145" font-size="12">4</text>
+<rect x="235.0" y="132" width="350.1" height="17" fill="#2563eb"/>
+<text x="704" y="145" font-size="12">0.153</text>
+<text x="15" y="170" font-size="12">5</text>
+<rect x="235.0" y="157" width="357.0" height="17" fill="#2563eb"/>
+<text x="704" y="170" font-size="12">0.156</text>
+<text x="15" y="195" font-size="12">6</text>
+<rect x="235.0" y="182" width="366.2" height="17" fill="#2563eb"/>
+<text x="704" y="195" font-size="12">0.16</text>
+<text x="15" y="220" font-size="12">7</text>
+<rect x="235.0" y="207" width="382.2" height="17" fill="#2563eb"/>
+<text x="704" y="220" font-size="12">0.167</text>
+<text x="15" y="245" font-size="12">8</text>
+<rect x="235.0" y="232" width="402.8" height="17" fill="#2563eb"/>
+<text x="704" y="245" font-size="12">0.176</text>
+<text x="15" y="270" font-size="12">9</text>
+<rect x="235.0" y="257" width="418.8" height="17" fill="#2563eb"/>
+<text x="704" y="270" font-size="12">0.183</text>
+<text x="15" y="295" font-size="12">10</text>
+<rect x="235.0" y="282" width="432.5" height="17" fill="#2563eb"/>
+<text x="704" y="295" font-size="12">0.189</text>
+<text x="15" y="320" font-size="12">11</text>
+<rect x="235.0" y="307" width="441.7" height="17" fill="#2563eb"/>
+<text x="704" y="320" font-size="12">0.193</text>
+<text x="15" y="345" font-size="12">12</text>
+<rect x="235.0" y="332" width="446.3" height="17" fill="#2563eb"/>
+<text x="704" y="345" font-size="12">0.195</text>
+<text x="15" y="370" font-size="12">13</text>
+<rect x="235.0" y="357" width="453.1" height="17" fill="#2563eb"/>
+<text x="704" y="370" font-size="12">0.198</text>
+<text x="15" y="395" font-size="12">14</text>
+<rect x="235.0" y="382" width="455.4" height="17" fill="#2563eb"/>
+<text x="704" y="395" font-size="12">0.199</text>
+<text x="15" y="420" font-size="12">15</text>
+<rect x="235.0" y="407" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="420" font-size="12">0.201</text>
+<text x="15" y="445" font-size="12">16</text>
+<rect x="235.0" y="432" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="445" font-size="12">0.201</text>
+<text x="15" y="470" font-size="12">17</text>
+<rect x="235.0" y="457" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="470" font-size="12">0.201</text>
+<text x="15" y="495" font-size="12">18</text>
+<rect x="235.0" y="482" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="495" font-size="12">0.201</text>
+<text x="15" y="520" font-size="12">19</text>
+<rect x="235.0" y="507" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="520" font-size="12">0.201</text>
+<text x="15" y="545" font-size="12">20</text>
+<rect x="235.0" y="532" width="460.0" height="17" fill="#2563eb"/>
+<text x="704" y="545" font-size="12">0.201</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="469" viewBox="0 0 825 469">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="15" y="24" font-size="18" font-weight="bold">Historical setup and hold slack</text>
+<text x="15" y="45" font-size="13">Nanoseconds. Stage 5 is synthesized.</text>
+<path d="M235.0 52V464" stroke="#94a3b8"/>
+<text x="15" y="70" font-size="12">Stage 5 100 MHz WNS</text>
+<rect x="235.0" y="57" width="460.0" height="17" fill="#64748b"/>
+<text x="704" y="70" font-size="12">4.079</text>
+<text x="15" y="95" font-size="12">Stage 5 100 MHz WHS</text>
+<rect x="235.0" y="82" width="5.1" height="17" fill="#64748b"/>
+<text x="704" y="95" font-size="12">0.045</text>
+<text x="15" y="120" font-size="12">Stage 6 100 MHz WNS</text>
+<rect x="235.0" y="107" width="384.9" height="17" fill="#2563eb"/>
+<text x="704" y="120" font-size="12">3.413</text>
+<text x="15" y="145" font-size="12">Stage 6 100 MHz WHS</text>
+<rect x="235.0" y="132" width="10.6" height="17" fill="#2563eb"/>
+<text x="704" y="145" font-size="12">0.094</text>
+<text x="15" y="170" font-size="12">Stage 6B-R 100 MHz WNS</text>
+<rect x="235.0" y="157" width="351.6" height="17" fill="#2563eb"/>
+<text x="704" y="170" font-size="12">3.118</text>
+<text x="15" y="195" font-size="12">Stage 6B-R 100 MHz WHS</text>
+<rect x="235.0" y="182" width="13.8" height="17" fill="#2563eb"/>
+<text x="704" y="195" font-size="12">0.122</text>
+<text x="15" y="220" font-size="12">Stage 7 reference 100 MHz WNS</text>
+<rect x="235.0" y="207" width="351.6" height="17" fill="#2563eb"/>
+<text x="704" y="220" font-size="12">3.118</text>
+<text x="15" y="245" font-size="12">Stage 7 reference 100 MHz WHS</text>
+<rect x="235.0" y="232" width="13.8" height="17" fill="#2563eb"/>
+<text x="704" y="245" font-size="12">0.122</text>
+<text x="15" y="270" font-size="12">Stage 7 implementation 125 MHz WNS</text>
+<rect x="235.0" y="257" width="152.2" height="17" fill="#2563eb"/>
+<text x="704" y="270" font-size="12">1.35</text>
+<text x="15" y="295" font-size="12">Stage 7 implementation 125 MHz WHS</text>
+<rect x="235.0" y="282" width="9.8" height="17" fill="#2563eb"/>
+<text x="704" y="295" font-size="12">0.087</text>
+<text x="15" y="320" font-size="12">Stage 7 implementation 140 MHz WNS</text>
+<rect x="235.0" y="307" width="68.7" height="17" fill="#2563eb"/>
+<text x="704" y="320" font-size="12">0.609</text>
+<text x="15" y="345" font-size="12">Stage 7 implementation 140 MHz WHS</text>
+<rect x="235.0" y="332" width="13.8" height="17" fill="#2563eb"/>
+<text x="704" y="345" font-size="12">0.122</text>
+<text x="15" y="370" font-size="12">Stage 7 implementation 145 MHz WNS</text>
+<rect x="235.0" y="357" width="91.0" height="17" fill="#2563eb"/>
+<text x="704" y="370" font-size="12">0.807</text>
+<text x="15" y="395" font-size="12">Stage 7 implementation 145 MHz WHS</text>
+<rect x="235.0" y="382" width="13.8" height="17" fill="#2563eb"/>
+<text x="704" y="395" font-size="12">0.122</text>
+<text x="15" y="420" font-size="12">Stage 7 implementation 150 MHz WNS</text>
+<rect x="235.0" y="407" width="45.4" height="17" fill="#2563eb"/>
+<text x="704" y="420" font-size="12">0.403</text>
+<text x="15" y="445" font-size="12">Stage 7 implementation 150 MHz WHS</text>
+<rect x="235.0" y="432" width="12.2" height="17" fill="#2563eb"/>
+<text x="704" y="445" font-size="12">0.108</text>
+</svg>

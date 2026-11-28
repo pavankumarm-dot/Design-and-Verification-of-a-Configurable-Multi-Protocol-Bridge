@@ -1,0 +1,21 @@
+STARTPOINT_PIN,ENDPOINT_PIN,GROUP,STARTPOINT_CLOCK,ENDPOINT_CLOCK,STARTPOINT_CLOCK_EDGE,ENDPOINT_CLOCK_EDGE,CORNER,LOGIC_LEVELS,DATAPATH_LOGIC_DELAY,DATAPATH_NET_DELAY,ARRIVAL_TIME,REQUIRED_TIME,SKEW,UNCERTAINTY,SLACK,Rank,SourceSubsystem,DestinationSubsystem
+u_reset/release_pipe_reg[0]/C,u_reset/release_pipe_reg[1]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.141,0.056,1.617,1.495,0.000,,0.122,1,reset synchronizer,reset synchronizer
+u_ss/mosi_s1_reg/C,u_ss/mosi_s2_reg/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.141,0.058,1.619,1.491,0.000,,0.128,2,SPI slave,SPI slave
+u_ss/cs_s1_reg/C,u_ss/cs_s2_reg/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.141,0.065,1.626,1.495,0.000,,0.131,3,SPI slave,SPI slave
+u_im/data_l_reg[1]/C,u_im/sh_reg[1]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,1,0.209,0.049,1.651,1.498,0.013,,0.153,4,I2C master,I2C master
+u_im/data_l_reg[2]/C,u_im/sh_reg[2]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,1,0.209,0.051,1.653,1.497,0.013,,0.156,5,I2C master,I2C master
+u_is/scl_m_reg/C,u_is/scl_s_reg/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.056,1.613,1.453,0.000,,0.160,6,I2C slave,I2C slave
+u_is/sda_m_reg/C,u_is/sda_s_reg/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.056,1.613,1.446,0.000,,0.167,7,I2C slave,I2C slave
+u_urx/shreg_reg[0]/C,u_urx/rx_data_reg[0]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.141,0.110,1.644,1.468,0.016,,0.176,8,UART RX,UART RX
+u_ss/rx_sh_reg[6]/C,u_ss/rx_data_reg[7]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.112,1.670,1.487,0.015,,0.183,9,SPI slave,SPI slave
+u_urx/FSM_sequential_state_reg[1]/C,u_urx/frame_err_reg/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,1,0.186,0.136,1.712,1.523,0.013,,0.189,10,UART RX,UART RX
+u_urx/shreg_reg[1]/C,u_urx/rx_data_reg[1]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.141,0.120,1.654,1.461,0.016,,0.193,11,UART RX,UART RX
+u_ctl/tx_data_reg[6]/C,u_im/data_l_reg[6]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.111,1.668,1.473,0.016,,0.195,12,bridge controller,I2C master
+u_ss/rx_sh_reg[3]/C,u_ss/rx_data_reg[4]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.124,1.682,1.484,0.015,,0.198,13,SPI slave,SPI slave
+u_utx/shreg_reg[6]/C,u_utx/shreg_reg[5]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,1,0.186,0.105,1.684,1.485,0.000,,0.199,14,UART TX,UART TX
+u_fifo/wr_ptr_reg[0]/C,u_fifo/mem_reg_0_7_6_7/DP/WADR0,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.364,1.920,1.719,0.017,,0.201,15,FIFO,FIFO
+u_fifo/wr_ptr_reg[0]/C,u_fifo/mem_reg_0_7_6_7/SP/WADR0,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.364,1.920,1.719,0.017,,0.201,16,FIFO,FIFO
+u_fifo/wr_ptr_reg[0]/C,u_fifo/mem_reg_0_7_6_7__0/DP/WADR0,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.364,1.920,1.719,0.017,,0.201,17,FIFO,FIFO
+u_fifo/wr_ptr_reg[0]/C,u_fifo/mem_reg_0_7_6_7__0/SP/WADR0,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,0,0.164,0.364,1.920,1.719,0.017,,0.201,18,FIFO,FIFO
+u_ss/bit_cnt_reg[0]/C,u_ss/bit_cnt_reg[1]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,1,0.186,0.119,1.726,1.525,0.013,,0.201,19,SPI slave,SPI slave
+u_ss/bit_cnt_reg[0]/C,u_ss/bit_cnt_reg[2]/D,bridge_clk,bridge_clk,bridge_clk,0.000,0.000,Fast,1,0.186,0.120,1.727,1.526,0.013,,0.201,20,SPI slave,SPI slave

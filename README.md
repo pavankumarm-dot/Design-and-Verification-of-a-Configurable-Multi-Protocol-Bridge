@@ -25,3 +25,5 @@ Stage 5 passed default Artix-7 synthesis and paired RTL/functional-netlist verif
 Stage 6 passed virtual implementation, constrained routed timing and three-way functional comparison. Board deployment and structural coverage remain open. See [Stage 6 results](docs/stage6_fpga_implementation.md).
 
 The Stage 6B-R modular revision adds shared asynchronous-assertion, synchronous-release reset. See the [reset hardening workflow](docs/reset_hardening_workflow.md) and [stage review](docs/stage6br_reset_signoff.md).
+
+Stage 7 reproduced the virtual 100 MHz reference, measured all six conversion routes and estimated FPGA power using Vivado and XSim 2026.1. The original route passed through 145 MHz, and a fresh experimental implementation met internal timing at 150 MHz. The official reference remains 100 MHz. See the [characterization overview](docs/stage7_performance_characterization.md) and [engineering sign-off](docs/stage7_performance_signoff.md).

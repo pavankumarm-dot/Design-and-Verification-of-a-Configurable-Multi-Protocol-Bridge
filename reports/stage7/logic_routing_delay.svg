@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="1069" viewBox="0 0 825 1069">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="15" y="24" font-size="18" font-weight="bold">Setup data-path delay</text>
+<text x="15" y="45" font-size="13">Nanoseconds, logic in blue and routing in green</text>
+<path d="M235.0 52V1064" stroke="#94a3b8"/>
+<text x="15" y="70" font-size="12">1 logic</text>
+<rect x="235.0" y="57" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="70" font-size="12">2.874</text>
+<text x="15" y="95" font-size="12">1 routing</text>
+<rect x="235.0" y="82" width="453.1" height="17" fill="#059669"/>
+<text x="704" y="95" font-size="12">3.664</text>
+<text x="15" y="120" font-size="12">2 logic</text>
+<rect x="235.0" y="107" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="120" font-size="12">2.874</text>
+<text x="15" y="145" font-size="12">2 routing</text>
+<rect x="235.0" y="132" width="453.1" height="17" fill="#059669"/>
+<text x="704" y="145" font-size="12">3.664</text>
+<text x="15" y="170" font-size="12">3 logic</text>
+<rect x="235.0" y="157" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="170" font-size="12">2.874</text>
+<text x="15" y="195" font-size="12">3 routing</text>
+<rect x="235.0" y="182" width="453.1" height="17" fill="#059669"/>
+<text x="704" y="195" font-size="12">3.664</text>
+<text x="15" y="220" font-size="12">4 logic</text>
+<rect x="235.0" y="207" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="220" font-size="12">2.874</text>
+<text x="15" y="245" font-size="12">4 routing</text>
+<rect x="235.0" y="232" width="453.1" height="17" fill="#059669"/>
+<text x="704" y="245" font-size="12">3.664</text>
+<text x="15" y="270" font-size="12">5 logic</text>
+<rect x="235.0" y="257" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="270" font-size="12">2.874</text>
+<text x="15" y="295" font-size="12">5 routing</text>
+<rect x="235.0" y="282" width="453.1" height="17" fill="#059669"/>
+<text x="704" y="295" font-size="12">3.664</text>
+<text x="15" y="320" font-size="12">6 logic</text>
+<rect x="235.0" y="307" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="320" font-size="12">2.874</text>
+<text x="15" y="345" font-size="12">6 routing</text>
+<rect x="235.0" y="332" width="448.0" height="17" fill="#059669"/>
+<text x="704" y="345" font-size="12">3.623</text>
+<text x="15" y="370" font-size="12">7 logic</text>
+<rect x="235.0" y="357" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="370" font-size="12">2.874</text>
+<text x="15" y="395" font-size="12">7 routing</text>
+<rect x="235.0" y="382" width="448.0" height="17" fill="#059669"/>
+<text x="704" y="395" font-size="12">3.623</text>
+<text x="15" y="420" font-size="12">8 logic</text>
+<rect x="235.0" y="407" width="355.4" height="17" fill="#2563eb"/>
+<text x="704" y="420" font-size="12">2.874</text>
+<text x="15" y="445" font-size="12">8 routing</text>
+<rect x="235.0" y="432" width="448.0" height="17" fill="#059669"/>
+<text x="704" y="445" font-size="12">3.623</text>
+<text x="15" y="470" font-size="12">9 logic</text>
+<rect x="235.0" y="457" width="318.2" height="17" fill="#2563eb"/>
+<text x="704" y="470" font-size="12">2.573</text>
+<text x="15" y="495" font-size="12">9 routing</text>
+<rect x="235.0" y="482" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="495" font-size="12">3.72</text>
+<text x="15" y="520" font-size="12">10 logic</text>
+<rect x="235.0" y="507" width="318.2" height="17" fill="#2563eb"/>
+<text x="704" y="520" font-size="12">2.573</text>
+<text x="15" y="545" font-size="12">10 routing</text>
+<rect x="235.0" y="532" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="545" font-size="12">3.72</text>
+<text x="15" y="570" font-size="12">11 logic</text>
+<rect x="235.0" y="557" width="318.2" height="17" fill="#2563eb"/>
+<text x="704" y="570" font-size="12">2.573</text>
+<text x="15" y="595" font-size="12">11 routing</text>
+<rect x="235.0" y="582" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="595" font-size="12">3.72</text>
+<text x="15" y="620" font-size="12">12 logic</text>
+<rect x="235.0" y="607" width="318.2" height="17" fill="#2563eb"/>
+<text x="704" y="620" font-size="12">2.573</text>
+<text x="15" y="645" font-size="12">12 routing</text>
+<rect x="235.0" y="632" width="460.0" height="17" fill="#059669"/>
+<text x="704" y="645" font-size="12">3.72</text>
+<text x="15" y="670" font-size="12">13 logic</text>
+<rect x="235.0" y="657" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="670" font-size="12">2.562</text>
+<text x="15" y="695" font-size="12">13 routing</text>
+<rect x="235.0" y="682" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="695" font-size="12">3.472</text>
+<text x="15" y="720" font-size="12">14 logic</text>
+<rect x="235.0" y="707" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="720" font-size="12">2.562</text>
+<text x="15" y="745" font-size="12">14 routing</text>
+<rect x="235.0" y="732" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="745" font-size="12">3.472</text>
+<text x="15" y="770" font-size="12">15 logic</text>
+<rect x="235.0" y="757" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="770" font-size="12">2.562</text>
+<text x="15" y="795" font-size="12">15 routing</text>
+<rect x="235.0" y="782" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="795" font-size="12">3.472</text>
+<text x="15" y="820" font-size="12">16 logic</text>
+<rect x="235.0" y="807" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="820" font-size="12">2.562</text>
+<text x="15" y="845" font-size="12">16 routing</text>
+<rect x="235.0" y="832" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="845" font-size="12">3.472</text>
+<text x="15" y="870" font-size="12">17 logic</text>
+<rect x="235.0" y="857" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="870" font-size="12">2.562</text>
+<text x="15" y="895" font-size="12">17 routing</text>
+<rect x="235.0" y="882" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="895" font-size="12">3.472</text>
+<text x="15" y="920" font-size="12">18 logic</text>
+<rect x="235.0" y="907" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="920" font-size="12">2.562</text>
+<text x="15" y="945" font-size="12">18 routing</text>
+<rect x="235.0" y="932" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="945" font-size="12">3.472</text>
+<text x="15" y="970" font-size="12">19 logic</text>
+<rect x="235.0" y="957" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="970" font-size="12">2.562</text>
+<text x="15" y="995" font-size="12">19 routing</text>
+<rect x="235.0" y="982" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="995" font-size="12">3.472</text>
+<text x="15" y="1020" font-size="12">20 logic</text>
+<rect x="235.0" y="1007" width="316.8" height="17" fill="#2563eb"/>
+<text x="704" y="1020" font-size="12">2.562</text>
+<text x="15" y="1045" font-size="12">20 routing</text>
+<rect x="235.0" y="1032" width="429.3" height="17" fill="#059669"/>
+<text x="704" y="1045" font-size="12">3.472</text>
+</svg>

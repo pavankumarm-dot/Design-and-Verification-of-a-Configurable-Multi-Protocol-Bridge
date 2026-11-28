@@ -5,7 +5,7 @@ param(
     [ValidateRange(1,1800)][int]$TimeoutSeconds=240,
     [string]$VivadoBin=$env:BRIDGE_VIVADO_BIN,
     [switch]$Waves,
-    [ValidateSet('stage3','stage5','stage6br')][string]$BuildStage='stage3',
+    [ValidateSet('stage3','stage5','stage6br','stage7')][string]$BuildStage='stage3',
     [switch]$InjectFailure
 )
 $ErrorActionPreference='Stop'

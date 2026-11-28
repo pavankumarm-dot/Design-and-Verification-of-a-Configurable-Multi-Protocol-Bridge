@@ -1,0 +1,11 @@
+Workload,Name,SAIF,DurationPs,ClockTransitions,Matched,Unmatched,DesignNets,MatchPct,Hierarchy
+0,Idle,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-0/activity.saif,100300000,20059,727,217,944,77.01,tb_bridge_integrated/dut
+1,UART to SPI,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-1/activity.saif,53162000,10632,765,179,944,81.04,tb_bridge_integrated/dut
+2,SPI to UART,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-2/activity.saif,59532000,11906,765,179,944,81.04,tb_bridge_integrated/dut
+3,UART to I2C,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-3/activity.saif,262602000,52520,765,179,944,81.04,tb_bridge_integrated/dut
+4,I2C to UART,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-4/activity.saif,188732000,37746,765,179,944,81.04,tb_bridge_integrated/dut
+5,SPI to I2C,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-5/activity.saif,236322000,47264,765,179,944,81.04,tb_bridge_integrated/dut
+6,I2C to SPI,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-6/activity.saif,188572000,37714,765,179,944,81.04,tb_bridge_integrated/dut
+7,Mixed routes,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-7/activity.saif,260068000,52013,765,179,944,81.04,tb_bridge_integrated/dut
+8,UART to SPI burst,build/stage7/activity-834a1d34672d4400aa0ad1638faa69b0/workload-8/activity.saif,14738000,2947,765,179,944,81.04,tb_bridge_integrated/dut
+9,UART to SPI high activity,build/stage7/activity-22044d4cc231424a8da1a2feecc6a3b7/workload-9/activity.saif,25270000,5053,765,179,944,81.04,tb_bridge_integrated/dut

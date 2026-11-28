@@ -1,0 +1,9 @@
+Stage,Analysis,MHz,LUTs,FFs,WNS,WHS
+Stage 5,synthesized estimate,100,358,296,4.079,0.045
+Stage 6,routed,100,342,296,3.413,0.094
+Stage 6B-R,routed,100.0,344,298,3.118,0.122
+Stage 7 reference,routed,100.0,344,298,3.118,0.122
+Stage 7 implementation,routed,125.0,344,298,1.35,0.087
+Stage 7 implementation,routed,140.0,343,298,0.609,0.122
+Stage 7 implementation,routed,145.0,343,298,0.807,0.122
+Stage 7 implementation,routed,150.0,343,298,0.403,0.108
