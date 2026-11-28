@@ -1,0 +1,7 @@
+Metric,Stage6,Stage6BR,Delta
+WNS ns,3.413,3.118,-0.295
+TNS ns,0.0,0.0,0.0
+Setup failing,0,0,0
+WHS ns,0.094,0.122,0.028
+THS ns,0.0,0.0,0.0
+Hold failing,0,0,0

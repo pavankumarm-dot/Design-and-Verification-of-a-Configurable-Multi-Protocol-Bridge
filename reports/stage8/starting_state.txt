@@ -1,0 +1,5 @@
+Starting tree clean as checked before Stage 8 edits.
+Branch vivado-migration, HEAD and origin/vivado-migration 3d90a4fb2e97f7fc5de51d391299261f2b2948a1.
+main and origin/main 00fda40e2ed46513d2e6a24807742ac4578cd5f4.
+Both live GitHub heads verified through GitHub connector.
+Stage 7 signs off the virtual characterization scope. No license file was present at repository root.

@@ -1,0 +1,2 @@
+synth WARNING: [Synth 8-7129] Port spi_m_miso in module bridge_top is either unconnected or has no load
+The unused SPI master MISO input remains a top-level port. The bridge discards the received value. DRC retains NSTD-1, UCIO-1 and CFGBVS-1. See reference_drc.rpt.

@@ -1,0 +1,7 @@
+Suite,ElapsedSeconds,Basis
+unit,44.72,first native command creation to validated suite result
+integration,64.82,first native command creation to validated suite result
+legacy,55.25,first native command creation to validated suite result
+enhanced,361.42,first native command creation to validated suite result
+reset,24.06,first native command creation to validated suite result
+binReplay,19.51,first native command creation to validated suite result

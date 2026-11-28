@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 350" role="img">
+<title>bridge_top · one 100 MHz system clock</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#476181"/></marker></defs>
+<rect width="100%" height="100%" fill="#f3f7fb"/>
+<text x="36" y="47" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="26" font-weight="700">bridge_top · one 100 MHz system clock</text>
+<polyline points="212,144 265,144" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="455,137 588,137" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="588,159 455,159" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="212,273 265,273" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="455,273 588,273" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="36" y="115" width="176" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="48" y="139" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Host write / readback</text>
+<rect x="265" y="115" width="190" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="277" y="139" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">u_cfg</text>
+<text x="277" y="158" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">config_register</text>
+<rect x="588" y="115" width="170" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="600" y="139" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">u_ctl</text>
+<text x="600" y="158" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">bridge_controller</text>
+<rect x="36" y="244" width="176" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="48" y="268" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">External reset</text>
+<rect x="265" y="244" width="190" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="277" y="268" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">u_reset</text>
+<text x="277" y="287" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">reset_synchronizer</text>
+<rect x="588" y="244" width="170" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="600" y="268" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Internal reset</text>
+<text x="600" y="287" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">stateful modules</text>
+</svg>

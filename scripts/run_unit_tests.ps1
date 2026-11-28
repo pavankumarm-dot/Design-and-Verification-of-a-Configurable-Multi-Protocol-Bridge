@@ -2,7 +2,7 @@ param(
     [string[]]$Tests = @('uart_tx','uart_rx','spi_master','spi_slave','i2c_master','i2c_slave','fifo','config_register','config_lock'),
     [ValidateRange(1,1800)][int]$TimeoutSeconds = 180,
     [string]$VivadoBin = $env:BRIDGE_VIVADO_BIN,
-    [ValidateSet('stage2','stage5','stage6br')][string]$BuildStage='stage2',
+    [ValidateSet('stage2','stage5','stage6br','stage8')][string]$BuildStage='stage2',
     [switch]$InjectFailure
 )
 $ErrorActionPreference = 'Stop'

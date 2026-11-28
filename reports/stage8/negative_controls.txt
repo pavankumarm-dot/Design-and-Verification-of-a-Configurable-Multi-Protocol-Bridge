@@ -1,0 +1,24 @@
+PASS real smoke baseline
+PASS rejected missing pass marker
+PASS rejected missing expected output
+PASS rejected unexpected duplicate output
+PASS rejected timeout
+PASS rejected incomplete simulation
+PASS rejected missing process status
+PASS rejected inconsistent mode counts
+PASS rejected inconsistent delivery summary
+PASS rejected deliberate mismatch marker
+PASS rejected failed route status
+PASS rejected malformed timing report
+PASS rejected missing timing report
+PASS rejected missing transaction
+PASS rejected malformed result
+PASS rejected missing completion
+PASS rejected timeout
+PASS rejected missing netlist
+PASS rejected wrong top port inventory
+PASS rejected missing route and 256 byte functional bins with a stale PASS verdict
+PASS fresh XSim run rejected injected expectation mismatch
+Reused hash-verified Stage 7 negative evidence for invalid hash, incorrect part/clock, negative setup, SAIF annotation and actual XSim timeout.
+Fresh enhanced assertion controls and reset controls are recorded by their suite verdicts.
+Injected payload mismatch and coverage fixtures are cross-checked against preserved historical results.

@@ -1,0 +1,5 @@
+# Preserve archived reports in Git while excluding host-bearing probe logs from Git exports.
+/reports/stage1/probe_spi_reset.log export-ignore
+/reports/stage2/spi-corrected.log export-ignore
+/reports/stage2/spi-before.log export-ignore
+/reports/stage2/spi-after.log export-ignore

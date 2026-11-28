@@ -3,7 +3,7 @@ param(
     [ValidateSet('RTL','Netlist')][string]$Design,
     [ValidateSet('smoke','exhaustive','matrix','burst','fifo','modes','arbitration','errors','reset','maximum','random')][string[]]$Cases=@('smoke'),
     [ValidateRange(1,1800)][int]$TimeoutSeconds=1800,
-    [ValidateSet('stage5','stage6','stage6br','stage7')][string]$BuildStage='stage5',
+    [ValidateSet('stage5','stage6','stage6br','stage7','stage8')][string]$BuildStage='stage5',
     [switch]$InjectMismatch
 )
 $ErrorActionPreference='Stop'
@@ -11,7 +11,7 @@ $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
 $VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin'
 $synth=(Resolve-Path -LiteralPath $SynthesisRun).Path
-$checkpoint=if($BuildStage -eq 'stage6' -or ($BuildStage -in 'stage6br','stage7' -and (Test-Path -LiteralPath "$synth/bridge_top_routed.dcp"))){'bridge_top_routed.dcp'}else{'bridge_top_synth.dcp'}
+$checkpoint=if($BuildStage -eq 'stage6' -or ($BuildStage -in 'stage6br','stage7','stage8' -and (Test-Path -LiteralPath "$synth/bridge_top_routed.dcp"))){'bridge_top_routed.dcp'}else{'bridge_top_synth.dcp'}
 foreach($f in 'bridge_top_funcsim.v',$checkpoint){
     if((Get-Item -LiteralPath "$synth/$f").Length -eq 0){throw "Empty $f"}
 }

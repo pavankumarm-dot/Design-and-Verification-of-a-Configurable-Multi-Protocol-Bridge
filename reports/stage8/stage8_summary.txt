@@ -1,0 +1,42 @@
+Stage 8 PASS for the virtual FPGA release scope.
+Starting branch vivado-migration at 3d90a4fb2e97f7fc5de51d391299261f2b2948a1. Main and origin/main remain 00fda40e2ed46513d2e6a24807742ac4578cd5f4.
+Vivado and XSim 2026.1 Build 6511674. Official reference 100 MHz using xc7a35tcpg236-1.
+8A Repository, source and artifact audit PASS
+8B Frozen RTL regression PASS
+8C Assertions and functional observations PASS
+8D Fresh virtual implementation and pin/SDF validation PASS
+8E Requirements evidence PASS
+8F Architecture diagrams PASS
+8G User and register documentation PASS
+8H Simulation demo PASS
+8I Repository landing page PASS
+8J Virtual release preparation PASS
+All production and original SV sources preserved. Historical evidence and native implementation files verified.
+Stage 6B-R manifest has ten superseded tracked-document/script working-file hashes. The historical Git snapshots are documented separately.
+Fresh nine unit benches passed 3,537 checks. Sixteen integrated scenarios passed 36,518 checks with 3,472 deliveries.
+1,536 exhaustive and 1,000 random conversions passed. Both legacy seeds passed plus the expected negative control.
+49 enhanced cases passed with 28 rules active. Fresh 1,731 mandatory integrated bins observed.
+Completion obligations: 3,757 created, 3,750 completed, seven reset cancellations, zero expired, unresolved or unexpected.
+Reset-specific: 507 unit checks and 1,440 integration checks in 20 scenarios. 29 obligations, 20 completed, nine cancelled.
+Historical cumulative checks remain 42,075, computed from 40,128 historic checks plus 1,947 reset checks. Replays are excluded.
+Fresh routed reference {'luts': 344, 'ff': 298, 'nets': 641, 'wns': 3.118, 'tns': 0.0, 'whs': 0.122, 'ths': 0.0, 'recovery': 4.965, 'removal': 0.768, 'pulse': 3.75, 'sync': 8, 'ports': 55}. Historical Stage 6B-R and Stage 7 numerical reference metrics match.
+No synthesized unintended latches. FIFO remains inferred distributed RAM. Board DRC NSTD-1, UCIO-1 and CFGBVS-1 remain open.
+13 fresh pin cases per design with 2,853 matching records. This is simulation-based comparison.
+9 targeted SDF cases passed. 5 first-stage release or downstream assertion-edge diagnostics retained.
+27 requirements traced, including four open physical/structural requirements. Five SVG architecture figures and a controller Mermaid diagram.
+28 demo payloads matched. The captured waveform database opened with the Vivado waveform commands.
+Historical Stage 7 performance at 100 MHz by route / default latency us / lossless throughput kB/s.
+UART to SPI / 3.013 / 607.19
+SPI to UART / 2.673 / 541.71
+UART to I2C / 7.893 / 122.07
+I2C to UART / 5.793 / 169.97
+SPI to I2C / 7.393 / 135.67
+I2C to SPI / 5.633 / 170.11
+Historical Stage 7 slack-derived estimate 145.31 MHz. Fixed-route pass 145 and fail 146 MHz.
+Historical fresh 150 MHz experiment had +0.403 ns setup, +0.108 ns hold, +1.144 ns recovery and +0.779 ns removal. Reduced pin verification delivered 114 bytes per design. Four targeted SDF tests passed functional recovery.
+Stage 7 historical estimates: 80/85 mW vectorless at 100/150 MHz, both Low confidence. SAIF 70 mW idle and 72–73 mW active. 727/944 idle and 765/944 active nets matched over ten workloads.
+Fresh negative fixtures and preserved controls cover malformed, missing, mismatched, wrong-device, wrong-clock, invalid-routing, negative-slack, failed annotation and timeout evidence.
+Qualified structural coverage remains blocked. Physical pin, external timing, CDC, reset, power, Fmax and board testing remain open.
+Ready for review of a virtual project release. No commit, push, tag, merge, bitstream or board programming was made.
+Reproduce using scripts/run_demo.cmd, then scripts/run_stage8.cmd with unit, integrated, regression, reference, pins, sdf, negative, audit and report. See README.md for full instructions.
+See file_inventory.txt, final_git_status.txt and artifact_manifest.csv for the release inventory.

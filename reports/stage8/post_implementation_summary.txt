@@ -1,0 +1,4 @@
+13 cases on each corrected design and compared against preserved Stage 6.
+2,853 decoded records matched, including public status, transaction order and timing.
+1,536 exhaustive and 600 deterministic randomized conversions per design.
+All six maximum divider routes completed. The existing host wait absorbs reset release latency.

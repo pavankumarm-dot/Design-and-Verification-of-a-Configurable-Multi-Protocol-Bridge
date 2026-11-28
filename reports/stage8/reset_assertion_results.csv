@@ -1,0 +1,35 @@
+Suite,Check,Activations,Failures
+enhanced historical,R_CONFIG_DECODE,5572,0
+enhanced historical,R_CONFIG_STABLE,60,0
+enhanced historical,R_CTRL,5572,0
+enhanced historical,R_FIFO_EMPTY_POP,3758,0
+enhanced historical,R_FIFO_EVENTS,8438,0
+enhanced historical,R_FIFO_FLAGS,22049270,0
+enhanced historical,R_FIFO_POINTERS,22049234,0
+enhanced historical,R_FIFO_RANGE,22049270,0
+enhanced historical,R_FIFO_UPDATE,22049234,0
+enhanced historical,R_I2C_GATE,17594713,0
+enhanced historical,R_I2C_NACK,1190,0
+enhanced historical,R_I2C_SIGNAL,2486,0
+enhanced historical,R_KNOWN,22049270,0
+enhanced historical,R_LOCK,21986332,0
+enhanced historical,R_NATIVE_INVALID,12102,0
+enhanced historical,R_NATIVE_ONEHOT,3757,0
+enhanced historical,R_NATIVE_UART,1247,0
+enhanced historical,R_RESET,262,0
+enhanced historical,R_ROUTE,15859,0
+enhanced historical,R_SPI_ALIGN,2527,0
+enhanced historical,R_SPI_EDGES,1261,0
+enhanced historical,R_SPI_RX,7,0
+enhanced historical,R_STATE,22049270,0
+enhanced historical,R_STATUS,20201376,0
+enhanced historical,R_STICKY,22049234,0
+enhanced historical,R_UART_IDLE,17769897,0
+enhanced historical,R_UART_RX,1331,0
+enhanced historical,R_UART_START,1247,0
+reset synchronizer,external assertions,45,0
+reset synchronizer,clocked release transitions,44,0
+reset synchronizer,sequence checks,507,0
+reset integration,two-edge release sequence,21,0
+reset integration,each FIFO/default/no-start/sticky check,120,0
+reset integration,completion obligations cancelled,9,0

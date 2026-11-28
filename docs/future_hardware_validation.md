@@ -1,0 +1,3 @@
+# Future hardware validation
+
+Map the 55-bit interface to a reviewed Basys 3 integration harness and document which signals remain internal. Set board-specific I/O standards, bank voltages and configuration properties. Resolve board DRCs, then specify input/output delays and CDC timing using external interface limits. Review I2C open-drain buffering, pull-ups and load assumptions, plus protocol ingress and reset pulse widths. Exercise reset and all six routes on a physical board with independent captures. Use repeatable environmental conditions to evaluate timing margin and measure board power for the same workloads.

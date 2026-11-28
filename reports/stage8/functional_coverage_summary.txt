@@ -1,0 +1,2 @@
+All 1,731 mandatory functional bins were freshly observed. See integrated_functional_bins.csv.
+Stage 4C qualified structural coverage remains blocked. Historical coverage applies to the previous RTL revision.

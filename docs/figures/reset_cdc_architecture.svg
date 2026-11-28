@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 366" role="img">
+<title>Reset and external protocol synchronization</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#476181"/></marker></defs>
+<rect width="100%" height="100%" fill="#f3f7fb"/>
+<text x="36" y="47" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="26" font-weight="700">Reset and external protocol synchronization</text>
+<polyline points="218,136 272,136" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="218,119 235,119 235,88 559,88 559,107" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="449,136 507,136" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="671,136 730,136" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="389,289 443,289" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="649,289 701,289" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="28" y="107" width="190" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="40" y="131" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">rst_n</text>
+<text x="40" y="150" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">asynchronous assertion</text>
+<rect x="272" y="107" width="177" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="284" y="131" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">u_reset</text>
+<text x="284" y="150" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">release_pipe[0]</text>
+<rect x="507" y="107" width="164" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="519" y="131" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">u_reset</text>
+<text x="519" y="150" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">release_pipe[1]</text>
+<rect x="730" y="107" width="208" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="742" y="131" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">internal_rst_n</text>
+<text x="742" y="150" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">downstream reset</text>
+<rect x="28" y="260" width="361" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="40" y="284" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">UART RX, SPI slave SCLK / CS / MOSI</text>
+<text x="40" y="303" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">I2C master SDA, I2C slave SCL / SDA</text>
+<rect x="443" y="260" width="206" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="455" y="284" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Seven two-register pairs</text>
+<text x="455" y="303" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">ASYNC_REG</text>
+<rect x="701" y="260" width="237" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="713" y="284" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Synchronized levels</text>
+<text x="713" y="303" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">protocol engines</text>
+</svg>

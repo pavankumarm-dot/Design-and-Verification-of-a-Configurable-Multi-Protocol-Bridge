@@ -61,3 +61,7 @@ Run scripts/run_stage6br.cmd regression for the corrected modular revision. The 
 ## Stage 7 timing and performance regression
 
 Run `scripts/run_stage7.cmd regression` to repeat the corrected 100 MHz RTL, synthesized and routed pin comparisons. Stage 7 also has isolated protocol performance, higher-frequency functional, timing-netlist and negative-control entry points. [Stage 7 workflow](stage7_characterization_workflow.md)
+
+## Stage 8 virtual release verification
+
+The Stage 8 runner separates the frozen RTL regression, fresh 100 MHz reference implementation, pin comparisons, SDF probes and release report. Start with the Windows CMD commands in the repository README. [Reproduction commands](../README.md#reproduce-from-windows-cmd) · [Final sign-off](final_engineering_signoff.md)

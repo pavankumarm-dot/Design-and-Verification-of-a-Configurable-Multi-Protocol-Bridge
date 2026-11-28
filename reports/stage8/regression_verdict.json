@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "sections": {
+    "8A": "PASS",
+    "8B": "PASS",
+    "8C": "PASS",
+    "8D": "PASS",
+    "8E": "PASS",
+    "8F": "PASS",
+    "8G": "PASS",
+    "8H": "PASS",
+    "8I": "PASS",
+    "8J": "PASS"
+  },
+  "startingCommit": "3d90a4fb2e97f7fc5de51d391299261f2b2948a1",
+  "branch": "vivado-migration",
+  "vivado": "2026.1 Build 6511674",
+  "reference": {
+    "luts": 344,
+    "ff": 298,
+    "nets": 641,
+    "wns": 3.118,
+    "tns": 0.0,
+    "whs": 0.122,
+    "ths": 0.0,
+    "recovery": 4.965,
+    "removal": 0.768,
+    "pulse": 3.75,
+    "sync": 8,
+    "ports": 55
+  },
+  "rtl": {
+    "status": "PASS",
+    "unitChecks": 3537,
+    "integrationChecks": 36518,
+    "deliveries": 3472,
+    "functionalBins": 1731,
+    "legacyCases": 3,
+    "enhancedCases": 49,
+    "completion": {
+      "created": 3757,
+      "completed": 3750,
+      "cancelled": 7,
+      "expired": 0,
+      "outstanding": 0,
+      "failures": 0
+    },
+    "resetCompletion": {
+      "enabled": 19492,
+      "created": 29,
+      "completed": 20,
+      "cancelled": 9,
+      "expired": 0,
+      "outstanding": 0,
+      "failures": 0,
+      "expected": ""
+    },
+    "resetIntegrationChecks": 1440,
+    "resetIntegrationDeliveries": 20,
+    "resetUnitChecks": 507,
+    "runs": {
+      "unit": "build/stage8/unit-2f05d6b447cb4333998ac1d15dcd2464",
+      "integration": "build/stage8/run-a1d7148ee0ad4ff7956c0b6c0cf37231",
+      "legacy": "build/stage8/run-e84b25bed8264d1789ed0176ee29389d",
+      "enhanced": "build/stage8/run-282657590a1640c69fefd862b5f5a26f",
+      "reset": "build/stage8/reset-rtl-88c69d021ee24b4f9c16038d9a205ba9",
+      "binReplay": "build/stage8/run-336b40fe604548f0ac3c3adacc10d93b"
+    }
+  },
+  "matchedPinRecords": 2853,
+  "sdfCases": 9,
+  "sdfDiagnostics": 5,
+  "historicalIndependentChecks": 42075,
+  "structuralCoverage": "BLOCKED",
+  "physicalQualification": "PENDING"
+}

@@ -1,9 +1,9 @@
-param([int]$TimeoutSeconds=180)
+param([ValidateSet('stage6br','stage8')][string]$BuildStage='stage6br', [int]$TimeoutSeconds=180)
 $ErrorActionPreference='Stop'
 . "$PSScriptRoot/invoke_vivado_tool.ps1"
 $root=Split-Path $PSScriptRoot -Parent
 $VivadoBin='P:/AMDDesignTools/2026.1/Vivado/bin'
-$dir=(New-Item -ItemType Directory "$root/build/stage6br/reset-rtl-$([guid]::NewGuid().ToString('N'))").FullName
+$dir=(New-Item -ItemType Directory "$root/build/$BuildStage/reset-rtl-$([guid]::NewGuid().ToString('N'))").FullName
 Write-Output $dir
 $env:TEMP=$dir
 $env:TMP=$dir
@@ -31,7 +31,7 @@ $unit = foreach ($trial in 'positive','missing','premature','transition') {
     }
     [pscustomobject]@{Trial=$trial;Verdict='PASS';Checks=$result.Groups[1].Value;Assertions=$result.Groups[2].Value;Releases=$result.Groups[3].Value;Log=$logPath.Substring($root.Length+1)}
 }
-$unit | Export-Csv "$root/reports/stage6br/reset_unit_results.csv" -NoTypeInformation
+$unit | Export-Csv "$root/reports/$BuildStage/reset_unit_results.csv" -NoTypeInformation
 $checkers = 'bridge_completion_checker','bridge_invariant_checker','bridge_assertions_vivado' | ForEach-Object {"""$tb/assertions/$_.sv"""}
 $null=Invoke-Tool $dir compile-integration xvlog "--sv -d STAGE6BR_RESET_CASES -i ""$tb/integration/common"" -i ""$tb/reset"" $rtl ""$tb/integration/tb_bridge_integrated.sv"" $checkers"
 $null=Invoke-Tool $dir elaborate-integration xelab 'work.tb_bridge_integrated -s reset_integration'
@@ -46,6 +46,6 @@ if ($cases.Count -ne 20 -or @($cases | ForEach-Object {$_.Groups[1].Value} | Sor
 }
 $cases | ForEach-Object {
     [pscustomobject]@{Case=$_.Groups[1].Value;RecoveryRoute=$_.Groups[2].Value;Checks=$_.Groups[3].Value;Verdict='PASS'}
-} | Export-Csv "$root/reports/stage6br/reset_integration_results.csv" -NoTypeInformation
+} | Export-Csv "$root/reports/$BuildStage/reset_integration_results.csv" -NoTypeInformation
 $assertions | ConvertTo-Json -Depth 10 | Set-Content "$dir/assertion-verdict.json"
 $verdict | ConvertTo-Json -Depth 10 | Set-Content "$dir/integration-verdict.json"

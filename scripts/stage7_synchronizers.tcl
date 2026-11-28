@@ -20,4 +20,3 @@ foreach first [lsort $async_regs] {
 }
 close $file
 if {[llength $seen] != 16} {error "Expected eight disjoint synchronizer pairs"}
-

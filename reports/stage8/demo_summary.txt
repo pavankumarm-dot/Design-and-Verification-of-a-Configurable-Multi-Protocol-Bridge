@@ -1,0 +1,4 @@
+PASS. 28 matching decoded byte records. A5, 5A, 00 and FF on every route.
+All four SPI configurations selected. FIFO depth two observed during a paced burst.
+Busy configuration rejection, sticky clear, UART framing error and reset recovery verified.
+Use the Stage 8 waveform-view command to inspect the captured simulation.

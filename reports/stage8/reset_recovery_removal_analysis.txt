@@ -1,0 +1,10 @@
+Routed checkpoint reopened. 641 routable nets fully routed.
+External reset reaches 2 asynchronous synchronizer pins only. The arrival is intentionally unspecified in the virtual 100 MHz constraints. No reset timing exception was added.
+The final reset stage drives 296 production asynchronous reset pins.
+Worst recovery 4.965 ns at u_im/bit_idx_reg[2]/CLR.
+Worst removal 0.768 ns at u_utx/cnt_reg[10]/CLR.
+Observed min/max data path delays, including clock-to-Q: 0.717 to 4.530 ns.
+Path types and corners in worst-path reports: Max at Slow Process Corner, Min at Fast Process Corner.
+Clock insertion, effective skew and individual route delays are in reset_recovery.rpt and reset_removal.rpt.
+The reset_interstage.rpt, reset_clock_pulse_width.rpt and reset_exceptions.rpt files preserve dedicated analysis.
+The unanalyzed external reset arrival and board pulse-width budget remain deployment conditions.

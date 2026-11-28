@@ -1,0 +1,6 @@
+Corner,ReleasePhasePs,AssertionPhasePs,Scope,DiagnosticTimePs,Check,PrecedingResetEdgePs,ResetLevel,Classification
+max,3750,-2,/tb_stage6br_timing/dut/u_reset/\release_pipe_reg[0] /TChk160_12328,309873,removal,303750,1,first-stage release timing exposure
+max,5000,1260,/tb_stage6br_timing/dut/u_sm/cs_n_reg/TChk162_2526,519914,removal,511260,0,downstream assertion-edge timing-model diagnostic
+max,5000,8740,/tb_stage6br_timing/dut/u_im/scl_o_reg/TChk162_2526,529831,removal,518740,0,downstream assertion-edge timing-model diagnostic
+min,4250,-2,/tb_stage6br_timing/dut/u_reset/\release_pipe_reg[0] /TChk160_12328,309410,removal,304250,1,first-stage release timing exposure
+min,5000,0,/tb_stage6br_timing/dut/u_im/scl_o_reg/TChk162_2526,519332,removal,510000,0,downstream assertion-edge timing-model diagnostic

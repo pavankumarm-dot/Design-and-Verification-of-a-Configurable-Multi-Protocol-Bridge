@@ -1,0 +1,1 @@
+New compact reports were checked for machine identifiers and credential patterns. Four historical probe logs contain host fields and are marked export-ignore in .gitattributes. The committed report content remains unchanged. Native outputs stay ignored on the P drive. The repository has no tracked LICENSE or COPYING file. No licensing terms were added.

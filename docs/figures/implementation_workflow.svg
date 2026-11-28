@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 359" role="img">
+<title>Vivado 2026.1 · virtual reference flow</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#476181"/></marker></defs>
+<rect width="100%" height="100%" fill="#f3f7fb"/>
+<text x="36" y="47" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="26" font-weight="700">Vivado 2026.1 · virtual reference flow</text>
+<polyline points="206,135 244,135" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="404,135 442,135" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="585,135 623,135" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="763,135 798,135" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="324,164 324,253" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="693,164 693,214 609,214 609,253" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="693,164 693,214 843,214 843,253" fill="none" stroke="#476181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="28" y="106" width="178" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="40" y="130" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">12 RTL modules</text>
+<text x="40" y="149" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">10 ns reference XDC</text>
+<rect x="244" y="106" width="160" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="256" y="130" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Elaborate</text>
+<text x="256" y="149" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">synthesize</text>
+<rect x="442" y="106" width="143" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="454" y="130" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Optimize</text>
+<text x="454" y="149" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">place</text>
+<rect x="623" y="106" width="140" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="635" y="130" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Route</text>
+<text x="635" y="149" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">checkpoint</text>
+<rect x="798" y="106" width="144" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="810" y="130" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">STA / DRC</text>
+<text x="810" y="149" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">resource audit</text>
+<rect x="244" y="253" width="201" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="256" y="277" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Synthesized netlist</text>
+<text x="256" y="296" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">XSim pin regression</text>
+<rect x="513" y="253" width="193" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="525" y="277" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Routed netlist</text>
+<text x="525" y="296" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">XSim pin regression</text>
+<rect x="743" y="253" width="199" height="58" rx="9" fill="#fff" stroke="#80a0bd"/>
+<text x="755" y="277" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">Min / max SDF</text>
+<text x="755" y="296" fill="#102a43" font-family="Segoe UI,sans-serif" font-size="15">targeted XSim</text>
+</svg>

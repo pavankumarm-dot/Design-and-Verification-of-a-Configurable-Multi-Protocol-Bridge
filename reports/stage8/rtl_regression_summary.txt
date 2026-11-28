@@ -1,0 +1,8 @@
+3537 historical unit checks passed across nine benches.
+36518 historical integrated checks passed across 16 scenarios, with 3472 deliveries.
+All 1,536 exhaustive and 1,000 randomized conversions passed.
+Both legacy seeds and the legacy negative control passed.
+49 enhanced cases passed with all 28 rules meaningfully activated.
+Enhanced completion accounting: {'created': 3757, 'completed': 3750, 'cancelled': 7, 'expired': 0, 'outstanding': 0, 'failures': 0}
+Reset completion accounting: {'enabled': 19492, 'created': 29, 'completed': 20, 'cancelled': 9, 'expired': 0, 'outstanding': 0, 'failures': 0, 'expected': ''}
+Reset unit and integration check counts: 507 and 1440.

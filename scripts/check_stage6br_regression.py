@@ -8,8 +8,9 @@ import subprocess
 import sys
 
 root = Path.cwd()
-build = root / "build/stage6br"
-reports = root / "reports/stage6br"
+stage = sys.argv[1] if len(sys.argv) == 2 and sys.argv[1] == "stage8" else "stage6br"
+build = root / "build" / stage
+reports = root / "reports" / stage
 
 
 def read(path):

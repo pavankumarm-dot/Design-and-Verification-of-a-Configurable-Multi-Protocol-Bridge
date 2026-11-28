@@ -1,0 +1,7 @@
+"Phase","Seconds","Warnings","CriticalWarnings","Errors"
+"synth","71.43","1","0","0"
+"synth-reopen","28.7","0","0","0"
+"validate","23.81","0","0","0"
+"place","35.72","0","0","0"
+"route","47.65","0","0","0"
+"reports","31.83","0","0","0"

@@ -25,4 +25,3 @@ try {
 }
 Add-Content "$root/reports/stage7/negative_controls.txt" 'PASS actual XSim Tcl run rejected by the process timeout'
 $run
-

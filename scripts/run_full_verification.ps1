@@ -7,7 +7,7 @@ param(
     [uint32[]]$Seeds=@(1,7,42,123,2026),
     [ValidateRange(1,1800)][int]$TimeoutSeconds=240,
     [string]$VivadoBin=$env:BRIDGE_VIVADO_BIN,
-    [ValidateSet('stage4','stage4b','stage5','stage6br')][string]$BuildStage='stage4'
+    [ValidateSet('stage4','stage4b','stage5','stage6br','stage8')][string]$BuildStage='stage4'
 )
 $ErrorActionPreference='Stop'
 if(!$VivadoBin){$VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin'}
