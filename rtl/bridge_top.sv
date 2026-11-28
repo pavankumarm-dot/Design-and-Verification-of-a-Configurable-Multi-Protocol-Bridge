@@ -31,6 +31,10 @@ module bridge_top (
     output wire        i2c_s_sda_o,
     output wire        busy
 );
+    wire internal_rst_n;
+    reset_synchronizer u_reset (
+        .clk(clk), .arst_n(rst_n), .srst_n(internal_rst_n));
+
     // ---------------- configuration ----------------
     wire [2:0]  mode;
     wire [15:0] baud_div, spi_clk_div, i2c_clk_div;
@@ -77,7 +81,7 @@ module bridge_top (
                     (mode_valid && sink_busy);
 
     config_register u_cfg (
-        .clk(clk), .rst_n(rst_n), .cfg_we(cfg_we), .cfg_addr(cfg_addr),
+        .clk(clk), .rst_n(internal_rst_n), .cfg_we(cfg_we), .cfg_addr(cfg_addr),
         .cfg_wdata(cfg_wdata), .cfg_rdata(cfg_rdata), .lock(cfg_lock), .status_in(status),
         .mode(mode), .baud_div(baud_div), .cpol(cpol), .cpha(cpha),
         .spi_clk_div(spi_clk_div), .i2c_addr(i2c_addr), .i2c_clk_div(i2c_clk_div),
@@ -85,7 +89,7 @@ module bridge_top (
         .clr_status(clr_status), .fifo_flush(fifo_flush));
 
     fifo #(.WIDTH(8), .AW(3)) u_fifo (
-        .clk(clk), .rst_n(rst_n), .flush(fifo_flush),
+        .clk(clk), .rst_n(internal_rst_n), .flush(fifo_flush),
         .wr_en(src_valid), .wr_data(src_data),
         .rd_en(fifo_rd), .rd_data(fifo_rdata),
         .full(fifo_full), .empty(fifo_empty), .count(fifo_count),
@@ -108,7 +112,7 @@ module bridge_top (
         .mode_valid(mode_valid), .src_sel(src_sel), .sink_sel(sink_sel));
 
     bridge_controller u_ctl (
-        .clk(clk), .rst_n(rst_n), .mode_valid(mode_valid),
+        .clk(clk), .rst_n(internal_rst_n), .mode_valid(mode_valid),
         .fifo_empty(fifo_empty), .fifo_full(fifo_full), .fifo_count(fifo_count),
         .fifo_rd(fifo_rd), .fifo_rd_data(fifo_rdata),
         .cfg_we(cfg_we), .flush(fifo_flush),
@@ -120,36 +124,36 @@ module bridge_top (
 
     // ---------------- UART ----------------
     uart_rx u_urx (
-        .clk(clk), .rst_n(rst_n), .baud_div(baud_div), .rx(uart_rxd),
+        .clk(clk), .rst_n(internal_rst_n), .baud_div(baud_div), .rx(uart_rxd),
         .rx_data(uart_rx_data), .rx_valid(uart_rx_valid), .frame_err(uart_rx_err), .rx_active(uart_rx_active));
 
     uart_tx u_utx (
-        .clk(clk), .rst_n(rst_n), .baud_div(baud_div),
+        .clk(clk), .rst_n(internal_rst_n), .baud_div(baud_div),
         .tx_start(uart_start), .tx_data(tx_data),
         .tx(uart_txd), .busy(uart_busy), .tx_done(uart_done));
 
     // ---------------- SPI ----------------
     spi_slave u_ss (
-        .clk(clk), .rst_n(rst_n), .cpol(cpol), .cpha(cpha),
+        .clk(clk), .rst_n(internal_rst_n), .cpol(cpol), .cpha(cpha),
         .sclk(spi_s_sclk), .mosi(spi_s_mosi), .cs_n(spi_s_cs_n), .miso(spi_s_miso),
         .tx_data(8'h00), .rx_data(spi_rx_data), .rx_valid(spi_rx_valid), .abort(spi_abort), .rx_active(spi_rx_active));
 
     spi_master u_sm (
-        .clk(clk), .rst_n(rst_n), .clk_div(spi_clk_div), .cpol(cpol), .cpha(cpha),
+        .clk(clk), .rst_n(internal_rst_n), .clk_div(spi_clk_div), .cpol(cpol), .cpha(cpha),
         .start(spi_start), .tx_data(tx_data),
         .sclk(spi_m_sclk), .mosi(spi_m_mosi), .cs_n(spi_m_cs_n), .miso(spi_m_miso),
         .rx_data(spi_m_rx), .busy(spi_busy), .done(spi_done));
 
     // ---------------- I2C ----------------
     i2c_master u_im (
-        .clk(clk), .rst_n(rst_n), .clk_div(i2c_clk_div),
+        .clk(clk), .rst_n(internal_rst_n), .clk_div(i2c_clk_div),
         .start(i2c_start), .addr(i2c_addr), .wdata(tx_data),
         .scl_o(i2c_m_scl_o), .sda_o(i2c_m_sda_o), .sda_i(i2c_m_sda_i),
         .busy(i2c_busy), .done(i2c_done),
         .nack_addr(i2c_nack_a), .nack_data(i2c_nack_d));
 
     i2c_slave u_is (
-        .clk(clk), .rst_n(rst_n), .own_addr(i2c_addr), .rx_ready(i2c_rx_ready),
+        .clk(clk), .rst_n(internal_rst_n), .own_addr(i2c_addr), .rx_ready(i2c_rx_ready),
         .scl_i(i2c_s_scl_i), .sda_i(i2c_s_sda_i), .sda_o(i2c_s_sda_raw),
         .rx_data(i2c_rx_data), .rx_valid(i2c_rx_valid),
         .addr_hit(i2c_addr_hit), .nack_sent(i2c_nack_sent), .busy(i2c_s_busy), .rx_active(i2c_rx_active));

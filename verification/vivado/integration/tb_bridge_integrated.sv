@@ -46,7 +46,7 @@ module tb_bridge_integrated;
 `else
     wire [3:0] fifo_count=dut.fifo_count;
     int simultaneous_full, simultaneous_partial;
-    always @(posedge clk) if(rst_n && dut.src_valid && dut.fifo_rd) begin
+    always @(posedge clk) if(dut.internal_rst_n && dut.src_valid && dut.fifo_rd) begin
         if(fifo_count==8) simultaneous_full++;
         else if(fifo_count>0) simultaneous_partial++;
     end
@@ -54,7 +54,7 @@ module tb_bridge_integrated;
     // Diagnostic timestamps are independent of the pin-level verdict.
     int timing_rx_id, timing_pop_id, timing_start_id, timing_done_id;
     time timing_rx[1:256], timing_pop[1:256], timing_start[1:256];
-    always @(posedge clk) if(rst_n && (scenario=="performance" || scenario=="maximum")) begin
+    always @(posedge clk) if(dut.internal_rst_n && (scenario=="performance" || scenario=="maximum")) begin
         if(dut.src_valid) begin timing_rx_id++; timing_rx[timing_rx_id]=$time; end
         if(dut.fifo_rd) begin timing_pop_id++; timing_pop[timing_pop_id]=$time; end
         if(dut.sink_start) begin timing_start_id++; timing_start[timing_start_id]=$time; end
@@ -67,7 +67,7 @@ module tb_bridge_integrated;
 `endif
     always #5 clk=~clk;
 `ifndef STAGE5_PIN_ONLY
-    always @(negedge clk) if(rst_n) begin
+    always @(negedge clk) if(dut.internal_rst_n) begin
         if(fifo_count>8) check(0,"FIFO count above eight");
         else occupancy[fifo_count]=1;
         if(fifo_count>maximum_occupancy) maximum_occupancy=fifo_count;
@@ -83,5 +83,8 @@ module tb_bridge_integrated;
     `ifdef STAGE5_PIN_ONLY
     `include "bridge_pin_boundaries.svh"
     `endif
+`ifdef STAGE6BR_RESET_CASES
+    `include "bridge_reset_cases.svh"
+`endif
     `include "bridge_scenarios.svh"
 endmodule

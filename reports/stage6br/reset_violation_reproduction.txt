@@ -1,0 +1,14 @@
+Vivado/XSim 2026.1 SW Build 6511674. Preserved Stage 6 DUT and original tb_stage6_timing.
+SDF: build/stage6/implementation/bridge_top_timesim.sdf
+SHA-256: 56C21EFC84EA6627E715DDBECB081BDB141B48A3AD146BF22F400A1B309DC543
+SDF max triplet; XSim resolution 1 ps. The clock rises at 295 and 305 ns and falls at 300 ns at the top-level input.
+The 300 ns release coincides with a falling edge. The 305 ns release coincides with a rising edge. Annotated primitive events include routing and clock insertion delays.
+Timing checks enabled; the compilation used the generated models, including XON=FALSE where emitted by Vivado. This preserves diagnostic reporting but limits conclusions about notifier-induced X propagation.
+Observed event timestamp separation and required removal limit (ps):
+u_is/sda_p_reg: 114 / 358; u_is/scl_m_reg: 225 / 389; u_is/scl_s_reg: 225 / 347.
+All three occurred on production I2C slave FDPE PRE pins. The idle/configuration smoke completed at both phases; no timing diagnostics were reported at 305 ns.
+Full logs, commands and WDB waveforms: build/stage6br/baseline-smoke/
+call "P:\AMDDesignTools\2026.1\Vivado\bin\xelab.bat" work.tb_stage6_timing work.glbl -L simprims_ver -L unisims_ver -L secureip -debug typical -s routed_timing -sdfmax "/tb_stage6_timing/dut=P:\INTERNSHIP_PROJECT/build/stage6/implementation/bridge_top_timesim.sdf" > "P:\INTERNSHIP_PROJECT\build\stage6br\baseline-smoke\annotate.log" 2>&1
+call "P:\AMDDesignTools\2026.1\Vivado\bin\xsim.bat" routed_timing -onerror quit -tclbatch wave.tcl -wdb smoke-0.wdb -testplusarg "RESET_OFFSET=0" > "P:\INTERNSHIP_PROJECT\build\stage6br\baseline-smoke\smoke-0.log" 2>&1
+call "P:\AMDDesignTools\2026.1\Vivado\bin\xsim.bat" routed_timing -onerror quit -tclbatch wave.tcl -wdb smoke-5.wdb -testplusarg "RESET_OFFSET=5" > "P:\INTERNSHIP_PROJECT\build\stage6br\baseline-smoke\smoke-5.log" 2>&1
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "P:\INTERNSHIP_PROJECT/build/stage6/implementation/bridge_top_timesim.sdf", for root module "/tb_stage6_timing/dut".

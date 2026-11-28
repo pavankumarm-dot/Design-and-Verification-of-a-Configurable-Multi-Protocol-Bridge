@@ -57,3 +57,5 @@ Stage 5 passed synthesized functional verification. External delays, physical I/
 ## J. Routed reset release and board constraints
 
 Routed SDF exposed I2C slave removal violations at one external release phase. Physical deployment requires a reset-release budget, board constraints and external timing. Stage 4 structural coverage remains OPEN. See [reset analysis](reset_and_external_timing_contract.md).
+
+Stage 6B-R adds a shared reset synchronizer and tests its routed distribution. Board deployment findings, external timing, physical CDC validation and qualified structural coverage remain open. [Stage 6B-R review](stage6br_reset_signoff.md)

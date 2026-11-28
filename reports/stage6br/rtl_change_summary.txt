@@ -1,0 +1,1 @@
+Added rtl/reset_synchronizer.sv. Modified rtl/bridge_top.sv to instantiate one synchronizer and route its final stage to all nine functional reset inputs. Preserved the external port list, protocol state machines, configuration decoding and FIFO implementation. Updated the shared Vivado production manifest to 12 modules.

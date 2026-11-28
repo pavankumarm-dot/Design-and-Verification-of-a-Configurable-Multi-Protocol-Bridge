@@ -1,0 +1,3 @@
+Baseline: external active-low reset directly drove nine modules and 296 routed sequential pins.
+Corrected RTL: external reset clears both reset synchronizer stages asynchronously. The second stage drives all nine functional reset inputs after two qualifying clock edges. The first functional sampling edge is the following edge.
+The two-stage structure is the initial routed candidate. Physical reset path metrics are reported separately.

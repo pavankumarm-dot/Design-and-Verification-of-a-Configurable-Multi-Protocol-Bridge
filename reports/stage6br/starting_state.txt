@@ -1,0 +1,15 @@
+## vivado-migration...origin/vivado-migration
+HEAD 5b13547d4a8dd978bfe5e96a7eb8a9631761c3a7
+main 00fda40e2ed46513d2e6a24807742ac4578cd5f4
+origin/main 00fda40e2ed46513d2e6a24807742ac4578cd5f4
+origin/vivado-migration 5b13547d4a8dd978bfe5e96a7eb8a9631761c3a7
+P: available bytes 83596169216
+vivado v2026.1 (64-bit)
+Tool Version Limit: 2026.06
+SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Vivado Simulator v2026.1
+Copyright 1986-2026 Xilinx, Inc. All Rights Reserved.

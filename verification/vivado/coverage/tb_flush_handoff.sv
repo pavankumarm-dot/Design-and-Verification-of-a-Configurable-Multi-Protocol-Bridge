@@ -45,6 +45,7 @@ module tb_flush_handoff;
         logic [7:0] decoded;
         repeat (4) @(negedge clk);
         rst_n=1;
+        repeat (2) @(negedge clk);
         write_config(0,1);
         write_config(1,8);
         fork

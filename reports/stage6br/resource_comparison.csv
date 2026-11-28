@@ -1,0 +1,7 @@
+Metric,Stage6,Stage6BR,Delta
+Slice LUTs,342,344,2
+Slice registers,296,298,2
+LUTRAM sites,6,6,0
+BRAM,0,0,0
+DSP,0,0,0
+BUFG,1,1,0

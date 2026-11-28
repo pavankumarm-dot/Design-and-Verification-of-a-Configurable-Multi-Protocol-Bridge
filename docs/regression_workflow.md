@@ -55,3 +55,5 @@ See the [Stage 5 workflow](synthesis_workflow.md) for the functional-bin gate, d
 ## Stage 6 routed functional verification
 
 See the [implementation workflow](implementation_workflow.md) for checkpoint validation, physical implementation, three-way functional comparison and the isolated timing probe.
+
+Run scripts/run_stage6br.cmd regression for the corrected modular revision. The resulting evidence and synthesis gate are under reports/stage6br. [Reset workflow](reset_hardening_workflow.md)

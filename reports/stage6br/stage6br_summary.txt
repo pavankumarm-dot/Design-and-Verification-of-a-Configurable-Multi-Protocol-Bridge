@@ -1,0 +1,8 @@
+Stage 6B-R PASS for virtual xc7a35tcpg236-1 implementation at 100 MHz.
+Starting branch vivado-migration, commit 5b13547. Vivado/XSim 2026.1 Build 6511674.
+Reproduced Stage 6's three I2C slave release-removal violations at 300 ns. Corrected result is zero at 300 and 305 ns.
+Baseline sweep: 96 phase offsets, four repeated-pulse cases, 144 diagnostics including three assertion-edge messages. Fresh corrected sweeps: 100 cases each at min and max, zero downstream release diagnostics, eight synchronizer-local diagnostics, three assertion-edge model diagnostics.
+RTL: 3,537 historical unit checks, 36,518 historical integration checks, 3,472 successful deliveries, 1,731 mandatory functional bins, 49 enhanced runs and all 28 rules activated. New tests passed 507 unit checks and 1,440 integrated checks across 20 cases.
+Routed: 641/641 nets, 344 LUTs, 298 FFs, six LUTRAM sites, one BUFG. Setup +3.118 ns, hold +0.122 ns, TNS and THS zero. Worst downstream recovery +4.965 ns, removal +0.768 ns.
+Pin regression: 13 cases per design, 2,853 matching decoded records, 1,536 exhaustive and 600 randomized conversions per design. Corrected RTL, synthesized, routed and preserved Stage 6 results matched.
+Starting and final integrity verified. No bitstream, physical validation, commit, push or Stage 7 work.

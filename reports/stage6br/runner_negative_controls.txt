@@ -1,0 +1,18 @@
+PASS rejected invalid-synth
+PASS rejected invalid-routed
+PASS rejected sdf-missing
+PASS rejected sdf-invalid
+PASS rejected tool-timeout
+PASS actual XSim payload mismatch rejected by pin-level runner
+PASS rejected failed route status
+PASS rejected malformed timing report
+PASS rejected missing timing report
+PASS rejected missing transaction
+PASS rejected malformed result
+PASS rejected missing completion
+PASS rejected timeout
+PASS rejected missing netlist
+PASS rejected wrong top port inventory
+PASS rejected injected payload mismatch
+PASS rejected malformed transaction
+PASS rejected downstream timing violation

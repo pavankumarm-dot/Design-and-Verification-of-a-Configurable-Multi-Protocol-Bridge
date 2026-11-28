@@ -7,7 +7,7 @@ param(
     [uint32[]]$Seeds=@(1,7,42,123,2026),
     [ValidateRange(1,1800)][int]$TimeoutSeconds=240,
     [string]$VivadoBin=$env:BRIDGE_VIVADO_BIN,
-    [ValidateSet('stage4','stage4b','stage5')][string]$BuildStage='stage4'
+    [ValidateSet('stage4','stage4b','stage5','stage6br')][string]$BuildStage='stage4'
 )
 $ErrorActionPreference='Stop'
 if(!$VivadoBin){$VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin'}
@@ -27,7 +27,7 @@ try{
     $VivadoBin=(Resolve-Path -LiteralPath $VivadoBin).Path
     $manifest=Invoke-Tool $run manifest vivado "-mode batch -source ""$PSScriptRoot\export_rtl_sources.tcl"""
     $sourceList=@([regex]::Matches($manifest,'(?m)^RTL_SOURCE=([^\r\n]+)')|ForEach-Object {$_.Groups[1].Value})
-    if($sourceList.Count -ne 11){throw 'Invalid modular manifest'}
+    if($sourceList.Count -ne 12){throw 'Invalid modular manifest'}
     $rtl=($sourceList|ForEach-Object {"""$_"""}) -join ' '
     $selections=@(
         foreach($item in $Suite){

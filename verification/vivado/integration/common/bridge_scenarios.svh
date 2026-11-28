@@ -441,6 +441,9 @@
 `else
             "arbitration":lock_boundaries();
             "reset":resets();
+`ifdef STAGE6BR_RESET_CASES
+            "resetextended":reset_extended();
+`endif
 `endif
             "errors":errors();
             "maximum":maximum();

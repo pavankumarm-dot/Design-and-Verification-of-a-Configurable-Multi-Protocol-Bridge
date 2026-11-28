@@ -1,0 +1,92 @@
+HEAD 5b13547d4a8dd978bfe5e96a7eb8a9631761c3a7
+main 00fda40e2ed46513d2e6a24807742ac4578cd5f4
+origin/main 00fda40e2ed46513d2e6a24807742ac4578cd5f4
+origin/vivado-migration 5b13547d4a8dd978bfe5e96a7eb8a9631761c3a7
+## vivado-migration...origin/vivado-migration
+ M README.md
+ M docs/design_issue_register.md
+ M docs/regression_workflow.md
+ M docs/reset_and_external_timing_contract.md
+ M docs/rtl_architecture.md
+ M docs/rtl_source_manifest.md
+ M rtl/bridge_top.sv
+ M scripts/check_integration_log.ps1
+ M scripts/rtl_sources.tcl
+ M scripts/run_full_verification.ps1
+ M scripts/run_integration_tests.ps1
+ M scripts/run_regression.ps1
+ M scripts/run_stage5_post_simulation.ps1
+ M scripts/run_unit_tests.ps1
+ M scripts/stage6_implementation.tcl
+ M verification/vivado/assertions/bridge_assertions_vivado.sv
+ M verification/vivado/coverage/tb_flush_handoff.sv
+ M verification/vivado/integration/common/bridge_scenarios.svh
+ M verification/vivado/integration/tb_bridge_integrated.sv
+?? docs/reset_hardening_workflow.md
+?? docs/reset_phase_sweep_methodology.md
+?? docs/reset_release_timing_analysis.md
+?? docs/reset_synchronizer_architecture.md
+?? docs/reset_verification_plan.md
+?? docs/stage6br_reset_architecture_hardening.md
+?? docs/stage6br_reset_signoff.md
+?? reports/stage6br/artifact_manifest.csv
+?? reports/stage6br/baseline_artifact_integrity.txt
+?? reports/stage6br/baseline_reset_phase_analysis.txt
+?? reports/stage6br/baseline_reset_phase_sweep.csv
+?? reports/stage6br/baseline_source_hashes.csv
+?? reports/stage6br/corrected_reset_phase_sweep.csv
+?? reports/stage6br/drc_cdc_review.txt
+?? reports/stage6br/final_git_status.txt
+?? reports/stage6br/functional_coverage_summary.txt
+?? reports/stage6br/integrated_functional_bins.csv
+?? reports/stage6br/original_reset_architecture.txt
+?? reports/stage6br/original_reset_inventory.csv
+?? reports/stage6br/post_implementation_summary.txt
+?? reports/stage6br/regression_verdict.json
+?? reports/stage6br/reset_architecture_comparison.txt
+?? reports/stage6br/reset_assertion_results.csv
+?? reports/stage6br/reset_contract.txt
+?? reports/stage6br/reset_integration_results.csv
+?? reports/stage6br/reset_phase_comparison.csv
+?? reports/stage6br/reset_phase_comparison.svg
+?? reports/stage6br/reset_recovery_removal_analysis.txt
+?? reports/stage6br/reset_signoff.txt
+?? reports/stage6br/reset_timing_before_after.txt
+?? reports/stage6br/reset_unit_results.csv
+?? reports/stage6br/reset_violation_reproduction.txt
+?? reports/stage6br/resource_comparison.csv
+?? reports/stage6br/rtl_change_summary.txt
+?? reports/stage6br/rtl_gate.json
+?? reports/stage6br/rtl_regression_summary.txt
+?? reports/stage6br/rtl_synth_routed_comparison.csv
+?? reports/stage6br/runner_negative_controls.txt
+?? reports/stage6br/sdf_annotation_validation.txt
+?? reports/stage6br/source_integrity.txt
+?? reports/stage6br/stage6br_summary.txt
+?? reports/stage6br/starting_state.txt
+?? reports/stage6br/synchronizer_inventory.csv
+?? reports/stage6br/synthesis_and_implementation.txt
+?? reports/stage6br/timing_comparison.csv
+?? rtl/reset_synchronizer.sv
+?? scripts/check_stage6br_integrity.ps1
+?? scripts/check_stage6br_regression.py
+?? scripts/compare_stage6br_reset_phases.py
+?? scripts/compare_stage6br_results.py
+?? scripts/report_stage6br_implementation.py
+?? scripts/run_stage6br.cmd
+?? scripts/run_stage6br_corrected_sweep.ps1
+?? scripts/run_stage6br_implementation.ps1
+?? scripts/run_stage6br_mapped_observation.ps1
+?? scripts/run_stage6br_negative.ps1
+?? scripts/run_stage6br_original_smoke.ps1
+?? scripts/run_stage6br_pin_tests.ps1
+?? scripts/run_stage6br_regression.ps1
+?? scripts/run_stage6br_reset_rtl.ps1
+?? scripts/run_stage6br_reset_sweep.cmd
+?? scripts/run_stage6br_reset_sweep.ps1
+?? scripts/stage6br_reset_paths.tcl
+?? scripts/test_stage6br_reset_timing.py
+?? scripts/write_stage6br_manifest.py
+?? verification/vivado/reset/bridge_reset_cases.svh
+?? verification/vivado/reset/tb_reset_synchronizer.sv
+?? verification/vivado/reset/tb_stage6br_timing.sv

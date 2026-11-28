@@ -1,0 +1,5 @@
+"Trial","Verdict","Checks","Assertions","Releases","Log"
+"positive","PASS","507","45","44","build\stage6br\reset-rtl-bdf7d4eb9ce047979cc1ee07b399a445/unit-positive.log"
+"missing","PASS","","","","build\stage6br\reset-rtl-bdf7d4eb9ce047979cc1ee07b399a445/unit-missing.log"
+"premature","PASS","","","","build\stage6br\reset-rtl-bdf7d4eb9ce047979cc1ee07b399a445/unit-premature.log"
+"transition","PASS","","","","build\stage6br\reset-rtl-bdf7d4eb9ce047979cc1ee07b399a445/unit-transition.log"

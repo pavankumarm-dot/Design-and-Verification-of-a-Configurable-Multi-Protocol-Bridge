@@ -23,3 +23,5 @@ Stage 4C reproduced native coverage accounting limitations with licensed XCRG. F
 Stage 5 passed default Artix-7 synthesis and paired RTL/functional-netlist verification. The Stage 4 structural coverage issue remains open. See [Stage 5 results](docs/stage5_full_rtl_synthesis.md).
 
 Stage 6 passed virtual implementation, constrained routed timing and three-way functional comparison. Board deployment and structural coverage remain open. See [Stage 6 results](docs/stage6_fpga_implementation.md).
+
+The Stage 6B-R modular revision adds shared asynchronous-assertion, synchronous-release reset. See the [reset hardening workflow](docs/reset_hardening_workflow.md) and [stage review](docs/stage6br_reset_signoff.md).

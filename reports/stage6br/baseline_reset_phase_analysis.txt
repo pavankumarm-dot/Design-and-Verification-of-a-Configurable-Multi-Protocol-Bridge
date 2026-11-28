@@ -1,0 +1,7 @@
+XSim max triplet with 1 ps resolution and timing checks enabled.
+Release sweep: 96 distinct phases across 10 ns, including 40 samples spaced at 250 ps and 56 additional samples spaced at 50 ps around coarse endpoints with changing instance sets.
+Removal: 138 diagnostics across 59 phases. Recovery: 0 diagnostics. Maximum per phase: 6.
+Additional assertions: 4 phases with a second release after 30 ns. Six removal diagnostics occurred in one of these repeat-pulse cases.
+Affected logic across all cases includes seven production modules (controller, both I2C engines, both SPI engines and both UART engines). The CSV lists primitive instances per phase.
+All 100 cases reached the pin-default and configuration read/write completion check. Zero unknown events were observed at the monitored public pins. The generated primitive XON settings limit notifier-based observations.
+These sampled digital timing diagnostics do not measure an analog metastability aperture.

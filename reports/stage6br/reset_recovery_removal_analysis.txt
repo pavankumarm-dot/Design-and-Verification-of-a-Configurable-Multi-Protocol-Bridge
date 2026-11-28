@@ -1,0 +1,15 @@
+Routed checkpoint reopened. 641 routable nets fully routed.
+External reset reaches 2 asynchronous synchronizer pins only. The arrival is intentionally unspecified in the virtual 100 MHz constraints. No reset timing exception was added.
+The final reset stage drives 296 production asynchronous reset pins.
+Worst recovery 4.965 ns at u_im/bit_idx_reg[2]/CLR.
+Worst removal 0.768 ns at u_utx/cnt_reg[10]/CLR.
+Observed min/max data path delays, including clock-to-Q: 0.717 to 4.530 ns.
+Path types and corners in worst-path reports: Max at Slow Process Corner, Min at Fast Process Corner.
+Clock insertion, effective skew and individual route delays are in reset_recovery.rpt and reset_removal.rpt.
+The reset_interstage.rpt, reset_clock_pulse_width.rpt and reset_exceptions.rpt files preserve dedicated analysis.
+The unanalyzed external reset arrival and board pulse-width budget remain deployment conditions.
+Interstage FDCE flops occupy SLICE_X5Y4 AFF and A5FF. Setup slack is +9.272 ns and hold slack is +0.122 ns. Fast-corner interstage route delay is 0.056 ns and logic depth is zero.
+At the worst recovery endpoint, the slow-corner data delay is 4.530 ns (3.812 ns route) and clock skew is -0.108 ns. At the worst removal endpoint, the fast-corner data delay is 0.717 ns (0.490 ns route) and clock skew is +0.016 ns.
+Across endpoints, max data path delays are 2.093 to 4.530 ns (spread 2.437 ns) and min delays are 0.717 to 1.818 ns (spread 1.101 ns). These spreads include clock-to-Q and reset inversion.
+The worst reported external reset data delay is 6.030 ns (4.973 ns route), with unconstrained arrival and infinite slack in the virtual design.
+Clock pulse-width analysis reports a minimum slack of +3.750 ns at the slow-corner RAMD32 clock. The generated SDF for the two FDCEs specifies clock period and clock width checks on the second stage only. It supplies no asynchronous CLR width entry for either stage. Device and board reset pulse-width budget remains an external requirement.

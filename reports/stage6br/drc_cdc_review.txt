@@ -1,0 +1,4 @@
+Routed DRC retains NSTD-1 and UCIO-1 as critical warnings and CFGBVS-1 as a warning. Severity was unchanged. No new reset-related DRC findings were reported.
+Methodology retains 52 TIMING-18 external delay findings. 28 input and 24 output bits lack external delay constraints. No pin or board timing specifications were added.
+The routed CDC report says internal analyzed paths are safely timed. Vivado explicitly excludes ports without input delays. The external UART, SPI and I2C CDC assumptions and physical reset behavior still require board-level validation. The synchronizer stays within the single bridge_clk domain.
+No bitstream or physical hardware testing was performed.

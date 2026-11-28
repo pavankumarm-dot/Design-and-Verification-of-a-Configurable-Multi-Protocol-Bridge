@@ -1,0 +1,10 @@
+The preserved Stage 6 timing smoke reproduced three release removal violations at 300 ns, and no timing diagnostics at 305 ns. The same corrected smoke reported zero diagnostics at both phases and completed pin checks.
+The 96 matched release phases and four repeated-pulse scenarios passed the pin-default and configuration checks at both corrected SDF min and max triplets. The active UART-to-SPI interruption and repeated reset case decoded exactly one recovery payload per corner.
+Zero downstream reset-release violations occurred at either corner. Across the corrected sweep, six max-triplet and two min-triplet removal messages occurred at the first synchronizer FDCE external asynchronous clear. The second stage generated no observed timing diagnostic.
+Three additional downstream diagnostics occurred on assertion (two max, one min). Their logs show posedge PRE during the asserted reset interval. The generated SDF contains only negedge PRE RECREM entries for the affected endpoints. Each limit equals the corresponding release-edge SDF triplet and corresponds to the duplicate assertion-edge check in the XSim device model. Raw warnings remain in the CSV and logs.
+max, assertion phase 1260 ps: u_sm/cs_n_reg
+max, assertion phase 8740 ps: u_im/scl_o_reg
+min, assertion phase 0 ps: u_im/scl_o_reg
+A standalone mapped timing probe at 300 ns measured final synchronizer release at 320.059 ns (max) and 319.617 ns (min). At 305 ns it measured 330.059 ns (max) and 329.617 ns (min). The inserted clock and external reset paths change the input-edge relationship.
+Mapped observations at 303.750 and 304.000 ns (max) and 304.250 and 304.500 ns (min) exhibited a first-stage diagnostic with staged release and no observed mapped or output X. The XON=FALSE attributes and forced notifier initialization in the generated timing Verilog limit the ability to observe physical metastability.
+The RTL contract is two clock edges. Near-edge physical release is uncertain. Measured digital recovery plus downstream STA support the constrained virtual implementation. The SDF sweeps do not quantify metastability or establish a physical aperture.

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "unitChecks": 3537,
+  "integrationChecks": 36518,
+  "deliveries": 3472,
+  "functionalBins": 1731,
+  "legacyCases": 3,
+  "enhancedCases": 49,
+  "completion": {
+    "created": 3757,
+    "completed": 3750,
+    "cancelled": 7,
+    "expired": 0,
+    "outstanding": 0,
+    "failures": 0
+  },
+  "resetCompletion": {
+    "enabled": 19492,
+    "created": 29,
+    "completed": 20,
+    "cancelled": 9,
+    "expired": 0,
+    "outstanding": 0,
+    "failures": 0,
+    "expected": ""
+  },
+  "resetIntegrationChecks": 1440,
+  "resetIntegrationDeliveries": 20,
+  "resetUnitChecks": 507,
+  "runs": {
+    "unit": "build/stage6br/unit-57a769120a574f98baef77793aa80d6d",
+    "integration": "build/stage6br/run-1c0af1024d244db88bca1bee6b562036",
+    "legacy": "build/stage6br/run-0a22578ae8e040a3ae0d8fd77acff8c0",
+    "enhanced": "build/stage6br/run-2114f01662bd43bbb9bc0069b3489757",
+    "reset": "build/stage6br/reset-rtl-bdf7d4eb9ce047979cc1ee07b399a445",
+    "binReplay": "build/stage6br/run-72cf3a4c6b3b44e78c4a28ad780f726b"
+  }
+}

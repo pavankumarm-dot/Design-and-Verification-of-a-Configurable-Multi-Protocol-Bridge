@@ -1,0 +1,7 @@
+Nine reset consumers and 11 asynchronous sequential processes were found in the modular RTL. The router is combinational. bridge_top directly distributes active-low external rst_n to all nine consumers without a clocked release stage.
+The preserved timing netlist has 296 asynchronous primitive reset connections (272 CLR and 24 PRE). Registers in every reset consumer are exposed to asynchronous release. The three logged I2C slave endpoints identify observed failures at one phase.
+Configuration addresses 0 through 7 read 0, 16, 0, 8, 0x42, 8, 0 and 2 after reset with idle inputs. The controller resets to IDLE, clears transfer data and completion, and clears mode, configuration, overflow, NACK and frame sticky errors.
+FIFO read and write pointers reset to zero and occupancy is zero. The write process has no reset and the distributed RAM contents are invalidated by the empty pointer state. The existing synchronous flush also clears pointers without clearing the array.
+UART TX drives high. SPI master CS drives high, SCLK and MOSI drive low, and SPI slave MISO drives low. I2C master SCL and SDA and I2C slave SDA drive their release values (logic one). The default mode also gates the I2C slave SDA to release.
+The protocol input synchronizer stages and their edge-history registers reset to their respective idle values. Protocol engines reset to idle or clear their bit counters, shift registers and event outputs.
+The historical host contract requires stable clock, quiet external activity and external reset-release margin across all functional endpoints.

@@ -3,7 +3,7 @@ param(
     [ValidateSet('RTL','Netlist')][string]$Design,
     [ValidateSet('smoke','exhaustive','matrix','burst','fifo','modes','arbitration','errors','reset','maximum','random')][string[]]$Cases=@('smoke'),
     [ValidateRange(1,1800)][int]$TimeoutSeconds=1800,
-    [ValidateSet('stage5','stage6')][string]$BuildStage='stage5',
+    [ValidateSet('stage5','stage6','stage6br')][string]$BuildStage='stage5',
     [switch]$InjectMismatch
 )
 $ErrorActionPreference='Stop'
@@ -11,7 +11,7 @@ $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
 $VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin'
 $synth=(Resolve-Path -LiteralPath $SynthesisRun).Path
-$checkpoint=if($BuildStage -eq 'stage6'){'bridge_top_routed.dcp'}else{'bridge_top_synth.dcp'}
+$checkpoint=if($BuildStage -eq 'stage6' -or ($BuildStage -eq 'stage6br' -and (Test-Path -LiteralPath "$synth/bridge_top_routed.dcp"))){'bridge_top_routed.dcp'}else{'bridge_top_synth.dcp'}
 foreach($f in 'bridge_top_funcsim.v',$checkpoint){
     if((Get-Item -LiteralPath "$synth/$f").Length -eq 0){throw "Empty $f"}
 }
@@ -28,7 +28,7 @@ $glbl='P:/AMDDesignTools/2026.1/Vivado/data/verilog/src/glbl.v'
 if($Design -eq 'RTL'){
     $manifest=Invoke-Tool $run.FullName manifest vivado "-mode batch -source ""$PSScriptRoot/export_rtl_sources.tcl"""
     $files=@([regex]::Matches($manifest,'(?m)^RTL_SOURCE=([^\r\n]+)') | ForEach-Object {$_.Groups[1].Value})
-    if($files.Count -ne 11){throw 'Expected eleven RTL sources'}
+    if($files.Count -ne 12){throw 'Expected twelve RTL sources'}
     $sources=($files|ForEach-Object {'"{0}"' -f $_}) -join ' '
     $null=Invoke-Tool $run.FullName design xvlog "--sv $sources"
     $elab='work.tb_bridge_integrated -s bridge_post'

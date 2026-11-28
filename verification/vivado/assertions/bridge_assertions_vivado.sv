@@ -1,12 +1,12 @@
 bind bridge_top bridge_completion_checker completion_guard(
-    .clk(clk),.rst_n(rst_n),.start(sink_start),.complete(xfer_done),.route(mode),
+    .clk(clk),.rst_n(internal_rst_n),.start(sink_start),.complete(xfer_done),.route(mode),
     .baud_div(baud_div),.spi_div(spi_clk_div),.i2c_div(i2c_clk_div),
     .spi_needs_alignment(spi_m_sclk!=cpol),.addr_nack(i2c_nack_a),
     .engine_done({i2c_done,spi_done,uart_done})
 );
 
 bind bridge_top bridge_invariant_checker invariant_guard(
-    .clk(clk),.rst_n(rst_n),.route(mode),.starts({i2c_start,spi_start,uart_start}),
+    .clk(clk),.rst_n(internal_rst_n),.route(mode),.starts({i2c_start,spi_start,uart_start}),
     .start(sink_start),.done(xfer_done),.source_valid(src_valid),.busy(c_busy),
     .sink_busy(sink_busy),.sink_done(sink_done),.state(u_ctl.state),
     .full(fifo_full),.empty(fifo_empty),.pop(fifo_rd),.flush(fifo_flush),.overflow(fifo_ovf),.underflow(fifo_unf),
@@ -53,6 +53,6 @@ module bridge_native_assertions(
 endmodule
 
 bind bridge_top bridge_native_assertions native_guard(
-    .clk(clk),.rst_n(rst_n),.mode_valid(mode_valid),.src_valid(src_valid),
+    .clk(clk),.rst_n(internal_rst_n),.mode_valid(mode_valid),.src_valid(src_valid),
     .uart_txd(uart_txd),.starts({i2c_start,spi_start,uart_start})
 );

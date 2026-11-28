@@ -1,0 +1,8 @@
+Vivado/XSim 2026.1 Build 6511674. Generated separate timing Verilog and SDF from the reopened routed checkpoint using write_verilog -mode timesim -sdf_anno false and write_sdf.
+Stage 6 preserved timing SDF SHA-256 56C21EFC84EA6627E715DDBECB081BDB141B48A3AD146BF22F400A1B309DC543
+Stage 6B-R timing SDF SHA-256 19D8B99A448E18CFEAD58AF522D3DC7EA650026E498A93E065873EA08BEB55B4
+Stage 6B-R timing Verilog SHA-256 9BECF013FBF5062A360B0768CF82724D7C7FCC5AD2ED466F45CAF74A958F2AB2
+Stage 6B-R routed functional Verilog SHA-256 0F69DBB2043CA7A100878A94E7F4541522DE85803A45A554DD13DB8A65FB0C1D
+Original and corrected smoke: /tb_stage6_timing/dut, max triplet. Sweep: /tb_stage6br_timing/dut, max and min triplets, 1 ps precision.
+Every sweep partition required the successful SDF backannotation message. XSim timing-check diagnostics were retained and no global or path timing checks were disabled. Generated XON=FALSE parameters limit X propagation.
+Missing and malformed SDF files were independently rejected by the tool/annotation gate.

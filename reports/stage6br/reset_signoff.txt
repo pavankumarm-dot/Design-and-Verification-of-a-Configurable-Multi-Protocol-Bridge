@@ -1,0 +1,5 @@
+Stage 6B-R PASS within the virtual implementation scope.
+The corrected design passed functional regression, synthesis, routing, downstream recovery/removal STA and the original timing smokes at 100 MHz.
+The corrected sweeps reported zero downstream release diagnostics. Eight synchronizer-local diagnostics and three assertion-edge XSim model diagnostics are preserved and classified. All sampled functional recovery checks completed.
+No reset timing exceptions were added. External reset timing, pulse-width budget and protocol CDC remain subject to physical validation. This sign-off leaves board deployment and qualified structural coverage open.
+Stage 7 may use the corrected virtual baseline after engineering review. Hardware deployment requires board constraints and physical testing. Stage 7 was not started.

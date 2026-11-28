@@ -5,7 +5,7 @@ param(
     [ValidateRange(1,1800)][int]$TimeoutSeconds=240,
     [string]$VivadoBin=$env:BRIDGE_VIVADO_BIN,
     [switch]$Waves,
-    [ValidateSet('stage3','stage5')][string]$BuildStage='stage3',
+    [ValidateSet('stage3','stage5','stage6br')][string]$BuildStage='stage3',
     [switch]$InjectFailure
 )
 $ErrorActionPreference='Stop'
@@ -22,7 +22,7 @@ try {
     $VivadoBin=(Resolve-Path -LiteralPath $VivadoBin).Path
     $manifest=Invoke-Tool $run 'manifest' vivado "-mode batch -source ""$PSScriptRoot\export_rtl_sources.tcl"""
     $rtl=@([regex]::Matches($manifest,'(?m)^RTL_SOURCE=([^\r\n]+)')|ForEach-Object {$_.Groups[1].Value})
-    if($rtl.Count -ne 11){throw 'Incomplete modular RTL manifest'}
+    if($rtl.Count -ne 12){throw 'Incomplete modular RTL manifest'}
     $files=($rtl|ForEach-Object {"""$_"""}) -join ' '
     $tb=Join-Path $root 'verification/vivado/integration'
     $null=Invoke-Tool $run compile xvlog "--sv -i ""$tb\common"" $files ""$tb\tb_bridge_integrated.sv"""

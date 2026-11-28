@@ -28,7 +28,7 @@ try {
             $manifest = Invoke-Tool $directory 'rtl-manifest' vivado "-mode batch -source ""$PSScriptRoot\export_rtl_sources.tcl"""
             $sources = @([regex]::Matches($manifest, '(?m)^RTL_SOURCE=([^\r\n]+)') |
                 ForEach-Object { $_.Groups[1].Value })
-            if ($sources.Count -ne 11) { throw 'Manifest did not resolve eleven extracted sources' }
+            if ($sources.Count -ne 12) { throw 'Manifest did not resolve twelve modular sources' }
         }
         $quoted = ($sources | ForEach-Object { """$_""" }) -join ' '
         $null = Invoke-Tool $directory 'rtl-compile' xvlog "--sv $quoted"

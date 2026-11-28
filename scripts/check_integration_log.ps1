@@ -23,7 +23,7 @@ function Read-IntegrationVerdict {
        $a.unexpected -ne 0 -or $a.missing -ne 0 -or $a.delivered -ne [int]$row['delivered'].Value){
         throw 'Inconsistent transaction accounting'
     }
-    $required=@{smoke=12;exhaustive=1536;matrix=48;burst=432;fifo=134;modes=73;arbitration=5;errors=5;reset=11;maximum=6;random=200;performance=210}
+    $required=@{smoke=12;exhaustive=1536;matrix=48;burst=432;fifo=134;modes=73;arbitration=5;errors=5;reset=11;resetextended=20;maximum=6;random=200;performance=210}
     if(!$required.ContainsKey($Scenario) -or $a.delivered -ne $required[$Scenario]){
         throw "Unexpected delivery count for $Scenario ($($a.delivered))"
     }
