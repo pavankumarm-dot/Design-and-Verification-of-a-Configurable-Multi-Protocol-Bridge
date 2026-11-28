@@ -1,0 +1,3 @@
+Phase,TimingBasis,LUT,FF,LUTRAM,BRAM,DSP,BUFG,WNS,TNS,SetupFail,WHS,THS,HoldFail
+synthesized,estimated,358,296,8,0,0,1,4.079,0.0,0,0.045,0.0,0
+routed,routed,342,296,6,0,0,1,3.413,0.0,0,0.094,0.0,0

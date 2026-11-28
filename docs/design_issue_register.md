@@ -53,3 +53,7 @@ Stage 4C reproduced native shared-line statement attribution and unstable hierar
 ## I. Synthesized timing and implementation boundaries
 
 Stage 5 passed synthesized functional verification. External delays, physical I/O, reset release and placement-aware CDC remain open. The separate Stage 4 structural coverage attribution issue remains OPEN. See the [Stage 5 sign-off](stage5_synthesis_signoff.md).
+
+## J. Routed reset release and board constraints
+
+Routed SDF exposed I2C slave removal violations at one external release phase. Physical deployment requires a reset-release budget, board constraints and external timing. Stage 4 structural coverage remains OPEN. See [reset analysis](reset_and_external_timing_contract.md).

@@ -1,0 +1,8 @@
+First,Second,Primitive1,Primitive2,Site1,Site2,BEL1,BEL2,Clock,Net,SetupNs,HoldNs
+u_urx/rx_m_reg,u_urx/rx_s_reg,FDPE,FDPE,SLICE_X4Y12,SLICE_X4Y12,SLICEL.DFF,SLICEL.A5FF,bridge_clk,u_urx/rx_m,9.096,0.195
+u_ss/sclk_s1_reg,u_ss/sclk_s2_reg,FDCE,FDCE,SLICE_X2Y3,SLICE_X2Y3,SLICEM.AFF,SLICEM.A5FF,bridge_clk,u_ss/sclk_s1,9.214,0.169
+u_ss/cs_s1_reg,u_ss/cs_s2_reg,FDPE,FDPE,SLICE_X1Y3,SLICE_X1Y3,SLICEL.AFF,SLICEL.A5FF,bridge_clk,u_ss/cs_s1,9.245,0.131
+u_ss/mosi_s1_reg,u_ss/mosi_s2_reg,FDCE,FDCE,SLICE_X1Y3,SLICE_X1Y3,SLICEL.BFF,SLICEL.B5FF,bridge_clk,u_ss/mosi_s1,9.230,0.135
+u_im/sda_m_reg,u_im/sda_s_reg,FDPE,FDPE,SLICE_X12Y11,SLICE_X12Y11,SLICEM.AFF,SLICEM.A5FF,bridge_clk,u_im/sda_m,9.214,0.169
+u_is/scl_m_reg,u_is/scl_s_reg,FDPE,FDPE,SLICE_X12Y7,SLICE_X12Y7,SLICEM.BFF,SLICEM.A5FF,bridge_clk,u_is/scl_m,8.876,0.311
+u_is/sda_m_reg,u_is/sda_s_reg,FDPE,FDPE,SLICE_X11Y6,SLICE_X11Y6,SLICEL.CFF,SLICEL.A5FF,bridge_clk,u_is/sda_m,9.096,0.194

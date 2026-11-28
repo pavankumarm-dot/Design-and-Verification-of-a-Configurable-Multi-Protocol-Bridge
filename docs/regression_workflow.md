@@ -51,3 +51,7 @@ See the [unified coverage reporting workflow](unified_coverage_reporting_workflo
 ## Stage 5 synthesis and functional netlist regression
 
 See the [Stage 5 workflow](synthesis_workflow.md) for the functional-bin gate, default synthesis and paired RTL/netlist checks.
+
+## Stage 6 routed functional verification
+
+See the [implementation workflow](implementation_workflow.md) for checkpoint validation, physical implementation, three-way functional comparison and the isolated timing probe.

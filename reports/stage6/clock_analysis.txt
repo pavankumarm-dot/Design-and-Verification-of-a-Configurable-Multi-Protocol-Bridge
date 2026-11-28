@@ -1,0 +1,1 @@
+One bridge_clk primary 100 MHz domain on clk. Vivado all_registers reports 308 clocked objects including memory primitives. Utilization accounts for 296 flip-flops with clock enables and one BUFG. SPI and I2C strobes are handled as synchronous output logic or asynchronously sampled inputs. No generated internal clocks.

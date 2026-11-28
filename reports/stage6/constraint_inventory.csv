@@ -1,0 +1,6 @@
+Constraint,Object,Value,Source
+Primary clock,clk,10 ns,Stage 5 checkpoint / constraints/bridge_reference.xdc
+External input timing,28 reported input bits,Open,No board timing budget
+External output timing,24 reported output bits,Open,No peer timing budget
+Timing exceptions,All,None,Interstage timing retained
+Board I/O,All,No user pin or I/O standard assignments,Virtual implementation

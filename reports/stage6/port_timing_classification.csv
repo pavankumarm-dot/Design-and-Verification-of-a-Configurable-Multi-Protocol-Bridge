@@ -1,0 +1,56 @@
+Bit,Direction,BusWidth,Purpose,ClockRelationship,Existing,MissingOrAssumption,ExternalSpecification
+busy,OUT,1,Controller activity,clk output,None,External observer sampling timing,Required for deployment
+cfg_addr[0],IN,3,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_addr[1],IN,3,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_addr[2],IN,3,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[0],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[10],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[11],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[12],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[13],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[14],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[15],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[1],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[2],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[3],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[4],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[5],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[6],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[7],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[8],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_rdata[9],OUT,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[0],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[10],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[11],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[12],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[13],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[14],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[15],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[1],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[2],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[3],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[4],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[5],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[6],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[7],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[8],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_wdata[9],IN,16,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+cfg_we,IN,1,Host configuration,Synchronous clk,None,Host setup and hold or readback sampling,Required for deployment
+clk,IN,1,System clock,Primary,10 ns bridge_clk,Board clock quality,Required for deployment
+i2c_m_scl_o,OUT,1,I2C open-drain release control,clk-derived output,None,Peer timing and pull-up/rise-time budget,Required for deployment
+i2c_m_sda_i,IN,1,I2C sampled input,Asynchronous sampled,None,Peer timing and pull-up/rise-time budget,Required for deployment
+i2c_m_sda_o,OUT,1,I2C open-drain release control,clk-derived output,None,Peer timing and pull-up/rise-time budget,Required for deployment
+i2c_s_scl_i,IN,1,I2C sampled input,Asynchronous sampled,None,Peer timing and pull-up/rise-time budget,Required for deployment
+i2c_s_sda_i,IN,1,I2C sampled input,Asynchronous sampled,None,Peer timing and pull-up/rise-time budget,Required for deployment
+i2c_s_sda_o,OUT,1,I2C open-drain release control,clk-derived output,None,Peer timing and pull-up/rise-time budget,Required for deployment
+rst_n,IN,1,Active-low reset,Asynchronous,None,Reset release recovery/removal and distribution,Required for deployment
+spi_m_cs_n,OUT,1,Serial protocol spi_m_cs_n,clk-derived output,None,"Peer pulse width, relative timing and board delay",Required for deployment
+spi_m_miso,IN,1,Unused SPI readback,No synthesized load,None,No external timing path in this design,No functional load
+spi_m_mosi,OUT,1,Serial protocol spi_m_mosi,clk-derived output,None,"Peer pulse width, relative timing and board delay",Required for deployment
+spi_m_sclk,OUT,1,Serial protocol spi_m_sclk,clk-derived output,None,"Peer pulse width, relative timing and board delay",Required for deployment
+spi_s_cs_n,IN,1,Serial protocol spi_s_cs_n,Asynchronous sampled,None,"Peer pulse width, relative timing and board delay",Required for deployment
+spi_s_miso,OUT,1,Serial protocol spi_s_miso,clk-derived output,None,"Peer pulse width, relative timing and board delay",Required for deployment
+spi_s_mosi,IN,1,Serial protocol spi_s_mosi,Asynchronous sampled,None,"Peer pulse width, relative timing and board delay",Required for deployment
+spi_s_sclk,IN,1,Serial protocol spi_s_sclk,Asynchronous sampled,None,"Peer pulse width, relative timing and board delay",Required for deployment
+uart_rxd,IN,1,Serial protocol uart_rxd,Asynchronous sampled,None,"Peer pulse width, relative timing and board delay",Required for deployment
+uart_txd,OUT,1,Serial protocol uart_txd,clk-derived output,None,"Peer pulse width, relative timing and board delay",Required for deployment

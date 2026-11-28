@@ -1,0 +1,5 @@
+Rule,Severity,Occurrences,Objects,VirtualImpact,DeploymentImpact,Disposition
+NSTD-1,Critical Warning,1,54 retained I/O bits,Board electrical constraints absent,Blocks physical deployment,Specify approved board standards
+UCIO-1,Critical Warning,1,54 retained I/O bits,Tool provisional placement only,Blocks physical deployment,Assign approved board LOCs
+CFGBVS-1,Warning,1,Configuration bank settings,Board requirements absent,Blocks electrical sign-off,Set board-derived voltages
+TIMING-18,Warning,52,28 input and 24 output bits,External paths out of scoped internal STA,Blocks external timing sign-off,Derive host and interface delay constraints

@@ -1,0 +1,11 @@
+PASS missing routed checkpoint rejected by Vivado
+PASS injected expected-payload mismatch rejected in routed XSim
+PASS rejected failed route status
+PASS rejected malformed timing report
+PASS rejected missing timing report
+PASS rejected missing transaction
+PASS rejected malformed result
+PASS rejected missing completion
+PASS rejected timeout
+PASS rejected missing netlist
+PASS rejected wrong top port inventory

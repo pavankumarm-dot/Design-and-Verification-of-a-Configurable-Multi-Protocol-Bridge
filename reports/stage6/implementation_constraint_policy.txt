@@ -1,0 +1,1 @@
+Use the inherited bridge_clk constraint at 10 ns. No new XDC is required. The virtual placer may provisionally locate I/O; that placement does not define a Basys 3 pinout. No external timing values or exceptions were applied. Timing remains active between ASYNC_REG stages. Protocol clocks are sampled or generated data strobes driven from clk, with no separate internal domains.

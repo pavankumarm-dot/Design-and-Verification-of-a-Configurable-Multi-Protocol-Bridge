@@ -1,0 +1,12 @@
+Stage 6 virtual implementation PASS
+
+6A PASS | Original Stage 5 DCP SHA-256, topology, xc7a35tcpg236-1, 55 bit directions and 10 ns clock validated.
+6B PASS | Default opt_design completed without warnings and retained resource totals.
+6C PASS | Default place_design completed without warnings. All synchronizer pairs occupy one slice each.
+6D PASS | Default route_design fully routed 639/639 required nets with zero errors. Standalone phys_opt was unnecessary.
+6E PASS | Routed internal WNS +3.413 ns and WHS +0.094 ns; no negative slack totals or failing endpoints. Board DRC findings retained.
+6F PASS within virtual scope | Seven preserved, timed synchronizers. External timing, reset release and physical CDC require board-level evidence.
+6G PASS | 13 zero-delay cases and 2,853 decoded records agree across RTL, synthesis and routing. SDF capability checked separately, including open reset release finding.
+Preservation PASS | Original and modular RTL and Stage 0-5 historical artifacts verified. No commit, push, bitstream or Stage 7 work.
+
+The physical deployment gate remains open for NSTD-1, UCIO-1, CFGBVS-1, external delays, electrical/CDC and reset timing. Qualified structural coverage remains blocked. See stage6_summary.txt for engineering disposition.

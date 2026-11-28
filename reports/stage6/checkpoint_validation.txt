@@ -1,0 +1,6 @@
+PASS original Stage 5 DCP validated from manifest in fresh Vivado 2026.1 session. Part xc7a35tcpg236-1, logical top bridge_top, 55 identical bit directions and inherited 10 ns clock.
+{
+    "sha256":  "5a4fb65ec975711778659e18e4994cc853a795fff4444dd545accc52211cf474",
+    "checkpoint":  "build/stage5/synthesis-583b9eba528d45619fe6930548588735/bridge_top_synth.dcp"
+}
+Checkpoint native utilization matches Stage 5 (358 LUTs, 296 FFs, eight LUTRAM sites).

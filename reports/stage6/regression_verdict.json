@@ -1,0 +1,48 @@
+﻿{
+    "stage":  6,
+    "status":  "PASS",
+    "scope":  "Virtual implementation and constrained internal paths",
+    "head":  "064f88788c331422b615fb6e1b32b23001770256",
+    "branch":  "vivado-migration",
+    "tool":  "Vivado/XSim 2026.1 Build 6511674",
+    "part":  "xc7a35tcpg236-1",
+    "top":  "bridge_top",
+    "phases":  {
+                   "A":  "PASS",
+                   "B":  "PASS",
+                   "C":  "PASS",
+                   "D":  "PASS",
+                   "E":  "PASS",
+                   "F":  "PASS virtual scope",
+                   "G":  "PASS functional scope"
+               },
+    "routing":  {
+                    "nets":  639,
+                    "errors":  0,
+                    "wnsNs":  3.413,
+                    "whsNs":  0.094,
+                    "tnsNs":  0,
+                    "thsNs":  0,
+                    "setupFailures":  0,
+                    "holdFailures":  0,
+                    "checkpointSha256":  "6506DD768977612FB8C5440679370BE1E86E727394D5A74C27E7967FD76C32A2"
+                },
+    "functional":  {
+                       "run":  "build\\stage6\\post-Netlist-8845540c0c274f2890c7c5349ac867ff",
+                       "netlistSha256":  "80B28EDAB17588F60C42CBD4CF140095D4D1C8BB2401B9E9467A9723747FEBCE",
+                       "cases":  13,
+                       "records":  2853,
+                       "deliveries":  2851,
+                       "exhaustive":  1536,
+                       "random":  600
+                   },
+    "sdf":  {
+                "annotation":  "PASS",
+                "reset300nsRemovalViolations":  3,
+                "reset305nsRemovalViolations":  0
+            },
+    "controls":  11,
+    "boardDeployment":  "OPEN",
+    "qualifiedStructuralCoverage":  "BLOCKED",
+    "stage7Started":  false
+}

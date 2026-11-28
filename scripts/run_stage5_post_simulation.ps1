@@ -3,6 +3,7 @@ param(
     [ValidateSet('RTL','Netlist')][string]$Design,
     [ValidateSet('smoke','exhaustive','matrix','burst','fifo','modes','arbitration','errors','reset','maximum','random')][string[]]$Cases=@('smoke'),
     [ValidateRange(1,1800)][int]$TimeoutSeconds=1800,
+    [ValidateSet('stage5','stage6')][string]$BuildStage='stage5',
     [switch]$InjectMismatch
 )
 $ErrorActionPreference='Stop'
@@ -10,12 +11,13 @@ $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
 $VivadoBin='P:\AMDDesignTools\2026.1\Vivado\bin'
 $synth=(Resolve-Path -LiteralPath $SynthesisRun).Path
-foreach($f in 'bridge_top_funcsim.v','bridge_top_synth.dcp'){
+$checkpoint=if($BuildStage -eq 'stage6'){'bridge_top_routed.dcp'}else{'bridge_top_synth.dcp'}
+foreach($f in 'bridge_top_funcsim.v',$checkpoint){
     if((Get-Item -LiteralPath "$synth/$f").Length -eq 0){throw "Empty $f"}
 }
 & python -B "$PSScriptRoot/check_stage5_netlist_ports.py" $synth
 if($LASTEXITCODE){throw 'Netlist interface validation failed'}
-$run=New-Item -ItemType Directory "$root/build/stage5/post-$Design-$([guid]::NewGuid().ToString('N'))" -Force
+$run=New-Item -ItemType Directory "$root/build/$BuildStage/post-$Design-$([guid]::NewGuid().ToString('N'))" -Force
 Write-Output $run.FullName
 $env:TEMP=$run.FullName
 $env:TMP=$run.FullName
